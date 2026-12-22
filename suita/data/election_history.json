@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "OSAKA-SUITA",
+  "districtName": "大阪府吹田市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "吹田市選挙管理委員会",
+    "municipality": "吹田市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 吹田市議会議員選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 306319,
+      "voters": 149014,
+      "turnout": 48.65,
+      "districtTurnout": 48.65,
+      "municipalities": {
+        "吹田市": 48.65
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 吹田市議会議員選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 297055,
+      "voters": 143201,
+      "turnout": 48.21,
+      "districtTurnout": 48.21,
+      "municipalities": {
+        "吹田市": 48.21
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 吹田市議会議員選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 284136,
+      "voters": 139490,
+      "turnout": 49.09,
+      "districtTurnout": 49.09,
+      "municipalities": {
+        "吹田市": 49.09
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-22T14:30:00+09:00"
+}
