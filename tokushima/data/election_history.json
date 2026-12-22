@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "TOKUSHIMA-TOKUSHIMA",
+  "districtName": "徳島県徳島市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "徳島市選挙管理委員会",
+    "municipality": "徳島市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 徳島市議会議員一般選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 206951,
+      "voters": 85458,
+      "turnout": 41.29,
+      "districtTurnout": 41.29,
+      "municipalities": {
+        "徳島市": 41.29
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 徳島市議会議員一般選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 210604,
+      "voters": 88157,
+      "turnout": 41.86,
+      "districtTurnout": 41.86,
+      "municipalities": {
+        "徳島市": 41.86
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 徳島市議会議員一般選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 207725,
+      "voters": 82934,
+      "turnout": 39.92,
+      "districtTurnout": 39.92,
+      "municipalities": {
+        "徳島市": 39.92
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "WAKAYAMA-WAKAYAMA",
+  "districtName": "和歌山県和歌山市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "和歌山市選挙管理委員会",
+    "municipality": "和歌山市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 和歌山市議会議員一般選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 300841,
+      "voters": 133076,
+      "turnout": 44.23,
+      "districtTurnout": 44.23,
+      "municipalities": {
+        "和歌山市": 44.23
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 和歌山市議会議員選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 307458,
+      "voters": 125453,
+      "turnout": 40.8,
+      "districtTurnout": 40.8,
+      "municipalities": {
+        "和歌山市": 40.8
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 和歌山市議会議員選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 305898,
+      "voters": 131447,
+      "turnout": 42.97,
+      "districtTurnout": 42.97,
+      "municipalities": {
+        "和歌山市": 42.97
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

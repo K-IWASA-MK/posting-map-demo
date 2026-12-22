@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "HIROSHIMA-ONOMICHI",
+  "districtName": "広島県尾道市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "尾道市選挙管理委員会",
+    "municipality": "尾道市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 尾道市議会議員一般選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 108423,
+      "voters": 61081,
+      "turnout": 56.34,
+      "districtTurnout": 56.34,
+      "municipalities": {
+        "尾道市": 56.34
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 尾道市議会議員一般選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 114343,
+      "voters": 65980,
+      "turnout": 57.7,
+      "districtTurnout": 57.7,
+      "municipalities": {
+        "尾道市": 57.7
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 尾道市議会議員一般選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 117467,
+      "voters": 75761,
+      "turnout": 64.5,
+      "districtTurnout": 64.5,
+      "municipalities": {
+        "尾道市": 64.5
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

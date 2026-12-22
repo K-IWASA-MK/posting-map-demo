@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "OITA-HITA",
+  "districtName": "大分県日田市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "日田市選挙管理委員会",
+    "municipality": "日田市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 日田市議会議員選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 51558,
+      "voters": 30243,
+      "turnout": 58.66,
+      "districtTurnout": 58.66,
+      "municipalities": {
+        "日田市": 58.66
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 日田市議会議員選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 54224,
+      "voters": 34705,
+      "turnout": 64.0,
+      "districtTurnout": 64.0,
+      "municipalities": {
+        "日田市": 64.0
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 日田市議会議員選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 55964,
+      "voters": 38417,
+      "turnout": 68.65,
+      "districtTurnout": 68.65,
+      "municipalities": {
+        "日田市": 68.65
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:30:00+09:00"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "TOKYO-EDOGAWA",
+  "districtName": "東京都江戸川区",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "江戸川区選挙管理委員会",
+    "municipality": "江戸川区選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 江戸川区議会議員選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 544414,
+      "voters": 230016,
+      "turnout": 42.25,
+      "districtTurnout": 42.25,
+      "municipalities": {
+        "江戸川区": 42.25
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 江戸川区議会議員選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 547625,
+      "voters": 232177,
+      "turnout": 42.4,
+      "districtTurnout": 42.4,
+      "municipalities": {
+        "江戸川区": 42.4
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 江戸川区議会議員選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 523417,
+      "voters": 225705,
+      "turnout": 43.12,
+      "districtTurnout": 43.12,
+      "municipalities": {
+        "江戸川区": 43.12
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

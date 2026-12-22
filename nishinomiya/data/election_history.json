@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "HYOGO-NISHINOMIYA",
+  "districtName": "兵庫県西宮市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "西宮市選挙管理委員会",
+    "municipality": "西宮市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 西宮市議会議員選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 391266,
+      "voters": 148511,
+      "turnout": 37.96,
+      "districtTurnout": 37.96,
+      "municipalities": {
+        "西宮市": 37.96
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 西宮市議会議員選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 388944,
+      "voters": 139788,
+      "turnout": 35.94,
+      "districtTurnout": 35.94,
+      "municipalities": {
+        "西宮市": 35.94
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 西宮市議会議員選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 375937,
+      "voters": 136340,
+      "turnout": 36.27,
+      "districtTurnout": 36.27,
+      "municipalities": {
+        "西宮市": 36.27
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

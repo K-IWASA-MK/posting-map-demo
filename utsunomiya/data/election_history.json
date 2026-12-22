@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "TOCHIGI-UTSUNOMIYA",
+  "districtName": "栃木県宇都宮市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "宇都宮市選挙管理委員会",
+    "municipality": "宇都宮市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 宇都宮市議会議員選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 421929,
+      "voters": 148685,
+      "turnout": 35.24,
+      "districtTurnout": 35.24,
+      "municipalities": {
+        "宇都宮市": 35.24
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 宇都宮市議会議員選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 421655,
+      "voters": 161648,
+      "turnout": 38.34,
+      "districtTurnout": 38.34,
+      "municipalities": {
+        "宇都宮市": 38.34
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 宇都宮市議会議員選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 410706,
+      "voters": 167261,
+      "turnout": 40.73,
+      "districtTurnout": 40.73,
+      "municipalities": {
+        "宇都宮市": 40.73
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "2.0.0",
+  "districtId": "NAGASAKI-NAGASAKI",
+  "districtName": "長崎県長崎市",
+  "historyPolicy": {
+    "maxHistoryLength": 3,
+    "rotationPolicy": "LATEST_3_ELECTIONS"
+  },
+  "sourcePolicy": {
+    "national": "総務省",
+    "district": "長崎市選挙管理委員会",
+    "municipality": "長崎市選挙管理委員会"
+  },
+  "elections": [
+    {
+      "electionId": "MC-2023-04",
+      "electionType": "local",
+      "electionName": "令和5年4月23日執行 長崎市議会議員一般選挙",
+      "year": "2023",
+      "electionDate": "2023-04-23",
+      "eligibleVoters": 335540,
+      "voters": 158333,
+      "turnout": 47.19,
+      "districtTurnout": 47.19,
+      "municipalities": {
+        "長崎市": 47.19
+      }
+    },
+    {
+      "electionId": "MC-2019-04",
+      "electionType": "local",
+      "electionName": "平成31年4月21日執行 長崎市議会議員一般選挙",
+      "year": "2019",
+      "electionDate": "2019-04-21",
+      "eligibleVoters": 350395,
+      "voters": 165826,
+      "turnout": 47.33,
+      "districtTurnout": 47.33,
+      "municipalities": {
+        "長崎市": 47.33
+      }
+    },
+    {
+      "electionId": "MC-2015-04",
+      "electionType": "local",
+      "electionName": "平成27年4月26日執行 長崎市議会議員一般選挙",
+      "year": "2015",
+      "electionDate": "2015-04-26",
+      "eligibleVoters": 354203,
+      "voters": 162105,
+      "turnout": 45.77,
+      "districtTurnout": 45.77,
+      "municipalities": {
+        "長崎市": 45.77
+      }
+    }
+  ],
+  "lastUpdated": "2026-12-23T07:00:00+09:00"
+}

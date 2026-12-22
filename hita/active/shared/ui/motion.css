@@ -1,0 +1,81 @@
+/**
+ * POSTING MAP — Unified Motion System (active/shared/ui/motion.css)
+ *
+ * Rules:
+ * - Explicit GPU-friendly transition properties ONLY (no transition: all !important)
+ * - Short functional durations (100ms - 220ms) for crisp operational feedback
+ * - Strict prefers-reduced-motion compliance: spatial motion opts in via no-preference,
+ *   while non-motion state transitions (color, background-color, border-color) stay enabled.
+ */
+
+.pm-interactive,
+.pm-btn,
+.pm-segmented-btn,
+.pm-note-toggle,
+.pm-load-more-btn {
+  transition:
+    background-color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    border-color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    opacity var(--pm-duration-instant, 100ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pm-interactive,
+  .pm-btn,
+  .pm-segmented-btn,
+  .pm-note-toggle,
+  .pm-load-more-btn {
+    transition:
+      transform var(--pm-duration-instant, 100ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+      opacity var(--pm-duration-instant, 100ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+      background-color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+      border-color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+      color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1));
+  }
+
+  .pm-btn:active:not(:disabled),
+  .pm-segmented-btn:active,
+  .pm-note-toggle:active,
+  .pm-load-more-btn:active {
+    transform: scale(0.97);
+  }
+
+  .pm-agg-seg--active,
+  .pm-agg-seg--inprogress,
+  .pm-rank-bar-fill {
+    transition: width var(--pm-duration-normal, 220ms) var(--pm-ease-decelerate, cubic-bezier(0.16, 1, 0.3, 1));
+  }
+
+  .pm-enter {
+    animation: pmFadeSlideIn var(--pm-duration-normal, 220ms) var(--pm-ease-decelerate, cubic-bezier(0.16, 1, 0.3, 1)) both;
+  }
+}
+
+.pm-surface-hover {
+  transition:
+    border-color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1)),
+    background-color var(--pm-duration-fast, 160ms) var(--pm-ease-standard, cubic-bezier(0.2, 0, 0, 1));
+}
+
+.pm-surface-hover:hover {
+  border-color: var(--pm-border-strong);
+}
+
+@keyframes pmFadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-card-new,
+  .animate-soft-pulse {
+    animation: none !important;
+  }
+}
