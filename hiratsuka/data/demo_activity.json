@@ -6,9 +6,9 @@
   "activePeriodId": "2026-12",
   "productMode": "MUNICIPAL_ELECTION",
   "periodPolicy": "CONTRACT_FIXED",
-  "contractStartAt": "2026-10-24T00:00:00+09:00",
-  "contractEndAt": "2027-02-21T23:59:59+09:00",
-  "generatedReferenceDate": "2026-12-23",
+  "contractStartAt": "2026-10-25T00:00:00+09:00",
+  "contractEndAt": "2027-02-22T23:59:59+09:00",
+  "generatedReferenceDate": "2026-12-24",
   "currentUser": {
     "staffId": "S001",
     "staffName": "山下 誠"
@@ -25,252 +25,252 @@
     {
       "id": "S001",
       "name": "山下 誠",
-      "registeredAt": "2026-11-01T00:29:00+09:00"
+      "registeredAt": "2026-11-02T00:29:00+09:00"
     },
     {
       "id": "S002",
       "name": "鈴木 哲也",
-      "registeredAt": "2026-10-25T23:59:00+09:00"
+      "registeredAt": "2026-10-26T23:59:00+09:00"
     },
     {
       "id": "S003",
       "name": "佐々木 萌",
-      "registeredAt": "2026-10-27T17:07:00+09:00"
+      "registeredAt": "2026-10-28T17:07:00+09:00"
     },
     {
       "id": "S004",
       "name": "清水 慎吾",
-      "registeredAt": "2026-10-25T13:48:00+09:00"
+      "registeredAt": "2026-10-26T13:48:00+09:00"
     },
     {
       "id": "S005",
       "name": "長谷川 翔太",
-      "registeredAt": "2026-10-31T21:56:00+09:00"
+      "registeredAt": "2026-11-01T21:56:00+09:00"
     },
     {
       "id": "S006",
       "name": "森 光",
-      "registeredAt": "2026-10-29T04:09:00+09:00"
+      "registeredAt": "2026-10-30T04:09:00+09:00"
     },
     {
       "id": "S007",
       "name": "岡田 亮太",
-      "registeredAt": "2026-10-27T21:52:00+09:00"
+      "registeredAt": "2026-10-28T21:52:00+09:00"
     },
     {
       "id": "S008",
       "name": "前田 奈々",
-      "registeredAt": "2026-10-31T05:22:00+09:00"
+      "registeredAt": "2026-11-01T05:22:00+09:00"
     },
     {
       "id": "S009",
       "name": "小林 紗季",
-      "registeredAt": "2026-10-26T00:55:00+09:00"
+      "registeredAt": "2026-10-27T00:55:00+09:00"
     },
     {
       "id": "S010",
       "name": "井上 里奈",
-      "registeredAt": "2026-10-26T17:22:00+09:00"
+      "registeredAt": "2026-10-27T17:22:00+09:00"
     },
     {
       "id": "S011",
       "name": "後藤 絵里",
-      "registeredAt": "2026-11-05T10:00:00+09:00"
+      "registeredAt": "2026-11-06T10:00:00+09:00"
     },
     {
       "id": "S012",
       "name": "中村 杏奈",
-      "registeredAt": "2026-11-30T04:03:00+09:00"
+      "registeredAt": "2026-12-01T04:03:00+09:00"
     },
     {
       "id": "S013",
       "name": "中島 由美",
-      "registeredAt": "2026-11-10T17:40:00+09:00"
+      "registeredAt": "2026-11-11T17:40:00+09:00"
     },
     {
       "id": "S014",
       "name": "山口 雄太",
-      "registeredAt": "2026-11-11T05:10:00+09:00"
+      "registeredAt": "2026-11-12T05:10:00+09:00"
     },
     {
       "id": "S015",
       "name": "橋本 愛美",
-      "registeredAt": "2026-11-29T19:15:00+09:00"
+      "registeredAt": "2026-11-30T19:15:00+09:00"
     },
     {
       "id": "S016",
       "name": "山崎 陽菜",
-      "registeredAt": "2026-11-14T15:22:00+09:00"
+      "registeredAt": "2026-11-15T15:22:00+09:00"
     },
     {
       "id": "S017",
       "name": "佐藤 慶太",
-      "registeredAt": "2026-10-25T12:22:00+09:00"
+      "registeredAt": "2026-10-26T12:22:00+09:00"
     },
     {
       "id": "S018",
       "name": "高橋 琴音",
-      "registeredAt": "2026-10-24T05:21:00+09:00"
+      "registeredAt": "2026-10-25T05:21:00+09:00"
     },
     {
       "id": "S019",
       "name": "吉田 麻衣",
-      "registeredAt": "2026-11-05T18:55:00+09:00"
+      "registeredAt": "2026-11-06T18:55:00+09:00"
     },
     {
       "id": "S020",
       "name": "林 悠斗",
-      "registeredAt": "2026-11-08T00:58:00+09:00"
+      "registeredAt": "2026-11-09T00:58:00+09:00"
     },
     {
       "id": "S021",
       "name": "小川 大輔",
-      "registeredAt": "2026-10-27T05:10:00+09:00"
+      "registeredAt": "2026-10-28T05:10:00+09:00"
     },
     {
       "id": "S022",
       "name": "斎藤 千尋",
-      "registeredAt": "2026-11-02T03:19:00+09:00"
+      "registeredAt": "2026-11-03T03:19:00+09:00"
     },
     {
       "id": "S023",
       "name": "阿部 明日香",
-      "registeredAt": "2026-10-31T13:13:00+09:00"
+      "registeredAt": "2026-11-01T13:13:00+09:00"
     },
     {
       "id": "S024",
       "name": "山本 結衣",
-      "registeredAt": "2026-11-12T20:04:00+09:00"
+      "registeredAt": "2026-11-13T20:04:00+09:00"
     },
     {
       "id": "S025",
       "name": "近藤 浩二",
-      "registeredAt": "2026-11-08T22:28:00+09:00"
+      "registeredAt": "2026-11-09T22:28:00+09:00"
     },
     {
       "id": "S026",
       "name": "藤田 彩花",
-      "registeredAt": "2026-11-14T11:21:00+09:00"
+      "registeredAt": "2026-11-15T11:21:00+09:00"
     },
     {
       "id": "S027",
       "name": "田中 智也",
-      "registeredAt": "2026-10-27T01:37:00+09:00"
+      "registeredAt": "2026-10-28T01:37:00+09:00"
     },
     {
       "id": "S028",
       "name": "遠藤 真由",
-      "registeredAt": "2026-12-08T18:05:00+09:00"
+      "registeredAt": "2026-12-09T18:05:00+09:00"
     },
     {
       "id": "S029",
       "name": "伊藤 健一",
-      "registeredAt": "2026-12-03T04:50:00+09:00"
+      "registeredAt": "2026-12-04T04:50:00+09:00"
     },
     {
       "id": "S030",
       "name": "池田 美咲",
-      "registeredAt": "2026-12-07T11:44:00+09:00"
+      "registeredAt": "2026-12-08T11:44:00+09:00"
     },
     {
       "id": "S031",
       "name": "石井 優子",
-      "registeredAt": "2026-11-12T10:36:00+09:00"
+      "registeredAt": "2026-11-13T10:36:00+09:00"
     },
     {
       "id": "S032",
       "name": "渡辺 学",
-      "registeredAt": "2026-11-24T15:09:00+09:00"
+      "registeredAt": "2026-11-25T15:09:00+09:00"
     },
     {
       "id": "S033",
       "name": "石川 香織",
-      "registeredAt": "2026-11-09T04:35:00+09:00"
+      "registeredAt": "2026-11-10T04:35:00+09:00"
     },
     {
       "id": "S034",
       "name": "村上 さくら",
-      "registeredAt": "2026-11-13T11:32:00+09:00"
+      "registeredAt": "2026-11-14T11:32:00+09:00"
     },
     {
       "id": "S035",
       "name": "加藤 和也",
-      "registeredAt": "2026-10-30T06:09:00+09:00"
+      "registeredAt": "2026-10-31T06:09:00+09:00"
     },
     {
       "id": "S036",
       "name": "坂本 拓海",
-      "registeredAt": "2026-10-25T03:30:00+09:00"
+      "registeredAt": "2026-10-26T03:30:00+09:00"
     },
     {
       "id": "S037",
       "name": "松本 修",
-      "registeredAt": "2026-11-03T12:02:00+09:00"
+      "registeredAt": "2026-11-04T12:02:00+09:00"
     },
     {
       "id": "S038",
       "name": "青木 直樹",
-      "registeredAt": "2026-11-14T05:11:00+09:00"
+      "registeredAt": "2026-11-15T05:11:00+09:00"
     },
     {
       "id": "S039",
       "name": "山田 剛",
-      "registeredAt": "2026-11-06T02:25:00+09:00"
+      "registeredAt": "2026-11-07T02:25:00+09:00"
     },
     {
       "id": "S040",
       "name": "木村 隆",
-      "registeredAt": "2026-10-25T13:52:00+09:00"
+      "registeredAt": "2026-10-26T13:52:00+09:00"
     },
     {
       "id": "S041",
       "name": "鈴木 真由",
-      "registeredAt": "2026-11-05T14:24:00+09:00"
+      "registeredAt": "2026-11-06T14:24:00+09:00"
     },
     {
       "id": "S042",
       "name": "佐々木 健一",
-      "registeredAt": "2026-11-22T16:45:00+09:00"
+      "registeredAt": "2026-11-23T16:45:00+09:00"
     },
     {
       "id": "S043",
       "name": "清水 美咲",
-      "registeredAt": "2026-11-05T19:00:00+09:00"
+      "registeredAt": "2026-11-06T19:00:00+09:00"
     },
     {
       "id": "S044",
       "name": "長谷川 優子",
-      "registeredAt": "2026-11-01T06:17:00+09:00"
+      "registeredAt": "2026-11-02T06:17:00+09:00"
     },
     {
       "id": "S045",
       "name": "森 学",
-      "registeredAt": "2026-10-25T00:32:00+09:00"
+      "registeredAt": "2026-10-26T00:32:00+09:00"
     },
     {
       "id": "S046",
       "name": "岡田 香織",
-      "registeredAt": "2026-10-26T19:58:00+09:00"
+      "registeredAt": "2026-10-27T19:58:00+09:00"
     },
     {
       "id": "S047",
       "name": "前田 さくら",
-      "registeredAt": "2026-11-03T23:33:00+09:00"
+      "registeredAt": "2026-11-04T23:33:00+09:00"
     },
     {
       "id": "S048",
       "name": "小林 和也",
-      "registeredAt": "2026-10-28T17:16:00+09:00"
+      "registeredAt": "2026-10-29T17:16:00+09:00"
     },
     {
       "id": "S049",
       "name": "井上 拓海",
-      "registeredAt": "2026-10-26T16:39:00+09:00"
+      "registeredAt": "2026-10-27T16:39:00+09:00"
     },
     {
       "id": "S050",
       "name": "後藤 修",
-      "registeredAt": "2026-11-06T21:34:00+09:00"
+      "registeredAt": "2026-11-07T21:34:00+09:00"
     }
   ],
   "stocks": [
@@ -281,7 +281,7 @@
       "staffName": "山下 誠",
       "location": "平塚市",
       "count": 2000,
-      "updatedAt": "12/20 15:58"
+      "updatedAt": "12/21 15:58"
     },
     {
       "id": "DEMO_STK_002",
@@ -299,7 +299,7 @@
       "staffName": "佐々木 萌",
       "location": "平塚市",
       "count": 1500,
-      "updatedAt": "12/21 18:43"
+      "updatedAt": "12/22 18:43"
     },
     {
       "id": "DEMO_STK_004",
@@ -317,7 +317,7 @@
       "staffName": "長谷川 翔太",
       "location": "平塚市",
       "count": 1000,
-      "updatedAt": "12/16 17:11"
+      "updatedAt": "12/17 17:11"
     },
     {
       "id": "DEMO_STK_006",
@@ -350,7 +350,7 @@
   "transferRequests": [
     {
       "rowNumber": 1,
-      "requestTime": "2026-12-22 11:30:00",
+      "requestTime": "2026-12-23 11:30:00",
       "requesterId": "S047",
       "requesterName": "前田 さくら",
       "holderId": "S001",
@@ -372,7 +372,7 @@
     },
     {
       "rowNumber": 3,
-      "requestTime": "2026-12-22 15:27:00",
+      "requestTime": "2026-12-23 15:27:00",
       "requesterId": "S026",
       "requesterName": "藤田 彩花",
       "holderId": "S004",
@@ -383,7 +383,7 @@
     },
     {
       "rowNumber": 4,
-      "requestTime": "2026-12-23 10:03:00",
+      "requestTime": "2026-12-24 09:03:00",
       "requesterId": "S029",
       "requesterName": "伊藤 健一",
       "holderId": "S003",
@@ -395,6 +395,13 @@
   ],
   "bulletinPosts": [
     {
+      "id": "DEMO_POST_003",
+      "staffId": "S003",
+      "staffName": "佐々木 萌",
+      "message": "西八幡三丁目の配布時に郵便受けへの『投函お断り』表示が数件ありました。確認しながら進めると安心です。",
+      "updatedAt": "2026-12-23 14:24"
+    },
+    {
       "id": "DEMO_POST_004",
       "staffId": "S004",
       "staffName": "清水 慎吾",
@@ -402,11 +409,11 @@
       "updatedAt": "2026-12-23 09:21"
     },
     {
-      "id": "DEMO_POST_003",
-      "staffId": "S003",
-      "staffName": "佐々木 萌",
-      "message": "西八幡三丁目の配布時に郵便受けへの『投函お断り』表示が数件ありました。確認しながら進めると安心です。",
-      "updatedAt": "2026-12-22 14:24"
+      "id": "DEMO_POST_001",
+      "staffId": "S006",
+      "staffName": "森 光",
+      "message": "今週の日曜日にポスティングをしようと思います！南原一丁目周辺で一緒にできる方いませんか？",
+      "updatedAt": "2026-12-17 09:04"
     },
     {
       "id": "DEMO_POST_005",
@@ -414,13 +421,6 @@
       "staffName": "長谷川 翔太",
       "message": "夕方は暗くなるのが早くなってきました。平塚市内で活動される際は明るい時間帯で安全にお願いします。",
       "updatedAt": "2026-12-16 10:57"
-    },
-    {
-      "id": "DEMO_POST_001",
-      "staffId": "S006",
-      "staffName": "森 光",
-      "message": "今週の日曜日にポスティングをしようと思います！南原一丁目周辺で一緒にできる方いませんか？",
-      "updatedAt": "2026-12-16 09:04"
     },
     {
       "id": "DEMO_POST_002",
@@ -442,8 +442,8 @@
       "isPositive": true,
       "staffId": "S032",
       "staffName": "渡辺 学",
-      "occurredAt": "2026-12-23T18:00:00+09:00",
-      "time": "12/23 18:00",
+      "occurredAt": "2026-12-24T13:00:00+09:00",
+      "time": "12/24 13:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -459,8 +459,8 @@
       "isPositive": true,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "occurredAt": "2026-12-22T16:58:00+09:00",
-      "time": "12/22 16:58",
+      "occurredAt": "2026-12-23T16:58:00+09:00",
+      "time": "12/23 16:58",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -476,8 +476,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "occurredAt": "2026-12-22T14:00:00+09:00",
-      "time": "12/22 14:00",
+      "occurredAt": "2026-12-23T14:00:00+09:00",
+      "time": "12/23 14:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -493,8 +493,8 @@
       "isPositive": true,
       "staffId": "S044",
       "staffName": "長谷川 優子",
-      "occurredAt": "2026-12-22T12:59:00+09:00",
-      "time": "12/22 12:59",
+      "occurredAt": "2026-12-23T12:59:00+09:00",
+      "time": "12/23 12:59",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -510,8 +510,8 @@
       "isPositive": true,
       "staffId": "S026",
       "staffName": "藤田 彩花",
-      "occurredAt": "2026-12-21T15:05:00+09:00",
-      "time": "12/21 15:05",
+      "occurredAt": "2026-12-22T15:05:00+09:00",
+      "time": "12/22 15:05",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -527,8 +527,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-12-20T18:25:00+09:00",
-      "time": "12/20 18:25",
+      "occurredAt": "2026-12-21T18:25:00+09:00",
+      "time": "12/21 18:25",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -544,8 +544,8 @@
       "isPositive": true,
       "staffId": "S013",
       "staffName": "中島 由美",
-      "occurredAt": "2026-12-20T15:40:00+09:00",
-      "time": "12/20 15:40",
+      "occurredAt": "2026-12-21T15:40:00+09:00",
+      "time": "12/21 15:40",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -561,8 +561,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-12-18T18:45:00+09:00",
-      "time": "12/18 18:45",
+      "occurredAt": "2026-12-19T18:45:00+09:00",
+      "time": "12/19 18:45",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -578,8 +578,8 @@
       "isPositive": true,
       "staffId": "S012",
       "staffName": "中村 杏奈",
-      "occurredAt": "2026-12-18T15:28:00+09:00",
-      "time": "12/18 15:28",
+      "occurredAt": "2026-12-19T15:28:00+09:00",
+      "time": "12/19 15:28",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -595,8 +595,8 @@
       "isPositive": true,
       "staffId": "S006",
       "staffName": "森 光",
-      "occurredAt": "2026-12-18T13:39:00+09:00",
-      "time": "12/18 13:39",
+      "occurredAt": "2026-12-19T13:39:00+09:00",
+      "time": "12/19 13:39",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -612,8 +612,8 @@
       "isPositive": true,
       "staffId": "S008",
       "staffName": "前田 奈々",
-      "occurredAt": "2026-12-18T12:38:00+09:00",
-      "time": "12/18 12:38",
+      "occurredAt": "2026-12-19T12:38:00+09:00",
+      "time": "12/19 12:38",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -629,8 +629,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "occurredAt": "2026-12-18T10:55:00+09:00",
-      "time": "12/18 10:55",
+      "occurredAt": "2026-12-19T10:55:00+09:00",
+      "time": "12/19 10:55",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -646,8 +646,8 @@
       "isPositive": true,
       "staffId": "S009",
       "staffName": "小林 紗季",
-      "occurredAt": "2026-12-18T09:56:00+09:00",
-      "time": "12/18 09:56",
+      "occurredAt": "2026-12-19T09:56:00+09:00",
+      "time": "12/19 09:56",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -663,8 +663,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "occurredAt": "2026-12-17T17:06:00+09:00",
-      "time": "12/17 17:06",
+      "occurredAt": "2026-12-18T17:06:00+09:00",
+      "time": "12/18 17:06",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -680,8 +680,8 @@
       "isPositive": true,
       "staffId": "S029",
       "staffName": "伊藤 健一",
-      "occurredAt": "2026-12-17T16:31:00+09:00",
-      "time": "12/17 16:31",
+      "occurredAt": "2026-12-18T16:31:00+09:00",
+      "time": "12/18 16:31",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -697,8 +697,8 @@
       "isPositive": true,
       "staffId": "S037",
       "staffName": "松本 修",
-      "occurredAt": "2026-12-17T09:13:00+09:00",
-      "time": "12/17 09:13",
+      "occurredAt": "2026-12-18T09:13:00+09:00",
+      "time": "12/18 09:13",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -714,8 +714,8 @@
       "isPositive": true,
       "staffId": "S025",
       "staffName": "近藤 浩二",
-      "occurredAt": "2026-12-16T18:50:00+09:00",
-      "time": "12/16 18:50",
+      "occurredAt": "2026-12-17T18:50:00+09:00",
+      "time": "12/17 18:50",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -731,8 +731,8 @@
       "isPositive": true,
       "staffId": "S018",
       "staffName": "高橋 琴音",
-      "occurredAt": "2026-12-16T09:09:00+09:00",
-      "time": "12/16 09:09",
+      "occurredAt": "2026-12-17T09:09:00+09:00",
+      "time": "12/17 09:09",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -748,8 +748,8 @@
       "isPositive": true,
       "staffId": "S031",
       "staffName": "石井 優子",
-      "occurredAt": "2026-12-15T16:27:00+09:00",
-      "time": "12/15 16:27",
+      "occurredAt": "2026-12-16T16:27:00+09:00",
+      "time": "12/16 16:27",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -765,8 +765,8 @@
       "isPositive": true,
       "staffId": "S010",
       "staffName": "井上 里奈",
-      "occurredAt": "2026-12-15T12:41:00+09:00",
-      "time": "12/15 12:41",
+      "occurredAt": "2026-12-16T12:41:00+09:00",
+      "time": "12/16 12:41",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -782,8 +782,8 @@
       "isPositive": true,
       "staffId": "S043",
       "staffName": "清水 美咲",
-      "occurredAt": "2026-12-15T12:36:00+09:00",
-      "time": "12/15 12:36",
+      "occurredAt": "2026-12-16T12:36:00+09:00",
+      "time": "12/16 12:36",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -799,8 +799,8 @@
       "isPositive": true,
       "staffId": "S041",
       "staffName": "鈴木 真由",
-      "occurredAt": "2026-12-14T10:07:00+09:00",
-      "time": "12/14 10:07",
+      "occurredAt": "2026-12-15T10:07:00+09:00",
+      "time": "12/15 10:07",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -816,8 +816,8 @@
       "isPositive": true,
       "staffId": "S039",
       "staffName": "山田 剛",
-      "occurredAt": "2026-12-14T09:14:00+09:00",
-      "time": "12/14 09:14",
+      "occurredAt": "2026-12-15T09:14:00+09:00",
+      "time": "12/15 09:14",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -833,8 +833,8 @@
       "isPositive": true,
       "staffId": "S046",
       "staffName": "岡田 香織",
-      "occurredAt": "2026-12-13T13:29:00+09:00",
-      "time": "12/13 13:29",
+      "occurredAt": "2026-12-14T13:29:00+09:00",
+      "time": "12/14 13:29",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -850,8 +850,8 @@
       "isPositive": true,
       "staffId": "S048",
       "staffName": "小林 和也",
-      "occurredAt": "2026-12-13T10:56:00+09:00",
-      "time": "12/13 10:56",
+      "occurredAt": "2026-12-14T10:56:00+09:00",
+      "time": "12/14 10:56",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -867,8 +867,8 @@
       "isPositive": true,
       "staffId": "S047",
       "staffName": "前田 さくら",
-      "occurredAt": "2026-12-11T18:45:00+09:00",
-      "time": "12/11 18:45",
+      "occurredAt": "2026-12-12T18:45:00+09:00",
+      "time": "12/12 18:45",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -884,8 +884,8 @@
       "isPositive": true,
       "staffId": "S035",
       "staffName": "加藤 和也",
-      "occurredAt": "2026-12-11T13:00:00+09:00",
-      "time": "12/11 13:00",
+      "occurredAt": "2026-12-12T13:00:00+09:00",
+      "time": "12/12 13:00",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -901,8 +901,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "occurredAt": "2026-12-10T16:34:00+09:00",
-      "time": "12/10 16:34",
+      "occurredAt": "2026-12-11T16:34:00+09:00",
+      "time": "12/11 16:34",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -918,8 +918,8 @@
       "isPositive": true,
       "staffId": "S045",
       "staffName": "森 学",
-      "occurredAt": "2026-12-09T17:47:00+09:00",
-      "time": "12/09 17:47",
+      "occurredAt": "2026-12-10T17:47:00+09:00",
+      "time": "12/10 17:47",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -935,8 +935,8 @@
       "isPositive": true,
       "staffId": "S028",
       "staffName": "遠藤 真由",
-      "occurredAt": "2026-12-09T14:47:00+09:00",
-      "time": "12/09 14:47",
+      "occurredAt": "2026-12-10T14:47:00+09:00",
+      "time": "12/10 14:47",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -952,8 +952,8 @@
       "isPositive": true,
       "staffId": "S038",
       "staffName": "青木 直樹",
-      "occurredAt": "2026-12-09T11:36:00+09:00",
-      "time": "12/09 11:36",
+      "occurredAt": "2026-12-10T11:36:00+09:00",
+      "time": "12/10 11:36",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -969,8 +969,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "occurredAt": "2026-12-09T11:14:00+09:00",
-      "time": "12/09 11:14",
+      "occurredAt": "2026-12-10T11:14:00+09:00",
+      "time": "12/10 11:14",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -986,8 +986,8 @@
       "isPositive": true,
       "staffId": "S040",
       "staffName": "木村 隆",
-      "occurredAt": "2026-12-09T09:55:00+09:00",
-      "time": "12/09 09:55",
+      "occurredAt": "2026-12-10T09:55:00+09:00",
+      "time": "12/10 09:55",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1003,8 +1003,8 @@
       "isPositive": true,
       "staffId": "S007",
       "staffName": "岡田 亮太",
-      "occurredAt": "2026-12-09T09:17:00+09:00",
-      "time": "12/09 09:17",
+      "occurredAt": "2026-12-10T09:17:00+09:00",
+      "time": "12/10 09:17",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1020,8 +1020,8 @@
       "isPositive": false,
       "staffId": "S034",
       "staffName": "村上 さくら",
-      "occurredAt": "2026-12-08T17:38:00+09:00",
-      "time": "12/08 17:38",
+      "occurredAt": "2026-12-09T17:38:00+09:00",
+      "time": "12/09 17:38",
       "note": "事前確認のみ実施（集合住宅の掲示ルール確認のため配布保留）。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1037,8 +1037,8 @@
       "isPositive": true,
       "staffId": "S042",
       "staffName": "佐々木 健一",
-      "occurredAt": "2026-12-08T17:19:00+09:00",
-      "time": "12/08 17:19",
+      "occurredAt": "2026-12-09T17:19:00+09:00",
+      "time": "12/09 17:19",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1054,8 +1054,8 @@
       "isPositive": true,
       "staffId": "S030",
       "staffName": "池田 美咲",
-      "occurredAt": "2026-12-08T16:25:00+09:00",
-      "time": "12/08 16:25",
+      "occurredAt": "2026-12-09T16:25:00+09:00",
+      "time": "12/09 16:25",
       "note": "夕方の雨天前に主要区画まで完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1071,8 +1071,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "occurredAt": "2026-12-08T12:45:00+09:00",
-      "time": "12/08 12:45",
+      "occurredAt": "2026-12-09T12:45:00+09:00",
+      "time": "12/09 12:45",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1088,8 +1088,8 @@
       "isPositive": true,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "occurredAt": "2026-12-08T10:48:00+09:00",
-      "time": "12/08 10:48",
+      "occurredAt": "2026-12-09T10:48:00+09:00",
+      "time": "12/09 10:48",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1105,8 +1105,8 @@
       "isPositive": true,
       "staffId": "S034",
       "staffName": "村上 さくら",
-      "occurredAt": "2026-12-07T16:55:00+09:00",
-      "time": "12/07 16:55",
+      "occurredAt": "2026-12-08T16:55:00+09:00",
+      "time": "12/08 16:55",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1122,8 +1122,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-12-07T13:39:00+09:00",
-      "time": "12/07 13:39",
+      "occurredAt": "2026-12-08T13:39:00+09:00",
+      "time": "12/08 13:39",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1139,8 +1139,8 @@
       "isPositive": true,
       "staffId": "S050",
       "staffName": "後藤 修",
-      "occurredAt": "2026-12-07T09:26:00+09:00",
-      "time": "12/07 09:26",
+      "occurredAt": "2026-12-08T09:26:00+09:00",
+      "time": "12/08 09:26",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1156,8 +1156,8 @@
       "isPositive": true,
       "staffId": "S027",
       "staffName": "田中 智也",
-      "occurredAt": "2026-12-06T17:15:00+09:00",
-      "time": "12/06 17:15",
+      "occurredAt": "2026-12-07T17:15:00+09:00",
+      "time": "12/07 17:15",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1173,8 +1173,8 @@
       "isPositive": true,
       "staffId": "S006",
       "staffName": "森 光",
-      "occurredAt": "2026-12-06T13:52:00+09:00",
-      "time": "12/06 13:52",
+      "occurredAt": "2026-12-07T13:52:00+09:00",
+      "time": "12/07 13:52",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1190,8 +1190,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "occurredAt": "2026-12-06T13:03:00+09:00",
-      "time": "12/06 13:03",
+      "occurredAt": "2026-12-07T13:03:00+09:00",
+      "time": "12/07 13:03",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1207,8 +1207,8 @@
       "isPositive": true,
       "staffId": "S019",
       "staffName": "吉田 麻衣",
-      "occurredAt": "2026-12-06T11:00:00+09:00",
-      "time": "12/06 11:00",
+      "occurredAt": "2026-12-07T11:00:00+09:00",
+      "time": "12/07 11:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1224,8 +1224,8 @@
       "isPositive": true,
       "staffId": "S049",
       "staffName": "井上 拓海",
-      "occurredAt": "2026-12-05T18:29:00+09:00",
-      "time": "12/05 18:29",
+      "occurredAt": "2026-12-06T18:29:00+09:00",
+      "time": "12/06 18:29",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1241,8 +1241,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "occurredAt": "2026-12-05T17:03:00+09:00",
-      "time": "12/05 17:03",
+      "occurredAt": "2026-12-06T17:03:00+09:00",
+      "time": "12/06 17:03",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1258,8 +1258,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "occurredAt": "2026-12-05T14:30:00+09:00",
-      "time": "12/05 14:30",
+      "occurredAt": "2026-12-06T14:30:00+09:00",
+      "time": "12/06 14:30",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1275,8 +1275,8 @@
       "isPositive": true,
       "staffId": "S009",
       "staffName": "小林 紗季",
-      "occurredAt": "2026-12-05T11:06:00+09:00",
-      "time": "12/05 11:06",
+      "occurredAt": "2026-12-06T11:06:00+09:00",
+      "time": "12/06 11:06",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1292,8 +1292,8 @@
       "isPositive": true,
       "staffId": "S008",
       "staffName": "前田 奈々",
-      "occurredAt": "2026-12-05T10:16:00+09:00",
-      "time": "12/05 10:16",
+      "occurredAt": "2026-12-06T10:16:00+09:00",
+      "time": "12/06 10:16",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1309,8 +1309,8 @@
       "isPositive": true,
       "staffId": "S007",
       "staffName": "岡田 亮太",
-      "occurredAt": "2026-12-05T09:44:00+09:00",
-      "time": "12/05 09:44",
+      "occurredAt": "2026-12-06T09:44:00+09:00",
+      "time": "12/06 09:44",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1326,8 +1326,8 @@
       "isPositive": true,
       "staffId": "S036",
       "staffName": "坂本 拓海",
-      "occurredAt": "2026-12-04T14:12:00+09:00",
-      "time": "12/04 14:12",
+      "occurredAt": "2026-12-05T14:12:00+09:00",
+      "time": "12/05 14:12",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1343,8 +1343,8 @@
       "isPositive": true,
       "staffId": "S015",
       "staffName": "橋本 愛美",
-      "occurredAt": "2026-12-03T11:35:00+09:00",
-      "time": "12/03 11:35",
+      "occurredAt": "2026-12-04T11:35:00+09:00",
+      "time": "12/04 11:35",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1360,8 +1360,8 @@
       "isPositive": true,
       "staffId": "S021",
       "staffName": "小川 大輔",
-      "occurredAt": "2026-12-02T16:59:00+09:00",
-      "time": "12/02 16:59",
+      "occurredAt": "2026-12-03T16:59:00+09:00",
+      "time": "12/03 16:59",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1377,8 +1377,8 @@
       "isPositive": true,
       "staffId": "S033",
       "staffName": "石川 香織",
-      "occurredAt": "2026-12-02T14:29:00+09:00",
-      "time": "12/02 14:29",
+      "occurredAt": "2026-12-03T14:29:00+09:00",
+      "time": "12/03 14:29",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1394,8 +1394,8 @@
       "isPositive": true,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "occurredAt": "2026-12-01T14:56:00+09:00",
-      "time": "12/01 14:56",
+      "occurredAt": "2026-12-02T14:56:00+09:00",
+      "time": "12/02 14:56",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1411,8 +1411,8 @@
       "isPositive": true,
       "staffId": "S010",
       "staffName": "井上 里奈",
-      "occurredAt": "2026-12-01T14:22:00+09:00",
-      "time": "12/01 14:22",
+      "occurredAt": "2026-12-02T14:22:00+09:00",
+      "time": "12/02 14:22",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1428,8 +1428,8 @@
       "isPositive": true,
       "staffId": "S020",
       "staffName": "林 悠斗",
-      "occurredAt": "2026-11-30T18:13:00+09:00",
-      "time": "11/30 18:13",
+      "occurredAt": "2026-12-01T18:13:00+09:00",
+      "time": "12/01 18:13",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1445,8 +1445,8 @@
       "isPositive": true,
       "staffId": "S042",
       "staffName": "佐々木 健一",
-      "occurredAt": "2026-11-30T17:28:00+09:00",
-      "time": "11/30 17:28",
+      "occurredAt": "2026-12-01T17:28:00+09:00",
+      "time": "12/01 17:28",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1462,8 +1462,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-11-30T10:39:00+09:00",
-      "time": "11/30 10:39",
+      "occurredAt": "2026-12-01T10:39:00+09:00",
+      "time": "12/01 10:39",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1479,8 +1479,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "occurredAt": "2026-11-29T09:54:00+09:00",
-      "time": "11/29 09:54",
+      "occurredAt": "2026-11-30T09:54:00+09:00",
+      "time": "11/30 09:54",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1496,8 +1496,8 @@
       "isPositive": true,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "occurredAt": "2026-11-28T17:40:00+09:00",
-      "time": "11/28 17:40",
+      "occurredAt": "2026-11-29T17:40:00+09:00",
+      "time": "11/29 17:40",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1513,8 +1513,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-11-28T10:39:00+09:00",
-      "time": "11/28 10:39",
+      "occurredAt": "2026-11-29T10:39:00+09:00",
+      "time": "11/29 10:39",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1530,8 +1530,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "occurredAt": "2026-11-27T16:31:00+09:00",
-      "time": "11/27 16:31",
+      "occurredAt": "2026-11-28T16:31:00+09:00",
+      "time": "11/28 16:31",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1547,8 +1547,8 @@
       "isPositive": true,
       "staffId": "S038",
       "staffName": "青木 直樹",
-      "occurredAt": "2026-11-27T12:24:00+09:00",
-      "time": "11/27 12:24",
+      "occurredAt": "2026-11-28T12:24:00+09:00",
+      "time": "11/28 12:24",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1564,8 +1564,8 @@
       "isPositive": true,
       "staffId": "S050",
       "staffName": "後藤 修",
-      "occurredAt": "2026-11-27T09:14:00+09:00",
-      "time": "11/27 09:14",
+      "occurredAt": "2026-11-28T09:14:00+09:00",
+      "time": "11/28 09:14",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1581,8 +1581,8 @@
       "isPositive": true,
       "staffId": "S046",
       "staffName": "岡田 香織",
-      "occurredAt": "2026-11-26T16:33:00+09:00",
-      "time": "11/26 16:33",
+      "occurredAt": "2026-11-27T16:33:00+09:00",
+      "time": "11/27 16:33",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1598,8 +1598,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "occurredAt": "2026-11-26T16:10:00+09:00",
-      "time": "11/26 16:10",
+      "occurredAt": "2026-11-27T16:10:00+09:00",
+      "time": "11/27 16:10",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1615,8 +1615,8 @@
       "isPositive": true,
       "staffId": "S017",
       "staffName": "佐藤 慶太",
-      "occurredAt": "2026-11-26T09:25:00+09:00",
-      "time": "11/26 09:25",
+      "occurredAt": "2026-11-27T09:25:00+09:00",
+      "time": "11/27 09:25",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1632,8 +1632,8 @@
       "isPositive": true,
       "staffId": "S039",
       "staffName": "山田 剛",
-      "occurredAt": "2026-11-25T11:51:00+09:00",
-      "time": "11/25 11:51",
+      "occurredAt": "2026-11-26T11:51:00+09:00",
+      "time": "11/26 11:51",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1649,8 +1649,8 @@
       "isPositive": true,
       "staffId": "S032",
       "staffName": "渡辺 学",
-      "occurredAt": "2026-11-25T11:49:00+09:00",
-      "time": "11/25 11:49",
+      "occurredAt": "2026-11-26T11:49:00+09:00",
+      "time": "11/26 11:49",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1666,8 +1666,8 @@
       "isPositive": true,
       "staffId": "S022",
       "staffName": "斎藤 千尋",
-      "occurredAt": "2026-11-25T11:29:00+09:00",
-      "time": "11/25 11:29",
+      "occurredAt": "2026-11-26T11:29:00+09:00",
+      "time": "11/26 11:29",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1683,8 +1683,8 @@
       "isPositive": true,
       "staffId": "S034",
       "staffName": "村上 さくら",
-      "occurredAt": "2026-11-25T09:28:00+09:00",
-      "time": "11/25 09:28",
+      "occurredAt": "2026-11-26T09:28:00+09:00",
+      "time": "11/26 09:28",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1700,8 +1700,8 @@
       "isPositive": true,
       "staffId": "S040",
       "staffName": "木村 隆",
-      "occurredAt": "2026-11-24T09:16:00+09:00",
-      "time": "11/24 09:16",
+      "occurredAt": "2026-11-25T09:16:00+09:00",
+      "time": "11/25 09:16",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1717,8 +1717,8 @@
       "isPositive": true,
       "staffId": "S049",
       "staffName": "井上 拓海",
-      "occurredAt": "2026-11-23T15:29:00+09:00",
-      "time": "11/23 15:29",
+      "occurredAt": "2026-11-24T15:29:00+09:00",
+      "time": "11/24 15:29",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1734,8 +1734,8 @@
       "isPositive": true,
       "staffId": "S044",
       "staffName": "長谷川 優子",
-      "occurredAt": "2026-11-23T14:47:00+09:00",
-      "time": "11/23 14:47",
+      "occurredAt": "2026-11-24T14:47:00+09:00",
+      "time": "11/24 14:47",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1751,8 +1751,8 @@
       "isPositive": true,
       "staffId": "S006",
       "staffName": "森 光",
-      "occurredAt": "2026-11-22T18:59:00+09:00",
-      "time": "11/22 18:59",
+      "occurredAt": "2026-11-23T18:59:00+09:00",
+      "time": "11/23 18:59",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1768,8 +1768,8 @@
       "isPositive": false,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-11-22T18:53:00+09:00",
-      "time": "11/22 18:53",
+      "occurredAt": "2026-11-23T18:53:00+09:00",
+      "time": "11/23 18:53",
       "note": "周辺作業や通行規制により別日に振り替え。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1785,8 +1785,8 @@
       "isPositive": true,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "occurredAt": "2026-11-22T16:44:00+09:00",
-      "time": "11/22 16:44",
+      "occurredAt": "2026-11-23T16:44:00+09:00",
+      "time": "11/23 16:44",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1802,8 +1802,8 @@
       "isPositive": true,
       "staffId": "S014",
       "staffName": "山口 雄太",
-      "occurredAt": "2026-11-20T13:44:00+09:00",
-      "time": "11/20 13:44",
+      "occurredAt": "2026-11-21T13:44:00+09:00",
+      "time": "11/21 13:44",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1819,8 +1819,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-11-20T13:02:00+09:00",
-      "time": "11/20 13:02",
+      "occurredAt": "2026-11-21T13:02:00+09:00",
+      "time": "11/21 13:02",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1836,8 +1836,8 @@
       "isPositive": true,
       "staffId": "S024",
       "staffName": "山本 結衣",
-      "occurredAt": "2026-11-20T12:42:00+09:00",
-      "time": "11/20 12:42",
+      "occurredAt": "2026-11-21T12:42:00+09:00",
+      "time": "11/21 12:42",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1853,8 +1853,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "occurredAt": "2026-11-20T12:11:00+09:00",
-      "time": "11/20 12:11",
+      "occurredAt": "2026-11-21T12:11:00+09:00",
+      "time": "11/21 12:11",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1870,8 +1870,8 @@
       "isPositive": true,
       "staffId": "S047",
       "staffName": "前田 さくら",
-      "occurredAt": "2026-11-19T14:49:00+09:00",
-      "time": "11/19 14:49",
+      "occurredAt": "2026-11-20T14:49:00+09:00",
+      "time": "11/20 14:49",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1887,8 +1887,8 @@
       "isPositive": true,
       "staffId": "S016",
       "staffName": "山崎 陽菜",
-      "occurredAt": "2026-11-19T13:24:00+09:00",
-      "time": "11/19 13:24",
+      "occurredAt": "2026-11-20T13:24:00+09:00",
+      "time": "11/20 13:24",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1904,8 +1904,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "occurredAt": "2026-11-19T12:53:00+09:00",
-      "time": "11/19 12:53",
+      "occurredAt": "2026-11-20T12:53:00+09:00",
+      "time": "11/20 12:53",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1921,8 +1921,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "occurredAt": "2026-11-19T11:36:00+09:00",
-      "time": "11/19 11:36",
+      "occurredAt": "2026-11-20T11:36:00+09:00",
+      "time": "11/20 11:36",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1938,8 +1938,8 @@
       "isPositive": true,
       "staffId": "S035",
       "staffName": "加藤 和也",
-      "occurredAt": "2026-11-19T11:19:00+09:00",
-      "time": "11/19 11:19",
+      "occurredAt": "2026-11-20T11:19:00+09:00",
+      "time": "11/20 11:19",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1955,8 +1955,8 @@
       "isPositive": true,
       "staffId": "S043",
       "staffName": "清水 美咲",
-      "occurredAt": "2026-11-18T15:23:00+09:00",
-      "time": "11/18 15:23",
+      "occurredAt": "2026-11-19T15:23:00+09:00",
+      "time": "11/19 15:23",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1972,8 +1972,8 @@
       "isPositive": true,
       "staffId": "S048",
       "staffName": "小林 和也",
-      "occurredAt": "2026-11-18T12:31:00+09:00",
-      "time": "11/18 12:31",
+      "occurredAt": "2026-11-19T12:31:00+09:00",
+      "time": "11/19 12:31",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1989,8 +1989,8 @@
       "isPositive": true,
       "staffId": "S045",
       "staffName": "森 学",
-      "occurredAt": "2026-11-16T11:26:00+09:00",
-      "time": "11/16 11:26",
+      "occurredAt": "2026-11-17T11:26:00+09:00",
+      "time": "11/17 11:26",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2006,8 +2006,8 @@
       "isPositive": true,
       "staffId": "S031",
       "staffName": "石井 優子",
-      "occurredAt": "2026-11-15T09:51:00+09:00",
-      "time": "11/15 09:51",
+      "occurredAt": "2026-11-16T09:51:00+09:00",
+      "time": "11/16 09:51",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2023,8 +2023,8 @@
       "isPositive": true,
       "staffId": "S037",
       "staffName": "松本 修",
-      "occurredAt": "2026-11-14T14:18:00+09:00",
-      "time": "11/14 14:18",
+      "occurredAt": "2026-11-15T14:18:00+09:00",
+      "time": "11/15 14:18",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2040,8 +2040,8 @@
       "isPositive": true,
       "staffId": "S036",
       "staffName": "坂本 拓海",
-      "occurredAt": "2026-11-14T12:41:00+09:00",
-      "time": "11/14 12:41",
+      "occurredAt": "2026-11-15T12:41:00+09:00",
+      "time": "11/15 12:41",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2057,8 +2057,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "occurredAt": "2026-11-14T12:09:00+09:00",
-      "time": "11/14 12:09",
+      "occurredAt": "2026-11-15T12:09:00+09:00",
+      "time": "11/15 12:09",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2074,8 +2074,8 @@
       "isPositive": true,
       "staffId": "S010",
       "staffName": "井上 里奈",
-      "occurredAt": "2026-11-14T11:19:00+09:00",
-      "time": "11/14 11:19",
+      "occurredAt": "2026-11-15T11:19:00+09:00",
+      "time": "11/15 11:19",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2091,8 +2091,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "occurredAt": "2026-11-14T09:47:00+09:00",
-      "time": "11/14 09:47",
+      "occurredAt": "2026-11-15T09:47:00+09:00",
+      "time": "11/15 09:47",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2108,8 +2108,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "occurredAt": "2026-11-13T17:29:00+09:00",
-      "time": "11/13 17:29",
+      "occurredAt": "2026-11-14T17:29:00+09:00",
+      "time": "11/14 17:29",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2125,8 +2125,8 @@
       "isPositive": false,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-11-13T09:43:00+09:00",
-      "time": "11/13 09:43",
+      "occurredAt": "2026-11-14T09:43:00+09:00",
+      "time": "11/14 09:43",
       "note": "悪天候および強風のため途中撤収。次回晴れ日に再実施予定。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2142,8 +2142,8 @@
       "isPositive": true,
       "staffId": "S007",
       "staffName": "岡田 亮太",
-      "occurredAt": "2026-11-12T15:53:00+09:00",
-      "time": "11/12 15:53",
+      "occurredAt": "2026-11-13T15:53:00+09:00",
+      "time": "11/13 15:53",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2159,8 +2159,8 @@
       "isPositive": true,
       "staffId": "S011",
       "staffName": "後藤 絵里",
-      "occurredAt": "2026-11-11T17:37:00+09:00",
-      "time": "11/11 17:37",
+      "occurredAt": "2026-11-12T17:37:00+09:00",
+      "time": "11/12 17:37",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2176,8 +2176,8 @@
       "isPositive": true,
       "staffId": "S033",
       "staffName": "石川 香織",
-      "occurredAt": "2026-11-11T09:31:00+09:00",
-      "time": "11/11 09:31",
+      "occurredAt": "2026-11-12T09:31:00+09:00",
+      "time": "11/12 09:31",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2193,8 +2193,8 @@
       "isPositive": true,
       "staffId": "S041",
       "staffName": "鈴木 真由",
-      "occurredAt": "2026-11-10T16:36:00+09:00",
-      "time": "11/10 16:36",
+      "occurredAt": "2026-11-11T16:36:00+09:00",
+      "time": "11/11 16:36",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2210,8 +2210,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "occurredAt": "2026-11-10T12:28:00+09:00",
-      "time": "11/10 12:28",
+      "occurredAt": "2026-11-11T12:28:00+09:00",
+      "time": "11/11 12:28",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2227,8 +2227,8 @@
       "isPositive": true,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "occurredAt": "2026-11-09T17:25:00+09:00",
-      "time": "11/09 17:25",
+      "occurredAt": "2026-11-10T17:25:00+09:00",
+      "time": "11/10 17:25",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2244,8 +2244,8 @@
       "isPositive": true,
       "staffId": "S023",
       "staffName": "阿部 明日香",
-      "occurredAt": "2026-11-09T16:59:00+09:00",
-      "time": "11/09 16:59",
+      "occurredAt": "2026-11-10T16:59:00+09:00",
+      "time": "11/10 16:59",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2261,8 +2261,8 @@
       "isPositive": true,
       "staffId": "S009",
       "staffName": "小林 紗季",
-      "occurredAt": "2026-11-09T10:01:00+09:00",
-      "time": "11/09 10:01",
+      "occurredAt": "2026-11-10T10:01:00+09:00",
+      "time": "11/10 10:01",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2278,8 +2278,8 @@
       "isPositive": true,
       "staffId": "S008",
       "staffName": "前田 奈々",
-      "occurredAt": "2026-11-09T09:58:00+09:00",
-      "time": "11/09 09:58",
+      "occurredAt": "2026-11-10T09:58:00+09:00",
+      "time": "11/10 09:58",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2782,7 +2782,7 @@
       "count": 26,
       "staffId": "S032",
       "staffName": "渡辺 学",
-      "time": "12/23 18:00"
+      "time": "12/24 13:00"
     },
     {
       "recordId": "DEMO_ACT_0002",
@@ -2792,7 +2792,7 @@
       "count": 108,
       "staffId": "S005",
       "staffName": "長谷川 翔太",
-      "time": "12/22 16:58"
+      "time": "12/23 16:58"
     },
     {
       "recordId": "DEMO_ACT_0003",
@@ -2802,7 +2802,7 @@
       "count": 91,
       "staffId": "S002",
       "staffName": "鈴木 哲也",
-      "time": "12/22 14:00"
+      "time": "12/23 14:00"
     },
     {
       "recordId": "DEMO_ACT_0004",
@@ -2812,7 +2812,7 @@
       "count": 30,
       "staffId": "S044",
       "staffName": "長谷川 優子",
-      "time": "12/22 12:59"
+      "time": "12/23 12:59"
     },
     {
       "recordId": "DEMO_ACT_0005",
@@ -2822,7 +2822,7 @@
       "count": 47,
       "staffId": "S026",
       "staffName": "藤田 彩花",
-      "time": "12/21 15:05"
+      "time": "12/22 15:05"
     },
     {
       "recordId": "DEMO_ACT_0006",
@@ -2832,7 +2832,7 @@
       "count": 99,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "time": "12/20 18:25"
+      "time": "12/21 18:25"
     },
     {
       "recordId": "DEMO_ACT_0007",
@@ -2842,7 +2842,7 @@
       "count": 58,
       "staffId": "S013",
       "staffName": "中島 由美",
-      "time": "12/20 15:40"
+      "time": "12/21 15:40"
     },
     {
       "recordId": "DEMO_ACT_0008",
@@ -2852,7 +2852,7 @@
       "count": 88,
       "staffId": "S004",
       "staffName": "清水 慎吾",
-      "time": "12/18 18:45"
+      "time": "12/19 18:45"
     },
     {
       "recordId": "DEMO_ACT_0009",
@@ -2862,7 +2862,7 @@
       "count": 59,
       "staffId": "S012",
       "staffName": "中村 杏奈",
-      "time": "12/18 15:28"
+      "time": "12/19 15:28"
     },
     {
       "recordId": "DEMO_ACT_0010",
@@ -2872,7 +2872,7 @@
       "count": 59,
       "staffId": "S006",
       "staffName": "森 光",
-      "time": "12/18 13:39"
+      "time": "12/19 13:39"
     },
     {
       "recordId": "DEMO_ACT_0011",
@@ -2882,7 +2882,7 @@
       "count": 78,
       "staffId": "S008",
       "staffName": "前田 奈々",
-      "time": "12/18 12:38"
+      "time": "12/19 12:38"
     },
     {
       "recordId": "DEMO_ACT_0012",
@@ -2892,7 +2892,7 @@
       "count": 111,
       "staffId": "S003",
       "staffName": "佐々木 萌",
-      "time": "12/18 10:55"
+      "time": "12/19 10:55"
     },
     {
       "recordId": "DEMO_ACT_0013",
@@ -2902,7 +2902,7 @@
       "count": 81,
       "staffId": "S009",
       "staffName": "小林 紗季",
-      "time": "12/18 09:56"
+      "time": "12/19 09:56"
     },
     {
       "recordId": "DEMO_ACT_0014",
@@ -2912,7 +2912,7 @@
       "count": 101,
       "staffId": "S001",
       "staffName": "山下 誠",
-      "time": "12/17 17:06"
+      "time": "12/18 17:06"
     },
     {
       "recordId": "DEMO_ACT_0015",
@@ -2922,7 +2922,7 @@
       "count": 40,
       "staffId": "S029",
       "staffName": "伊藤 健一",
-      "time": "12/17 16:31"
+      "time": "12/18 16:31"
     },
     {
       "recordId": "DEMO_ACT_0016",
@@ -2932,7 +2932,7 @@
       "count": 36,
       "staffId": "S037",
       "staffName": "松本 修",
-      "time": "12/17 09:13"
+      "time": "12/18 09:13"
     },
     {
       "recordId": "DEMO_ACT_0017",
@@ -2942,7 +2942,7 @@
       "count": 59,
       "staffId": "S025",
       "staffName": "近藤 浩二",
-      "time": "12/16 18:50"
+      "time": "12/17 18:50"
     },
     {
       "recordId": "DEMO_ACT_0018",
@@ -2952,7 +2952,7 @@
       "count": 57,
       "staffId": "S018",
       "staffName": "高橋 琴音",
-      "time": "12/16 09:09"
+      "time": "12/17 09:09"
     },
     {
       "recordId": "DEMO_ACT_0019",
@@ -2962,7 +2962,7 @@
       "count": 24,
       "staffId": "S031",
       "staffName": "石井 優子",
-      "time": "12/15 16:27"
+      "time": "12/16 16:27"
     },
     {
       "recordId": "DEMO_ACT_0020",
@@ -2972,7 +2972,7 @@
       "count": 72,
       "staffId": "S010",
       "staffName": "井上 里奈",
-      "time": "12/15 12:41"
+      "time": "12/16 12:41"
     }
   ]
 }

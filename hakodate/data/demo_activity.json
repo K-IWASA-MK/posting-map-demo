@@ -6,18 +6,18 @@
   "activePeriodId": "2026-12",
   "productMode": "MUNICIPAL_ELECTION",
   "periodPolicy": "CONTRACT_FIXED",
-  "contractStartAt": "2026-10-24T00:00:00+09:00",
-  "contractEndAt": "2027-02-21T23:59:59+09:00",
-  "generatedReferenceDate": "2026-12-23",
+  "contractStartAt": "2026-10-25T00:00:00+09:00",
+  "contractEndAt": "2027-02-22T23:59:59+09:00",
+  "generatedReferenceDate": "2026-12-24",
   "currentUser": {
     "staffId": "S001",
     "staffName": "田中 麻衣"
   },
   "inProgress": [
-    1,
     9,
-    109,
-    126,
+    144,
+    160,
+    163,
     207
   ],
   "myInProgress": [],
@@ -25,252 +25,252 @@
     {
       "id": "S001",
       "name": "田中 麻衣",
-      "registeredAt": "2026-11-01T20:36:00+09:00"
+      "registeredAt": "2026-11-02T20:36:00+09:00"
     },
     {
       "id": "S002",
       "name": "後藤 哲也",
-      "registeredAt": "2026-10-24T19:21:00+09:00"
+      "registeredAt": "2026-10-25T19:21:00+09:00"
     },
     {
       "id": "S003",
       "name": "斎藤 紗季",
-      "registeredAt": "2026-10-30T04:03:00+09:00"
+      "registeredAt": "2026-10-31T04:03:00+09:00"
     },
     {
       "id": "S004",
       "name": "中村 萌",
-      "registeredAt": "2026-10-28T12:11:00+09:00"
+      "registeredAt": "2026-10-29T12:11:00+09:00"
     },
     {
       "id": "S005",
       "name": "木村 杏奈",
-      "registeredAt": "2026-10-25T00:26:00+09:00"
+      "registeredAt": "2026-10-26T00:26:00+09:00"
     },
     {
       "id": "S006",
       "name": "石川 陽菜",
-      "registeredAt": "2026-10-25T01:11:00+09:00"
+      "registeredAt": "2026-10-26T01:11:00+09:00"
     },
     {
       "id": "S007",
       "name": "佐藤 彩花",
-      "registeredAt": "2026-10-25T22:49:00+09:00"
+      "registeredAt": "2026-10-26T22:49:00+09:00"
     },
     {
       "id": "S008",
       "name": "渡辺 優子",
-      "registeredAt": "2026-10-29T01:32:00+09:00"
+      "registeredAt": "2026-10-30T01:32:00+09:00"
     },
     {
       "id": "S009",
       "name": "遠藤 誠",
-      "registeredAt": "2026-10-27T22:32:00+09:00"
+      "registeredAt": "2026-10-28T22:32:00+09:00"
     },
     {
       "id": "S010",
       "name": "長谷川 美咲",
-      "registeredAt": "2026-10-25T20:32:00+09:00"
+      "registeredAt": "2026-10-26T20:32:00+09:00"
     },
     {
       "id": "S011",
       "name": "林 和也",
-      "registeredAt": "2026-11-05T01:27:00+09:00"
+      "registeredAt": "2026-11-06T01:27:00+09:00"
     },
     {
       "id": "S012",
       "name": "藤田 雄太",
-      "registeredAt": "2026-11-01T00:29:00+09:00"
+      "registeredAt": "2026-11-02T00:29:00+09:00"
     },
     {
       "id": "S013",
       "name": "森 翔太",
-      "registeredAt": "2026-11-10T18:30:00+09:00"
+      "registeredAt": "2026-11-11T18:30:00+09:00"
     },
     {
       "id": "S014",
       "name": "井上 健一",
-      "registeredAt": "2026-11-09T02:44:00+09:00"
+      "registeredAt": "2026-11-10T02:44:00+09:00"
     },
     {
       "id": "S015",
       "name": "山本 亮太",
-      "registeredAt": "2026-11-04T12:08:00+09:00"
+      "registeredAt": "2026-11-05T12:08:00+09:00"
     },
     {
       "id": "S016",
       "name": "鈴木 剛",
-      "registeredAt": "2026-11-09T06:03:00+09:00"
+      "registeredAt": "2026-11-10T06:03:00+09:00"
     },
     {
       "id": "S017",
       "name": "阿部 さくら",
-      "registeredAt": "2026-11-10T18:25:00+09:00"
+      "registeredAt": "2026-11-11T18:25:00+09:00"
     },
     {
       "id": "S018",
       "name": "小川 学",
-      "registeredAt": "2026-12-08T00:37:00+09:00"
+      "registeredAt": "2026-12-09T00:37:00+09:00"
     },
     {
       "id": "S019",
       "name": "中島 修",
-      "registeredAt": "2026-11-10T02:07:00+09:00"
+      "registeredAt": "2026-11-11T02:07:00+09:00"
     },
     {
       "id": "S020",
       "name": "青木 千尋",
-      "registeredAt": "2026-11-13T08:29:00+09:00"
+      "registeredAt": "2026-11-14T08:29:00+09:00"
     },
     {
       "id": "S021",
       "name": "松本 直樹",
-      "registeredAt": "2026-11-11T06:38:00+09:00"
+      "registeredAt": "2026-11-12T06:38:00+09:00"
     },
     {
       "id": "S022",
       "name": "山崎 由美",
-      "registeredAt": "2026-11-11T16:56:00+09:00"
+      "registeredAt": "2026-11-12T16:56:00+09:00"
     },
     {
       "id": "S023",
       "name": "石井 結衣",
-      "registeredAt": "2026-10-25T11:30:00+09:00"
+      "registeredAt": "2026-10-26T11:30:00+09:00"
     },
     {
       "id": "S024",
       "name": "池田 里奈",
-      "registeredAt": "2026-10-28T10:09:00+09:00"
+      "registeredAt": "2026-10-29T10:09:00+09:00"
     },
     {
       "id": "S025",
       "name": "山下 絵里",
-      "registeredAt": "2026-11-27T17:22:00+09:00"
+      "registeredAt": "2026-11-28T17:22:00+09:00"
     },
     {
       "id": "S026",
       "name": "岡田 明日香",
-      "registeredAt": "2026-11-07T16:14:00+09:00"
+      "registeredAt": "2026-11-08T16:14:00+09:00"
     },
     {
       "id": "S027",
       "name": "近藤 香織",
-      "registeredAt": "2026-11-13T12:54:00+09:00"
+      "registeredAt": "2026-11-14T12:54:00+09:00"
     },
     {
       "id": "S028",
       "name": "吉田 悠斗",
-      "registeredAt": "2026-10-24T11:59:00+09:00"
+      "registeredAt": "2026-10-25T11:59:00+09:00"
     },
     {
       "id": "S029",
       "name": "坂本 慎吾",
-      "registeredAt": "2026-10-29T05:00:00+09:00"
+      "registeredAt": "2026-10-30T05:00:00+09:00"
     },
     {
       "id": "S030",
       "name": "前田 光",
-      "registeredAt": "2026-11-30T11:24:00+09:00"
+      "registeredAt": "2026-12-01T11:24:00+09:00"
     },
     {
       "id": "S031",
       "name": "山口 浩二",
-      "registeredAt": "2026-10-25T19:53:00+09:00"
+      "registeredAt": "2026-10-26T19:53:00+09:00"
     },
     {
       "id": "S032",
       "name": "小林 大輔",
-      "registeredAt": "2026-11-09T09:57:00+09:00"
+      "registeredAt": "2026-11-10T09:57:00+09:00"
     },
     {
       "id": "S033",
       "name": "山田 慶太",
-      "registeredAt": "2026-11-09T05:36:00+09:00"
+      "registeredAt": "2026-11-10T05:36:00+09:00"
     },
     {
       "id": "S034",
       "name": "清水 隆",
-      "registeredAt": "2026-11-25T15:57:00+09:00"
+      "registeredAt": "2026-11-26T15:57:00+09:00"
     },
     {
       "id": "S035",
       "name": "佐々木 琴音",
-      "registeredAt": "2026-10-27T05:46:00+09:00"
+      "registeredAt": "2026-10-28T05:46:00+09:00"
     },
     {
       "id": "S036",
       "name": "村上 智也",
-      "registeredAt": "2026-11-22T21:02:00+09:00"
+      "registeredAt": "2026-11-23T21:02:00+09:00"
     },
     {
       "id": "S037",
       "name": "高橋 愛美",
-      "registeredAt": "2026-10-31T13:46:00+09:00"
+      "registeredAt": "2026-11-01T13:46:00+09:00"
     },
     {
       "id": "S038",
       "name": "加藤 奈々",
-      "registeredAt": "2026-11-13T00:41:00+09:00"
+      "registeredAt": "2026-11-14T00:41:00+09:00"
     },
     {
       "id": "S039",
       "name": "橋本 真由",
-      "registeredAt": "2026-10-28T06:11:00+09:00"
+      "registeredAt": "2026-10-29T06:11:00+09:00"
     },
     {
       "id": "S040",
       "name": "伊藤 拓海",
-      "registeredAt": "2026-11-02T21:21:00+09:00"
+      "registeredAt": "2026-11-03T21:21:00+09:00"
     },
     {
       "id": "S041",
       "name": "後藤 悠斗",
-      "registeredAt": "2026-11-04T19:02:00+09:00"
+      "registeredAt": "2026-11-05T19:02:00+09:00"
     },
     {
       "id": "S042",
       "name": "斎藤 慎吾",
-      "registeredAt": "2026-11-19T14:25:00+09:00"
+      "registeredAt": "2026-11-20T14:25:00+09:00"
     },
     {
       "id": "S043",
       "name": "中村 光",
-      "registeredAt": "2026-11-04T01:00:00+09:00"
+      "registeredAt": "2026-11-05T01:00:00+09:00"
     },
     {
       "id": "S044",
       "name": "木村 浩二",
-      "registeredAt": "2026-11-24T07:59:00+09:00"
+      "registeredAt": "2026-11-25T07:59:00+09:00"
     },
     {
       "id": "S045",
       "name": "石川 大輔",
-      "registeredAt": "2026-11-11T12:34:00+09:00"
+      "registeredAt": "2026-11-12T12:34:00+09:00"
     },
     {
       "id": "S046",
       "name": "佐藤 慶太",
-      "registeredAt": "2026-11-11T14:06:00+09:00"
+      "registeredAt": "2026-11-12T14:06:00+09:00"
     },
     {
       "id": "S047",
       "name": "渡辺 隆",
-      "registeredAt": "2026-11-06T09:29:00+09:00"
+      "registeredAt": "2026-11-07T09:29:00+09:00"
     },
     {
       "id": "S048",
       "name": "遠藤 琴音",
-      "registeredAt": "2026-11-24T07:13:00+09:00"
+      "registeredAt": "2026-11-25T07:13:00+09:00"
     },
     {
       "id": "S049",
       "name": "長谷川 智也",
-      "registeredAt": "2026-11-25T15:22:00+09:00"
+      "registeredAt": "2026-11-26T15:22:00+09:00"
     },
     {
       "id": "S050",
       "name": "林 愛美",
-      "registeredAt": "2026-11-03T17:03:00+09:00"
+      "registeredAt": "2026-11-04T17:03:00+09:00"
     }
   ],
   "stocks": [
@@ -281,7 +281,7 @@
       "staffName": "田中 麻衣",
       "location": "函館市",
       "count": 1000,
-      "updatedAt": "12/22 17:58"
+      "updatedAt": "12/23 17:58"
     },
     {
       "id": "DEMO_STK_002",
@@ -290,7 +290,7 @@
       "staffName": "後藤 哲也",
       "location": "函館市",
       "count": 2000,
-      "updatedAt": "12/18 16:37"
+      "updatedAt": "12/19 16:37"
     },
     {
       "id": "DEMO_STK_003",
@@ -308,7 +308,7 @@
       "staffName": "中村 萌",
       "location": "函館市",
       "count": 1200,
-      "updatedAt": "12/18 17:46"
+      "updatedAt": "12/19 17:46"
     },
     {
       "id": "DEMO_STK_005",
@@ -317,7 +317,7 @@
       "staffName": "木村 杏奈",
       "location": "函館市",
       "count": 1200,
-      "updatedAt": "12/16 16:04"
+      "updatedAt": "12/17 16:04"
     },
     {
       "id": "DEMO_STK_006",
@@ -326,7 +326,7 @@
       "staffName": "石川 陽菜",
       "location": "函館市",
       "count": 800,
-      "updatedAt": "12/16 14:39"
+      "updatedAt": "12/17 14:39"
     },
     {
       "id": "DEMO_STK_007",
@@ -335,7 +335,7 @@
       "staffName": "佐藤 彩花",
       "location": "函館市",
       "count": 1000,
-      "updatedAt": "12/23 12:50"
+      "updatedAt": "12/24 10:50"
     },
     {
       "id": "DEMO_STK_008",
@@ -344,13 +344,13 @@
       "staffName": "渡辺 優子",
       "location": "函館市",
       "count": 1200,
-      "updatedAt": "12/19 13:29"
+      "updatedAt": "12/20 13:29"
     }
   ],
   "transferRequests": [
     {
       "rowNumber": 1,
-      "requestTime": "2026-12-23 16:42:00",
+      "requestTime": "2026-12-24 12:42:00",
       "requesterId": "S040",
       "requesterName": "伊藤 拓海",
       "holderId": "S007",
@@ -361,7 +361,7 @@
     },
     {
       "rowNumber": 2,
-      "requestTime": "2026-12-18 18:49:00",
+      "requestTime": "2026-12-19 18:49:00",
       "requesterId": "S009",
       "requesterName": "遠藤 誠",
       "holderId": "S006",
@@ -372,7 +372,7 @@
     },
     {
       "rowNumber": 3,
-      "requestTime": "2026-12-21 11:28:00",
+      "requestTime": "2026-12-22 11:28:00",
       "requesterId": "S025",
       "requesterName": "山下 絵里",
       "holderId": "S002",
@@ -383,7 +383,7 @@
     },
     {
       "rowNumber": 4,
-      "requestTime": "2026-12-20 09:28:00",
+      "requestTime": "2026-12-21 09:28:00",
       "requesterId": "S031",
       "requesterName": "山口 浩二",
       "holderId": "S008",
@@ -399,28 +399,28 @@
       "staffId": "S005",
       "staffName": "木村 杏奈",
       "message": "夕方は暗くなるのが早くなってきました。函館市内で活動される際は明るい時間帯で安全にお願いします。",
-      "updatedAt": "2026-12-23 16:45"
+      "updatedAt": "2026-12-24 12:45"
     },
     {
       "id": "DEMO_POST_001",
       "staffId": "S006",
       "staffName": "石川 陽菜",
       "message": "今週の日曜日にポスティングをしようと思います！柏野町周辺で一緒にできる方いませんか？",
-      "updatedAt": "2026-12-22 10:13"
-    },
-    {
-      "id": "DEMO_POST_004",
-      "staffId": "S004",
-      "staffName": "中村 萌",
-      "message": "豊崎町周辺を回りました。集合住宅が多い区画もあるので、少しずつの配布でも進みやすいです。",
-      "updatedAt": "2026-12-15 14:09"
+      "updatedAt": "2026-12-23 10:13"
     },
     {
       "id": "DEMO_POST_003",
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "message": "谷地頭町の配布時に郵便受けへの『投函お断り』表示が数件ありました。確認しながら進めると安心です。",
-      "updatedAt": "2026-12-14 16:40"
+      "message": "弥生町の配布時に郵便受けへの『投函お断り』表示が数件ありました。確認しながら進めると安心です。",
+      "updatedAt": "2026-12-15 16:40"
+    },
+    {
+      "id": "DEMO_POST_004",
+      "staffId": "S004",
+      "staffName": "中村 萌",
+      "message": "富岡町三丁目周辺を回りました。集合住宅が多い区画もあるので、少しずつの配布でも進みやすいです。",
+      "updatedAt": "2026-12-15 14:09"
     },
     {
       "id": "DEMO_POST_002",
@@ -442,8 +442,8 @@
       "isPositive": true,
       "staffId": "S036",
       "staffName": "村上 智也",
-      "occurredAt": "2026-12-23T18:00:00+09:00",
-      "time": "12/23 18:00",
+      "occurredAt": "2026-12-24T13:00:00+09:00",
+      "time": "12/24 13:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -459,8 +459,8 @@
       "isPositive": true,
       "staffId": "S006",
       "staffName": "石川 陽菜",
-      "occurredAt": "2026-12-23T13:44:00+09:00",
-      "time": "12/23 13:44",
+      "occurredAt": "2026-12-24T11:44:00+09:00",
+      "time": "12/24 11:44",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -476,8 +476,8 @@
       "isPositive": true,
       "staffId": "S049",
       "staffName": "長谷川 智也",
-      "occurredAt": "2026-12-23T13:41:00+09:00",
-      "time": "12/23 13:41",
+      "occurredAt": "2026-12-24T11:41:00+09:00",
+      "time": "12/24 11:41",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -485,23 +485,6 @@
     {
       "activityId": "DEMO_ACT_0004",
       "recordId": "DEMO_ACT_0004",
-      "rowId": 183,
-      "cityName": "函館市",
-      "townName": "美原一丁目",
-      "count": 0,
-      "distributedQty": 0,
-      "isPositive": false,
-      "staffId": "S020",
-      "staffName": "青木 千尋",
-      "occurredAt": "2026-12-23T09:02:00+09:00",
-      "time": "12/23 09:02",
-      "note": "事前確認のみ実施（集合住宅の掲示ルール確認のため配布保留）。",
-      "gpsStatus": "OK",
-      "photoStatus": "NO"
-    },
-    {
-      "activityId": "DEMO_ACT_0005",
-      "recordId": "DEMO_ACT_0005",
       "rowId": 156,
       "cityName": "函館市",
       "townName": "深堀町",
@@ -510,15 +493,15 @@
       "isPositive": true,
       "staffId": "S040",
       "staffName": "伊藤 拓海",
-      "occurredAt": "2026-12-22T09:43:00+09:00",
-      "time": "12/22 09:43",
+      "occurredAt": "2026-12-23T09:43:00+09:00",
+      "time": "12/23 09:43",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0006",
-      "recordId": "DEMO_ACT_0006",
+      "activityId": "DEMO_ACT_0005",
+      "recordId": "DEMO_ACT_0005",
       "rowId": 201,
       "cityName": "函館市",
       "townName": "弥生町",
@@ -527,15 +510,15 @@
       "isPositive": true,
       "staffId": "S008",
       "staffName": "渡辺 優子",
-      "occurredAt": "2026-12-21T15:07:00+09:00",
-      "time": "12/21 15:07",
+      "occurredAt": "2026-12-22T15:07:00+09:00",
+      "time": "12/22 15:07",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0007",
-      "recordId": "DEMO_ACT_0007",
+      "activityId": "DEMO_ACT_0006",
+      "recordId": "DEMO_ACT_0006",
       "rowId": 46,
       "cityName": "函館市",
       "townName": "上湯川町",
@@ -544,8 +527,25 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-12-21T14:39:00+09:00",
-      "time": "12/21 14:39",
+      "occurredAt": "2026-12-22T14:39:00+09:00",
+      "time": "12/22 14:39",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0007",
+      "recordId": "DEMO_ACT_0007",
+      "rowId": 16,
+      "cityName": "函館市",
+      "townName": "臼尻町",
+      "count": 105,
+      "distributedQty": 105,
+      "isPositive": true,
+      "staffId": "S001",
+      "staffName": "田中 麻衣",
+      "occurredAt": "2026-12-22T11:57:00+09:00",
+      "time": "12/22 11:57",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -553,16 +553,16 @@
     {
       "activityId": "DEMO_ACT_0008",
       "recordId": "DEMO_ACT_0008",
-      "rowId": 128,
+      "rowId": 203,
       "cityName": "函館市",
-      "townName": "西旭岡町一丁目",
-      "count": 105,
-      "distributedQty": 105,
+      "townName": "湯川町二丁目",
+      "count": 23,
+      "distributedQty": 23,
       "isPositive": true,
-      "staffId": "S001",
-      "staffName": "田中 麻衣",
-      "occurredAt": "2026-12-21T11:57:00+09:00",
-      "time": "12/21 11:57",
+      "staffId": "S047",
+      "staffName": "渡辺 隆",
+      "occurredAt": "2026-12-22T09:23:00+09:00",
+      "time": "12/22 09:23",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -570,23 +570,6 @@
     {
       "activityId": "DEMO_ACT_0009",
       "recordId": "DEMO_ACT_0009",
-      "rowId": 202,
-      "cityName": "函館市",
-      "townName": "湯川町一丁目",
-      "count": 23,
-      "distributedQty": 23,
-      "isPositive": true,
-      "staffId": "S047",
-      "staffName": "渡辺 隆",
-      "occurredAt": "2026-12-21T09:23:00+09:00",
-      "time": "12/21 09:23",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0010",
-      "recordId": "DEMO_ACT_0010",
       "rowId": 4,
       "cityName": "函館市",
       "townName": "赤坂町",
@@ -595,15 +578,15 @@
       "isPositive": true,
       "staffId": "S044",
       "staffName": "木村 浩二",
-      "occurredAt": "2026-12-20T15:33:00+09:00",
-      "time": "12/20 15:33",
+      "occurredAt": "2026-12-21T15:33:00+09:00",
+      "time": "12/21 15:33",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0011",
-      "recordId": "DEMO_ACT_0011",
+      "activityId": "DEMO_ACT_0010",
+      "recordId": "DEMO_ACT_0010",
       "rowId": 95,
       "cityName": "函館市",
       "townName": "瀬田来町",
@@ -612,49 +595,49 @@
       "isPositive": true,
       "staffId": "S038",
       "staffName": "加藤 奈々",
-      "occurredAt": "2026-12-20T14:30:00+09:00",
-      "time": "12/20 14:30",
+      "occurredAt": "2026-12-21T14:30:00+09:00",
+      "time": "12/21 14:30",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0012",
-      "recordId": "DEMO_ACT_0012",
-      "rowId": 145,
+      "activityId": "DEMO_ACT_0011",
+      "recordId": "DEMO_ACT_0011",
+      "rowId": 44,
       "cityName": "函館市",
-      "townName": "東山三丁目",
+      "townName": "神山三丁目",
       "count": 58,
       "distributedQty": 58,
       "isPositive": true,
       "staffId": "S009",
       "staffName": "遠藤 誠",
-      "occurredAt": "2026-12-20T14:08:00+09:00",
-      "time": "12/20 14:08",
+      "occurredAt": "2026-12-21T14:08:00+09:00",
+      "time": "12/21 14:08",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0013",
-      "recordId": "DEMO_ACT_0013",
-      "rowId": 23,
+      "activityId": "DEMO_ACT_0012",
+      "recordId": "DEMO_ACT_0012",
+      "rowId": 7,
       "cityName": "函館市",
-      "townName": "大手町",
+      "townName": "旭町",
       "count": 114,
       "distributedQty": 114,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "occurredAt": "2026-12-20T10:24:00+09:00",
-      "time": "12/20 10:24",
+      "occurredAt": "2026-12-21T10:24:00+09:00",
+      "time": "12/21 10:24",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0014",
-      "recordId": "DEMO_ACT_0014",
+      "activityId": "DEMO_ACT_0013",
+      "recordId": "DEMO_ACT_0013",
       "rowId": 91,
       "cityName": "函館市",
       "townName": "末広町",
@@ -663,15 +646,15 @@
       "isPositive": true,
       "staffId": "S019",
       "staffName": "中島 修",
-      "occurredAt": "2026-12-19T09:43:00+09:00",
-      "time": "12/19 09:43",
+      "occurredAt": "2026-12-20T09:43:00+09:00",
+      "time": "12/20 09:43",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0015",
-      "recordId": "DEMO_ACT_0015",
+      "activityId": "DEMO_ACT_0014",
+      "recordId": "DEMO_ACT_0014",
       "rowId": 70,
       "cityName": "函館市",
       "townName": "栄町",
@@ -680,15 +663,15 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "occurredAt": "2026-12-18T17:01:00+09:00",
-      "time": "12/18 17:01",
+      "occurredAt": "2026-12-19T17:01:00+09:00",
+      "time": "12/19 17:01",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0016",
-      "recordId": "DEMO_ACT_0016",
+      "activityId": "DEMO_ACT_0015",
+      "recordId": "DEMO_ACT_0015",
       "rowId": 42,
       "cityName": "函館市",
       "townName": "神山一丁目",
@@ -697,15 +680,15 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "occurredAt": "2026-12-18T14:20:00+09:00",
-      "time": "12/18 14:20",
+      "occurredAt": "2026-12-19T14:20:00+09:00",
+      "time": "12/19 14:20",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0017",
-      "recordId": "DEMO_ACT_0017",
+      "activityId": "DEMO_ACT_0016",
+      "recordId": "DEMO_ACT_0016",
       "rowId": 116,
       "cityName": "函館市",
       "townName": "富岡町二丁目",
@@ -714,15 +697,15 @@
       "isPositive": true,
       "staffId": "S022",
       "staffName": "山崎 由美",
-      "occurredAt": "2026-12-18T11:04:00+09:00",
-      "time": "12/18 11:04",
+      "occurredAt": "2026-12-19T11:04:00+09:00",
+      "time": "12/19 11:04",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0018",
-      "recordId": "DEMO_ACT_0018",
+      "activityId": "DEMO_ACT_0017",
+      "recordId": "DEMO_ACT_0017",
       "rowId": 174,
       "cityName": "函館市",
       "townName": "松川町",
@@ -731,15 +714,15 @@
       "isPositive": true,
       "staffId": "S050",
       "staffName": "林 愛美",
-      "occurredAt": "2026-12-17T16:34:00+09:00",
-      "time": "12/17 16:34",
+      "occurredAt": "2026-12-18T16:34:00+09:00",
+      "time": "12/18 16:34",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0019",
-      "recordId": "DEMO_ACT_0019",
+      "activityId": "DEMO_ACT_0018",
+      "recordId": "DEMO_ACT_0018",
       "rowId": 80,
       "cityName": "函館市",
       "townName": "白鳥町",
@@ -748,15 +731,15 @@
       "isPositive": true,
       "staffId": "S042",
       "staffName": "斎藤 慎吾",
-      "occurredAt": "2026-12-17T15:02:00+09:00",
-      "time": "12/17 15:02",
+      "occurredAt": "2026-12-18T15:02:00+09:00",
+      "time": "12/18 15:02",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0020",
-      "recordId": "DEMO_ACT_0020",
+      "activityId": "DEMO_ACT_0019",
+      "recordId": "DEMO_ACT_0019",
       "rowId": 51,
       "cityName": "函館市",
       "townName": "亀田町",
@@ -765,15 +748,15 @@
       "isPositive": true,
       "staffId": "S046",
       "staffName": "佐藤 慶太",
-      "occurredAt": "2026-12-17T13:32:00+09:00",
-      "time": "12/17 13:32",
+      "occurredAt": "2026-12-18T13:32:00+09:00",
+      "time": "12/18 13:32",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0021",
-      "recordId": "DEMO_ACT_0021",
+      "activityId": "DEMO_ACT_0020",
+      "recordId": "DEMO_ACT_0020",
       "rowId": 25,
       "cityName": "函館市",
       "townName": "大船町",
@@ -782,15 +765,15 @@
       "isPositive": true,
       "staffId": "S034",
       "staffName": "清水 隆",
-      "occurredAt": "2026-12-16T15:51:00+09:00",
-      "time": "12/16 15:51",
+      "occurredAt": "2026-12-17T15:51:00+09:00",
+      "time": "12/17 15:51",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0022",
-      "recordId": "DEMO_ACT_0022",
+      "activityId": "DEMO_ACT_0021",
+      "recordId": "DEMO_ACT_0021",
       "rowId": 73,
       "cityName": "函館市",
       "townName": "志海苔町",
@@ -799,15 +782,15 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-12-16T15:26:00+09:00",
-      "time": "12/16 15:26",
+      "occurredAt": "2026-12-17T15:26:00+09:00",
+      "time": "12/17 15:26",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0023",
-      "recordId": "DEMO_ACT_0023",
+      "activityId": "DEMO_ACT_0022",
+      "recordId": "DEMO_ACT_0022",
       "rowId": 71,
       "cityName": "函館市",
       "townName": "汐首町",
@@ -816,15 +799,15 @@
       "isPositive": true,
       "staffId": "S048",
       "staffName": "遠藤 琴音",
-      "occurredAt": "2026-12-14T18:42:00+09:00",
-      "time": "12/14 18:42",
+      "occurredAt": "2026-12-15T18:42:00+09:00",
+      "time": "12/15 18:42",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0024",
-      "recordId": "DEMO_ACT_0024",
+      "activityId": "DEMO_ACT_0023",
+      "recordId": "DEMO_ACT_0023",
       "rowId": 146,
       "cityName": "函館市",
       "townName": "東山町",
@@ -833,15 +816,15 @@
       "isPositive": true,
       "staffId": "S018",
       "staffName": "小川 学",
-      "occurredAt": "2026-12-14T17:42:00+09:00",
-      "time": "12/14 17:42",
+      "occurredAt": "2026-12-15T17:42:00+09:00",
+      "time": "12/15 17:42",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0025",
-      "recordId": "DEMO_ACT_0025",
+      "activityId": "DEMO_ACT_0024",
+      "recordId": "DEMO_ACT_0024",
       "rowId": 35,
       "cityName": "函館市",
       "townName": "柏木町",
@@ -850,15 +833,15 @@
       "isPositive": true,
       "staffId": "S033",
       "staffName": "山田 慶太",
-      "occurredAt": "2026-12-14T17:00:00+09:00",
-      "time": "12/14 17:00",
+      "occurredAt": "2026-12-15T17:00:00+09:00",
+      "time": "12/15 17:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0026",
-      "recordId": "DEMO_ACT_0026",
+      "activityId": "DEMO_ACT_0025",
+      "recordId": "DEMO_ACT_0025",
       "rowId": 170,
       "cityName": "函館市",
       "townName": "米原町",
@@ -867,11 +850,28 @@
       "isPositive": true,
       "staffId": "S020",
       "staffName": "青木 千尋",
-      "occurredAt": "2026-12-14T16:47:00+09:00",
-      "time": "12/14 16:47",
+      "occurredAt": "2026-12-15T16:47:00+09:00",
+      "time": "12/15 16:47",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0026",
+      "recordId": "DEMO_ACT_0026",
+      "rowId": 171,
+      "cityName": "函館市",
+      "townName": "鱒川町",
+      "count": 0,
+      "distributedQty": 0,
+      "isPositive": false,
+      "staffId": "S020",
+      "staffName": "青木 千尋",
+      "occurredAt": "2026-12-15T09:02:00+09:00",
+      "time": "12/15 09:02",
+      "note": "事前確認のみ実施（集合住宅の掲示ルール確認のため配布保留）。",
+      "gpsStatus": "OK",
+      "photoStatus": "NO"
     },
     {
       "activityId": "DEMO_ACT_0027",
@@ -884,8 +884,8 @@
       "isPositive": true,
       "staffId": "S010",
       "staffName": "長谷川 美咲",
-      "occurredAt": "2026-12-13T12:37:00+09:00",
-      "time": "12/13 12:37",
+      "occurredAt": "2026-12-14T12:37:00+09:00",
+      "time": "12/14 12:37",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -901,8 +901,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "occurredAt": "2026-12-12T18:56:00+09:00",
-      "time": "12/12 18:56",
+      "occurredAt": "2026-12-13T18:56:00+09:00",
+      "time": "12/13 18:56",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -910,16 +910,16 @@
     {
       "activityId": "DEMO_ACT_0029",
       "recordId": "DEMO_ACT_0029",
-      "rowId": 149,
+      "rowId": 67,
       "cityName": "函館市",
-      "townName": "日ノ浜町",
+      "townName": "古武井町",
       "count": 43,
       "distributedQty": 43,
       "isPositive": true,
       "staffId": "S025",
       "staffName": "山下 絵里",
-      "occurredAt": "2026-12-12T11:18:00+09:00",
-      "time": "12/12 11:18",
+      "occurredAt": "2026-12-13T11:18:00+09:00",
+      "time": "12/13 11:18",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -927,16 +927,16 @@
     {
       "activityId": "DEMO_ACT_0030",
       "recordId": "DEMO_ACT_0030",
-      "rowId": 163,
+      "rowId": 91,
       "cityName": "函館市",
-      "townName": "宝来町",
+      "townName": "末広町",
       "count": 86,
       "distributedQty": 86,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "occurredAt": "2026-12-11T11:17:00+09:00",
-      "time": "12/11 11:17",
+      "occurredAt": "2026-12-12T11:17:00+09:00",
+      "time": "12/12 11:17",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -952,8 +952,8 @@
       "isPositive": true,
       "staffId": "S007",
       "staffName": "佐藤 彩花",
-      "occurredAt": "2026-12-09T15:54:00+09:00",
-      "time": "12/09 15:54",
+      "occurredAt": "2026-12-10T15:54:00+09:00",
+      "time": "12/10 15:54",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -961,16 +961,16 @@
     {
       "activityId": "DEMO_ACT_0032",
       "recordId": "DEMO_ACT_0032",
-      "rowId": 10,
+      "rowId": 37,
       "cityName": "函館市",
-      "townName": "石崎町",
+      "townName": "川汲町",
       "count": 85,
       "distributedQty": 85,
       "isPositive": true,
       "staffId": "S001",
       "staffName": "田中 麻衣",
-      "occurredAt": "2026-12-09T11:56:00+09:00",
-      "time": "12/09 11:56",
+      "occurredAt": "2026-12-10T11:56:00+09:00",
+      "time": "12/10 11:56",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -986,8 +986,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "occurredAt": "2026-12-09T09:45:00+09:00",
-      "time": "12/09 09:45",
+      "occurredAt": "2026-12-10T09:45:00+09:00",
+      "time": "12/10 09:45",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1003,8 +1003,8 @@
       "isPositive": true,
       "staffId": "S031",
       "staffName": "山口 浩二",
-      "occurredAt": "2026-12-08T18:12:00+09:00",
-      "time": "12/08 18:12",
+      "occurredAt": "2026-12-09T18:12:00+09:00",
+      "time": "12/09 18:12",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1020,8 +1020,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-12-08T14:17:00+09:00",
-      "time": "12/08 14:17",
+      "occurredAt": "2026-12-09T14:17:00+09:00",
+      "time": "12/09 14:17",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1029,16 +1029,16 @@
     {
       "activityId": "DEMO_ACT_0036",
       "recordId": "DEMO_ACT_0036",
-      "rowId": 78,
+      "rowId": 77,
       "cityName": "函館市",
-      "townName": "昭和四丁目",
+      "townName": "昭和三丁目",
       "count": 34,
       "distributedQty": 34,
       "isPositive": true,
       "staffId": "S045",
       "staffName": "石川 大輔",
-      "occurredAt": "2026-12-08T12:14:00+09:00",
-      "time": "12/08 12:14",
+      "occurredAt": "2026-12-09T12:14:00+09:00",
+      "time": "12/09 12:14",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1054,8 +1054,8 @@
       "isPositive": true,
       "staffId": "S043",
       "staffName": "中村 光",
-      "occurredAt": "2026-12-07T15:02:00+09:00",
-      "time": "12/07 15:02",
+      "occurredAt": "2026-12-08T15:02:00+09:00",
+      "time": "12/08 15:02",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1063,16 +1063,16 @@
     {
       "activityId": "DEMO_ACT_0038",
       "recordId": "DEMO_ACT_0038",
-      "rowId": 201,
+      "rowId": 188,
       "cityName": "函館市",
-      "townName": "弥生町",
+      "townName": "見晴町",
       "count": 49,
       "distributedQty": 49,
       "isPositive": true,
       "staffId": "S015",
       "staffName": "山本 亮太",
-      "occurredAt": "2026-12-06T16:42:00+09:00",
-      "time": "12/06 16:42",
+      "occurredAt": "2026-12-07T16:42:00+09:00",
+      "time": "12/07 16:42",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1088,8 +1088,8 @@
       "isPositive": true,
       "staffId": "S006",
       "staffName": "石川 陽菜",
-      "occurredAt": "2026-12-06T15:22:00+09:00",
-      "time": "12/06 15:22",
+      "occurredAt": "2026-12-07T15:22:00+09:00",
+      "time": "12/07 15:22",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1105,8 +1105,8 @@
       "isPositive": true,
       "staffId": "S024",
       "staffName": "池田 里奈",
-      "occurredAt": "2026-12-05T18:40:00+09:00",
-      "time": "12/05 18:40",
+      "occurredAt": "2026-12-06T18:40:00+09:00",
+      "time": "12/06 18:40",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1122,8 +1122,8 @@
       "isPositive": true,
       "staffId": "S039",
       "staffName": "橋本 真由",
-      "occurredAt": "2026-12-05T15:04:00+09:00",
-      "time": "12/05 15:04",
+      "occurredAt": "2026-12-06T15:04:00+09:00",
+      "time": "12/06 15:04",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1131,16 +1131,16 @@
     {
       "activityId": "DEMO_ACT_0042",
       "recordId": "DEMO_ACT_0042",
-      "rowId": 7,
+      "rowId": 70,
       "cityName": "函館市",
-      "townName": "旭町",
+      "townName": "栄町",
       "count": 87,
       "distributedQty": 87,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "occurredAt": "2026-12-05T12:35:00+09:00",
-      "time": "12/05 12:35",
+      "occurredAt": "2026-12-06T12:35:00+09:00",
+      "time": "12/06 12:35",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1156,8 +1156,8 @@
       "isPositive": true,
       "staffId": "S037",
       "staffName": "高橋 愛美",
-      "occurredAt": "2026-12-05T11:21:00+09:00",
-      "time": "12/05 11:21",
+      "occurredAt": "2026-12-06T11:21:00+09:00",
+      "time": "12/06 11:21",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1165,16 +1165,16 @@
     {
       "activityId": "DEMO_ACT_0044",
       "recordId": "DEMO_ACT_0044",
-      "rowId": 42,
+      "rowId": 117,
       "cityName": "函館市",
-      "townName": "神山一丁目",
+      "townName": "富岡町三丁目",
       "count": 44,
       "distributedQty": 44,
       "isPositive": true,
       "staffId": "S028",
       "staffName": "吉田 悠斗",
-      "occurredAt": "2026-12-05T11:08:00+09:00",
-      "time": "12/05 11:08",
+      "occurredAt": "2026-12-06T11:08:00+09:00",
+      "time": "12/06 11:08",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1182,16 +1182,16 @@
     {
       "activityId": "DEMO_ACT_0045",
       "recordId": "DEMO_ACT_0045",
-      "rowId": 118,
+      "rowId": 125,
       "cityName": "函館市",
-      "townName": "豊浦町",
+      "townName": "中浜町",
       "count": 35,
       "distributedQty": 35,
       "isPositive": true,
       "staffId": "S032",
       "staffName": "小林 大輔",
-      "occurredAt": "2026-12-04T18:34:00+09:00",
-      "time": "12/04 18:34",
+      "occurredAt": "2026-12-05T18:34:00+09:00",
+      "time": "12/05 18:34",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1199,16 +1199,16 @@
     {
       "activityId": "DEMO_ACT_0046",
       "recordId": "DEMO_ACT_0046",
-      "rowId": 190,
+      "rowId": 125,
       "cityName": "函館市",
-      "townName": "女那川町",
+      "townName": "中浜町",
       "count": 42,
       "distributedQty": 42,
       "isPositive": true,
       "staffId": "S013",
       "staffName": "森 翔太",
-      "occurredAt": "2026-12-04T10:56:00+09:00",
-      "time": "12/04 10:56",
+      "occurredAt": "2026-12-05T10:56:00+09:00",
+      "time": "12/05 10:56",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1216,16 +1216,16 @@
     {
       "activityId": "DEMO_ACT_0047",
       "recordId": "DEMO_ACT_0047",
-      "rowId": 153,
+      "rowId": 145,
       "cityName": "函館市",
-      "townName": "日吉町四丁目",
+      "townName": "東山三丁目",
       "count": 0,
       "distributedQty": 0,
       "isPositive": false,
       "staffId": "S030",
       "staffName": "前田 光",
-      "occurredAt": "2026-12-03T18:02:00+09:00",
-      "time": "12/03 18:02",
+      "occurredAt": "2026-12-04T18:02:00+09:00",
+      "time": "12/04 18:02",
       "note": "悪天候および強風のため途中撤収。次回晴れ日に再実施予定。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1233,16 +1233,16 @@
     {
       "activityId": "DEMO_ACT_0048",
       "recordId": "DEMO_ACT_0048",
-      "rowId": 44,
+      "rowId": 186,
       "cityName": "函館市",
-      "townName": "神山三丁目",
+      "townName": "美原四丁目",
       "count": 23,
       "distributedQty": 23,
       "isPositive": true,
       "staffId": "S041",
       "staffName": "後藤 悠斗",
-      "occurredAt": "2026-12-02T18:27:00+09:00",
-      "time": "12/02 18:27",
+      "occurredAt": "2026-12-03T18:27:00+09:00",
+      "time": "12/03 18:27",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1258,8 +1258,8 @@
       "isPositive": true,
       "staffId": "S027",
       "staffName": "近藤 香織",
-      "occurredAt": "2026-12-02T16:32:00+09:00",
-      "time": "12/02 16:32",
+      "occurredAt": "2026-12-03T16:32:00+09:00",
+      "time": "12/03 16:32",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1275,8 +1275,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-12-02T16:28:00+09:00",
-      "time": "12/02 16:28",
+      "occurredAt": "2026-12-03T16:28:00+09:00",
+      "time": "12/03 16:28",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1292,8 +1292,8 @@
       "isPositive": true,
       "staffId": "S035",
       "staffName": "佐々木 琴音",
-      "occurredAt": "2026-12-02T14:33:00+09:00",
-      "time": "12/02 14:33",
+      "occurredAt": "2026-12-03T14:33:00+09:00",
+      "time": "12/03 14:33",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1309,8 +1309,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "occurredAt": "2026-12-02T14:33:00+09:00",
-      "time": "12/02 14:33",
+      "occurredAt": "2026-12-03T14:33:00+09:00",
+      "time": "12/03 14:33",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1326,8 +1326,8 @@
       "isPositive": true,
       "staffId": "S030",
       "staffName": "前田 光",
-      "occurredAt": "2026-12-01T16:04:00+09:00",
-      "time": "12/01 16:04",
+      "occurredAt": "2026-12-02T16:04:00+09:00",
+      "time": "12/02 16:04",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1343,8 +1343,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "occurredAt": "2026-12-01T15:23:00+09:00",
-      "time": "12/01 15:23",
+      "occurredAt": "2026-12-02T15:23:00+09:00",
+      "time": "12/02 15:23",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1352,16 +1352,16 @@
     {
       "activityId": "DEMO_ACT_0055",
       "recordId": "DEMO_ACT_0055",
-      "rowId": 30,
+      "rowId": 194,
       "cityName": "函館市",
-      "townName": "小安町",
+      "townName": "安浦町",
       "count": 98,
       "distributedQty": 98,
       "isPositive": true,
       "staffId": "S001",
       "staffName": "田中 麻衣",
-      "occurredAt": "2026-12-01T10:56:00+09:00",
-      "time": "12/01 10:56",
+      "occurredAt": "2026-12-02T10:56:00+09:00",
+      "time": "12/02 10:56",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1377,8 +1377,8 @@
       "isPositive": true,
       "staffId": "S049",
       "staffName": "長谷川 智也",
-      "occurredAt": "2026-11-30T12:58:00+09:00",
-      "time": "11/30 12:58",
+      "occurredAt": "2026-12-01T12:58:00+09:00",
+      "time": "12/01 12:58",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1394,8 +1394,8 @@
       "isPositive": true,
       "staffId": "S033",
       "staffName": "山田 慶太",
-      "occurredAt": "2026-11-30T12:49:00+09:00",
-      "time": "11/30 12:49",
+      "occurredAt": "2026-12-01T12:49:00+09:00",
+      "time": "12/01 12:49",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1403,16 +1403,16 @@
     {
       "activityId": "DEMO_ACT_0058",
       "recordId": "DEMO_ACT_0058",
-      "rowId": 15,
+      "rowId": 28,
       "cityName": "函館市",
-      "townName": "宇賀浦町",
+      "townName": "大森町",
       "count": 54,
       "distributedQty": 54,
       "isPositive": true,
       "staffId": "S023",
       "staffName": "石井 結衣",
-      "occurredAt": "2026-11-29T17:49:00+09:00",
-      "time": "11/29 17:49",
+      "occurredAt": "2026-11-30T17:49:00+09:00",
+      "time": "11/30 17:49",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1428,8 +1428,8 @@
       "isPositive": true,
       "staffId": "S034",
       "staffName": "清水 隆",
-      "occurredAt": "2026-11-29T16:03:00+09:00",
-      "time": "11/29 16:03",
+      "occurredAt": "2026-11-30T16:03:00+09:00",
+      "time": "11/30 16:03",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1445,8 +1445,8 @@
       "isPositive": true,
       "staffId": "S010",
       "staffName": "長谷川 美咲",
-      "occurredAt": "2026-11-29T15:18:00+09:00",
-      "time": "11/29 15:18",
+      "occurredAt": "2026-11-30T15:18:00+09:00",
+      "time": "11/30 15:18",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1462,8 +1462,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "occurredAt": "2026-11-29T12:32:00+09:00",
-      "time": "11/29 12:32",
+      "occurredAt": "2026-11-30T12:32:00+09:00",
+      "time": "11/30 12:32",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1479,8 +1479,8 @@
       "isPositive": true,
       "staffId": "S048",
       "staffName": "遠藤 琴音",
-      "occurredAt": "2026-11-29T11:37:00+09:00",
-      "time": "11/29 11:37",
+      "occurredAt": "2026-11-30T11:37:00+09:00",
+      "time": "11/30 11:37",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1488,16 +1488,16 @@
     {
       "activityId": "DEMO_ACT_0063",
       "recordId": "DEMO_ACT_0063",
-      "rowId": 119,
+      "rowId": 23,
       "cityName": "函館市",
-      "townName": "豊川町",
+      "townName": "大手町",
       "count": 89,
       "distributedQty": 89,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "occurredAt": "2026-11-28T18:32:00+09:00",
-      "time": "11/28 18:32",
+      "occurredAt": "2026-11-29T18:32:00+09:00",
+      "time": "11/29 18:32",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1513,8 +1513,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "occurredAt": "2026-11-27T17:32:00+09:00",
-      "time": "11/27 17:32",
+      "occurredAt": "2026-11-28T17:32:00+09:00",
+      "time": "11/28 17:32",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1530,8 +1530,8 @@
       "isPositive": true,
       "staffId": "S007",
       "staffName": "佐藤 彩花",
-      "occurredAt": "2026-11-27T13:33:00+09:00",
-      "time": "11/27 13:33",
+      "occurredAt": "2026-11-28T13:33:00+09:00",
+      "time": "11/28 13:33",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1539,16 +1539,16 @@
     {
       "activityId": "DEMO_ACT_0066",
       "recordId": "DEMO_ACT_0066",
-      "rowId": 159,
+      "rowId": 88,
       "cityName": "函館市",
-      "townName": "古川町",
+      "townName": "新浜町",
       "count": 102,
       "distributedQty": 102,
       "isPositive": true,
       "staffId": "S001",
       "staffName": "田中 麻衣",
-      "occurredAt": "2026-11-27T10:27:00+09:00",
-      "time": "11/27 10:27",
+      "occurredAt": "2026-11-28T10:27:00+09:00",
+      "time": "11/28 10:27",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1556,16 +1556,16 @@
     {
       "activityId": "DEMO_ACT_0067",
       "recordId": "DEMO_ACT_0067",
-      "rowId": 77,
+      "rowId": 78,
       "cityName": "函館市",
-      "townName": "昭和三丁目",
+      "townName": "昭和四丁目",
       "count": 22,
       "distributedQty": 22,
       "isPositive": true,
       "staffId": "S045",
       "staffName": "石川 大輔",
-      "occurredAt": "2026-11-26T16:21:00+09:00",
-      "time": "11/26 16:21",
+      "occurredAt": "2026-11-27T16:21:00+09:00",
+      "time": "11/27 16:21",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1573,16 +1573,16 @@
     {
       "activityId": "DEMO_ACT_0068",
       "recordId": "DEMO_ACT_0068",
-      "rowId": 45,
+      "rowId": 2,
       "cityName": "函館市",
-      "townName": "神山町",
+      "townName": "赤川一丁目",
       "count": 35,
       "distributedQty": 35,
       "isPositive": true,
       "staffId": "S041",
       "staffName": "後藤 悠斗",
-      "occurredAt": "2026-11-26T13:25:00+09:00",
-      "time": "11/26 13:25",
+      "occurredAt": "2026-11-27T13:25:00+09:00",
+      "time": "11/27 13:25",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1598,8 +1598,8 @@
       "isPositive": true,
       "staffId": "S044",
       "staffName": "木村 浩二",
-      "occurredAt": "2026-11-26T12:00:00+09:00",
-      "time": "11/26 12:00",
+      "occurredAt": "2026-11-27T12:00:00+09:00",
+      "time": "11/27 12:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1607,16 +1607,16 @@
     {
       "activityId": "DEMO_ACT_0070",
       "recordId": "DEMO_ACT_0070",
-      "rowId": 106,
+      "rowId": 36,
       "cityName": "函館市",
-      "townName": "銚子町",
+      "townName": "柏野町",
       "count": 48,
       "distributedQty": 48,
       "isPositive": true,
       "staffId": "S014",
       "staffName": "井上 健一",
-      "occurredAt": "2026-11-26T09:56:00+09:00",
-      "time": "11/26 09:56",
+      "occurredAt": "2026-11-27T09:56:00+09:00",
+      "time": "11/27 09:56",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1624,16 +1624,16 @@
     {
       "activityId": "DEMO_ACT_0071",
       "recordId": "DEMO_ACT_0071",
-      "rowId": 76,
+      "rowId": 74,
       "cityName": "函館市",
-      "townName": "昭和二丁目",
+      "townName": "島泊町",
       "count": 0,
       "distributedQty": 0,
       "isPositive": false,
       "staffId": "S011",
       "staffName": "林 和也",
-      "occurredAt": "2026-11-25T17:17:00+09:00",
-      "time": "11/25 17:17",
+      "occurredAt": "2026-11-26T17:17:00+09:00",
+      "time": "11/26 17:17",
       "note": "周辺作業や通行規制により別日に振り替え。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1649,8 +1649,8 @@
       "isPositive": true,
       "staffId": "S011",
       "staffName": "林 和也",
-      "occurredAt": "2026-11-25T13:45:00+09:00",
-      "time": "11/25 13:45",
+      "occurredAt": "2026-11-26T13:45:00+09:00",
+      "time": "11/26 13:45",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1666,8 +1666,8 @@
       "isPositive": true,
       "staffId": "S036",
       "staffName": "村上 智也",
-      "occurredAt": "2026-11-25T11:25:00+09:00",
-      "time": "11/25 11:25",
+      "occurredAt": "2026-11-26T11:25:00+09:00",
+      "time": "11/26 11:25",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1683,8 +1683,8 @@
       "isPositive": true,
       "staffId": "S008",
       "staffName": "渡辺 優子",
-      "occurredAt": "2026-11-25T10:32:00+09:00",
-      "time": "11/25 10:32",
+      "occurredAt": "2026-11-26T10:32:00+09:00",
+      "time": "11/26 10:32",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1700,8 +1700,8 @@
       "isPositive": true,
       "staffId": "S012",
       "staffName": "藤田 雄太",
-      "occurredAt": "2026-11-25T10:02:00+09:00",
-      "time": "11/25 10:02",
+      "occurredAt": "2026-11-26T10:02:00+09:00",
+      "time": "11/26 10:02",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1717,8 +1717,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-11-24T16:42:00+09:00",
-      "time": "11/24 16:42",
+      "occurredAt": "2026-11-25T16:42:00+09:00",
+      "time": "11/25 16:42",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1726,16 +1726,16 @@
     {
       "activityId": "DEMO_ACT_0077",
       "recordId": "DEMO_ACT_0077",
-      "rowId": 203,
+      "rowId": 202,
       "cityName": "函館市",
-      "townName": "湯川町二丁目",
+      "townName": "湯川町一丁目",
       "count": 27,
       "distributedQty": 27,
       "isPositive": true,
       "staffId": "S047",
       "staffName": "渡辺 隆",
-      "occurredAt": "2026-11-24T15:21:00+09:00",
-      "time": "11/24 15:21",
+      "occurredAt": "2026-11-25T15:21:00+09:00",
+      "time": "11/25 15:21",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1743,16 +1743,16 @@
     {
       "activityId": "DEMO_ACT_0078",
       "recordId": "DEMO_ACT_0078",
-      "rowId": 143,
+      "rowId": 43,
       "cityName": "函館市",
-      "townName": "東山一丁目",
+      "townName": "神山二丁目",
       "count": 67,
       "distributedQty": 67,
       "isPositive": true,
       "staffId": "S009",
       "staffName": "遠藤 誠",
-      "occurredAt": "2026-11-24T11:38:00+09:00",
-      "time": "11/24 11:38",
+      "occurredAt": "2026-11-25T11:38:00+09:00",
+      "time": "11/25 11:38",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1768,8 +1768,8 @@
       "isPositive": true,
       "staffId": "S017",
       "staffName": "阿部 さくら",
-      "occurredAt": "2026-11-23T18:28:00+09:00",
-      "time": "11/23 18:28",
+      "occurredAt": "2026-11-24T18:28:00+09:00",
+      "time": "11/24 18:28",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1785,8 +1785,8 @@
       "isPositive": true,
       "staffId": "S042",
       "staffName": "斎藤 慎吾",
-      "occurredAt": "2026-11-23T17:49:00+09:00",
-      "time": "11/23 17:49",
+      "occurredAt": "2026-11-24T17:49:00+09:00",
+      "time": "11/24 17:49",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1802,8 +1802,8 @@
       "isPositive": true,
       "staffId": "S006",
       "staffName": "石川 陽菜",
-      "occurredAt": "2026-11-22T16:09:00+09:00",
-      "time": "11/22 16:09",
+      "occurredAt": "2026-11-23T16:09:00+09:00",
+      "time": "11/23 16:09",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1819,8 +1819,8 @@
       "isPositive": true,
       "staffId": "S021",
       "staffName": "松本 直樹",
-      "occurredAt": "2026-11-22T14:48:00+09:00",
-      "time": "11/22 14:48",
+      "occurredAt": "2026-11-23T14:48:00+09:00",
+      "time": "11/23 14:48",
       "note": "夕方の雨天前に主要区画まで完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1828,16 +1828,16 @@
     {
       "activityId": "DEMO_ACT_0083",
       "recordId": "DEMO_ACT_0083",
-      "rowId": 130,
+      "rowId": 66,
       "cityName": "函館市",
-      "townName": "西旭岡町三丁目",
+      "townName": "木直町",
       "count": 101,
       "distributedQty": 101,
       "isPositive": true,
       "staffId": "S001",
       "staffName": "田中 麻衣",
-      "occurredAt": "2026-11-22T14:14:00+09:00",
-      "time": "11/22 14:14",
+      "occurredAt": "2026-11-23T14:14:00+09:00",
+      "time": "11/23 14:14",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1845,16 +1845,16 @@
     {
       "activityId": "DEMO_ACT_0084",
       "recordId": "DEMO_ACT_0084",
-      "rowId": 27,
+      "rowId": 190,
       "cityName": "函館市",
-      "townName": "大澗町",
+      "townName": "女那川町",
       "count": 38,
       "distributedQty": 38,
       "isPositive": true,
       "staffId": "S032",
       "staffName": "小林 大輔",
-      "occurredAt": "2026-11-21T17:23:00+09:00",
-      "time": "11/21 17:23",
+      "occurredAt": "2026-11-22T17:23:00+09:00",
+      "time": "11/22 17:23",
       "note": "夕方の雨天前に主要区画まで完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1870,8 +1870,8 @@
       "isPositive": true,
       "staffId": "S046",
       "staffName": "佐藤 慶太",
-      "occurredAt": "2026-11-21T14:54:00+09:00",
-      "time": "11/21 14:54",
+      "occurredAt": "2026-11-22T14:54:00+09:00",
+      "time": "11/22 14:54",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1887,8 +1887,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "occurredAt": "2026-11-21T14:53:00+09:00",
-      "time": "11/21 14:53",
+      "occurredAt": "2026-11-22T14:53:00+09:00",
+      "time": "11/22 14:53",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1904,8 +1904,8 @@
       "isPositive": true,
       "staffId": "S016",
       "staffName": "鈴木 剛",
-      "occurredAt": "2026-11-20T18:10:00+09:00",
-      "time": "11/20 18:10",
+      "occurredAt": "2026-11-21T18:10:00+09:00",
+      "time": "11/21 18:10",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1921,8 +1921,8 @@
       "isPositive": true,
       "staffId": "S010",
       "staffName": "長谷川 美咲",
-      "occurredAt": "2026-11-20T15:59:00+09:00",
-      "time": "11/20 15:59",
+      "occurredAt": "2026-11-21T15:59:00+09:00",
+      "time": "11/21 15:59",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1938,8 +1938,8 @@
       "isPositive": true,
       "staffId": "S008",
       "staffName": "渡辺 優子",
-      "occurredAt": "2026-11-20T14:03:00+09:00",
-      "time": "11/20 14:03",
+      "occurredAt": "2026-11-21T14:03:00+09:00",
+      "time": "11/21 14:03",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1955,8 +1955,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "occurredAt": "2026-11-20T11:09:00+09:00",
-      "time": "11/20 11:09",
+      "occurredAt": "2026-11-21T11:09:00+09:00",
+      "time": "11/21 11:09",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1972,8 +1972,8 @@
       "isPositive": true,
       "staffId": "S038",
       "staffName": "加藤 奈々",
-      "occurredAt": "2026-11-19T12:21:00+09:00",
-      "time": "11/19 12:21",
+      "occurredAt": "2026-11-20T12:21:00+09:00",
+      "time": "11/20 12:21",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1989,8 +1989,8 @@
       "isPositive": true,
       "staffId": "S043",
       "staffName": "中村 光",
-      "occurredAt": "2026-11-19T11:43:00+09:00",
-      "time": "11/19 11:43",
+      "occurredAt": "2026-11-20T11:43:00+09:00",
+      "time": "11/20 11:43",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1998,16 +1998,16 @@
     {
       "activityId": "DEMO_ACT_0093",
       "recordId": "DEMO_ACT_0093",
-      "rowId": 70,
+      "rowId": 141,
       "cityName": "函館市",
-      "townName": "栄町",
+      "townName": "東川町",
       "count": 91,
       "distributedQty": 91,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "occurredAt": "2026-11-17T16:12:00+09:00",
-      "time": "11/17 16:12",
+      "occurredAt": "2026-11-18T16:12:00+09:00",
+      "time": "11/18 16:12",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2023,8 +2023,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-11-16T16:34:00+09:00",
-      "time": "11/16 16:34",
+      "occurredAt": "2026-11-17T16:34:00+09:00",
+      "time": "11/17 16:34",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2040,8 +2040,8 @@
       "isPositive": true,
       "staffId": "S035",
       "staffName": "佐々木 琴音",
-      "occurredAt": "2026-11-16T15:58:00+09:00",
-      "time": "11/16 15:58",
+      "occurredAt": "2026-11-17T15:58:00+09:00",
+      "time": "11/17 15:58",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2049,16 +2049,16 @@
     {
       "activityId": "DEMO_ACT_0096",
       "recordId": "DEMO_ACT_0096",
-      "rowId": 36,
+      "rowId": 114,
       "cityName": "函館市",
-      "townName": "柏野町",
+      "townName": "富浦町",
       "count": 29,
       "distributedQty": 29,
       "isPositive": true,
       "staffId": "S031",
       "staffName": "山口 浩二",
-      "occurredAt": "2026-11-16T13:45:00+09:00",
-      "time": "11/16 13:45",
+      "occurredAt": "2026-11-17T13:45:00+09:00",
+      "time": "11/17 13:45",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2074,8 +2074,8 @@
       "isPositive": true,
       "staffId": "S029",
       "staffName": "坂本 慎吾",
-      "occurredAt": "2026-11-15T16:25:00+09:00",
-      "time": "11/15 16:25",
+      "occurredAt": "2026-11-16T16:25:00+09:00",
+      "time": "11/16 16:25",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2083,16 +2083,16 @@
     {
       "activityId": "DEMO_ACT_0098",
       "recordId": "DEMO_ACT_0098",
-      "rowId": 58,
+      "rowId": 83,
       "cityName": "函館市",
-      "townName": "桔梗四丁目",
+      "townName": "陣川一丁目",
       "count": 58,
       "distributedQty": 58,
       "isPositive": true,
       "staffId": "S026",
       "staffName": "岡田 明日香",
-      "occurredAt": "2026-11-15T09:17:00+09:00",
-      "time": "11/15 09:17",
+      "occurredAt": "2026-11-16T09:17:00+09:00",
+      "time": "11/16 09:17",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2108,8 +2108,8 @@
       "isPositive": true,
       "staffId": "S039",
       "staffName": "橋本 真由",
-      "occurredAt": "2026-11-12T16:11:00+09:00",
-      "time": "11/12 16:11",
+      "occurredAt": "2026-11-13T16:11:00+09:00",
+      "time": "11/13 16:11",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2117,16 +2117,16 @@
     {
       "activityId": "DEMO_ACT_0100",
       "recordId": "DEMO_ACT_0100",
-      "rowId": 141,
+      "rowId": 119,
       "cityName": "函館市",
-      "townName": "東川町",
+      "townName": "豊川町",
       "count": 103,
       "distributedQty": 103,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "occurredAt": "2026-11-12T13:55:00+09:00",
-      "time": "11/12 13:55",
+      "occurredAt": "2026-11-13T13:55:00+09:00",
+      "time": "11/13 13:55",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2142,8 +2142,8 @@
       "isPositive": true,
       "staffId": "S007",
       "staffName": "佐藤 彩花",
-      "occurredAt": "2026-11-12T11:50:00+09:00",
-      "time": "11/12 11:50",
+      "occurredAt": "2026-11-13T11:50:00+09:00",
+      "time": "11/13 11:50",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2151,16 +2151,16 @@
     {
       "activityId": "DEMO_ACT_0102",
       "recordId": "DEMO_ACT_0102",
-      "rowId": 144,
+      "rowId": 143,
       "cityName": "函館市",
-      "townName": "東山二丁目",
+      "townName": "東山一丁目",
       "count": 67,
       "distributedQty": 67,
       "isPositive": true,
       "staffId": "S009",
       "staffName": "遠藤 誠",
-      "occurredAt": "2026-11-12T11:42:00+09:00",
-      "time": "11/12 11:42",
+      "occurredAt": "2026-11-13T11:42:00+09:00",
+      "time": "11/13 11:42",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2176,8 +2176,8 @@
       "isPositive": true,
       "staffId": "S037",
       "staffName": "高橋 愛美",
-      "occurredAt": "2026-11-11T18:14:00+09:00",
-      "time": "11/11 18:14",
+      "occurredAt": "2026-11-12T18:14:00+09:00",
+      "time": "11/12 18:14",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2193,8 +2193,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "occurredAt": "2026-11-11T16:02:00+09:00",
-      "time": "11/11 16:02",
+      "occurredAt": "2026-11-12T16:02:00+09:00",
+      "time": "11/12 16:02",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2210,8 +2210,8 @@
       "isPositive": true,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "occurredAt": "2026-11-11T13:19:00+09:00",
-      "time": "11/11 13:19",
+      "occurredAt": "2026-11-12T13:19:00+09:00",
+      "time": "11/12 13:19",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2227,8 +2227,8 @@
       "isPositive": true,
       "staffId": "S040",
       "staffName": "伊藤 拓海",
-      "occurredAt": "2026-11-11T11:22:00+09:00",
-      "time": "11/11 11:22",
+      "occurredAt": "2026-11-12T11:22:00+09:00",
+      "time": "11/12 11:22",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2244,8 +2244,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "occurredAt": "2026-11-10T15:52:00+09:00",
-      "time": "11/10 15:52",
+      "occurredAt": "2026-11-11T15:52:00+09:00",
+      "time": "11/11 15:52",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2261,8 +2261,8 @@
       "isPositive": true,
       "staffId": "S050",
       "staffName": "林 愛美",
-      "occurredAt": "2026-11-09T16:22:00+09:00",
-      "time": "11/09 16:22",
+      "occurredAt": "2026-11-10T16:22:00+09:00",
+      "time": "11/10 16:22",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -2270,22 +2270,28 @@
     {
       "activityId": "DEMO_ACT_0109",
       "recordId": "DEMO_ACT_0109",
-      "rowId": 129,
+      "rowId": 29,
       "cityName": "函館市",
-      "townName": "西旭岡町二丁目",
+      "townName": "尾札部町",
       "count": 101,
       "distributedQty": 101,
       "isPositive": true,
       "staffId": "S001",
       "staffName": "田中 麻衣",
-      "occurredAt": "2026-11-09T10:51:00+09:00",
-      "time": "11/09 10:51",
+      "occurredAt": "2026-11-10T10:51:00+09:00",
+      "time": "11/10 10:51",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
     }
   ],
   "pinStatus": [
+    {
+      "rowId": 2,
+      "cityName": "函館市",
+      "townName": "赤川一丁目",
+      "status": "completed"
+    },
     {
       "rowId": 4,
       "cityName": "函館市",
@@ -2311,9 +2317,9 @@
       "status": "completed"
     },
     {
-      "rowId": 15,
+      "rowId": 16,
       "cityName": "函館市",
-      "townName": "宇賀浦町",
+      "townName": "臼尻町",
       "status": "completed"
     },
     {
@@ -2341,21 +2347,15 @@
       "status": "completed"
     },
     {
-      "rowId": 27,
-      "cityName": "函館市",
-      "townName": "大澗町",
-      "status": "completed"
-    },
-    {
       "rowId": 28,
       "cityName": "函館市",
       "townName": "大森町",
       "status": "completed"
     },
     {
-      "rowId": 30,
+      "rowId": 29,
       "cityName": "函館市",
-      "townName": "小安町",
+      "townName": "尾札部町",
       "status": "completed"
     },
     {
@@ -2413,12 +2413,6 @@
       "status": "completed"
     },
     {
-      "rowId": 45,
-      "cityName": "函館市",
-      "townName": "神山町",
-      "status": "completed"
-    },
-    {
       "rowId": 46,
       "cityName": "函館市",
       "townName": "上湯川町",
@@ -2443,12 +2437,6 @@
       "status": "completed"
     },
     {
-      "rowId": 58,
-      "cityName": "函館市",
-      "townName": "桔梗四丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 62,
       "cityName": "函館市",
       "townName": "北美原一丁目",
@@ -2458,6 +2446,18 @@
       "rowId": 63,
       "cityName": "函館市",
       "townName": "北美原二丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 66,
+      "cityName": "函館市",
+      "townName": "木直町",
+      "status": "completed"
+    },
+    {
+      "rowId": 67,
+      "cityName": "函館市",
+      "townName": "古武井町",
       "status": "completed"
     },
     {
@@ -2515,9 +2515,21 @@
       "status": "completed"
     },
     {
+      "rowId": 83,
+      "cityName": "函館市",
+      "townName": "陣川一丁目",
+      "status": "completed"
+    },
+    {
       "rowId": 87,
       "cityName": "函館市",
       "townName": "新八幡町",
+      "status": "completed"
+    },
+    {
+      "rowId": 88,
+      "cityName": "函館市",
+      "townName": "新浜町",
       "status": "completed"
     },
     {
@@ -2581,15 +2593,15 @@
       "status": "completed"
     },
     {
-      "rowId": 106,
-      "cityName": "函館市",
-      "townName": "銚子町",
-      "status": "completed"
-    },
-    {
       "rowId": 111,
       "cityName": "函館市",
       "townName": "時任町",
+      "status": "completed"
+    },
+    {
+      "rowId": 114,
+      "cityName": "函館市",
+      "townName": "富浦町",
       "status": "completed"
     },
     {
@@ -2599,9 +2611,9 @@
       "status": "completed"
     },
     {
-      "rowId": 118,
+      "rowId": 117,
       "cityName": "函館市",
-      "townName": "豊浦町",
+      "townName": "富岡町三丁目",
       "status": "completed"
     },
     {
@@ -2617,27 +2629,15 @@
       "status": "completed"
     },
     {
+      "rowId": 125,
+      "cityName": "函館市",
+      "townName": "中浜町",
+      "status": "completed"
+    },
+    {
       "rowId": 127,
       "cityName": "函館市",
       "townName": "中道二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 128,
-      "cityName": "函館市",
-      "townName": "西旭岡町一丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 129,
-      "cityName": "函館市",
-      "townName": "西旭岡町二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 130,
-      "cityName": "函館市",
-      "townName": "西旭岡町三丁目",
       "status": "completed"
     },
     {
@@ -2671,18 +2671,6 @@
       "status": "completed"
     },
     {
-      "rowId": 144,
-      "cityName": "函館市",
-      "townName": "東山二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 145,
-      "cityName": "函館市",
-      "townName": "東山三丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 146,
       "cityName": "函館市",
       "townName": "東山町",
@@ -2692,12 +2680,6 @@
       "rowId": 148,
       "cityName": "函館市",
       "townName": "日乃出町",
-      "status": "completed"
-    },
-    {
-      "rowId": 149,
-      "cityName": "函館市",
-      "townName": "日ノ浜町",
       "status": "completed"
     },
     {
@@ -2728,12 +2710,6 @@
       "rowId": 162,
       "cityName": "函館市",
       "townName": "弁天町",
-      "status": "completed"
-    },
-    {
-      "rowId": 163,
-      "cityName": "函館市",
-      "townName": "宝来町",
       "status": "completed"
     },
     {
@@ -2788,6 +2764,18 @@
       "rowId": 177,
       "cityName": "函館市",
       "townName": "御崎町",
+      "status": "completed"
+    },
+    {
+      "rowId": 186,
+      "cityName": "函館市",
+      "townName": "美原四丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 188,
+      "cityName": "函館市",
+      "townName": "見晴町",
       "status": "completed"
     },
     {
@@ -2854,7 +2842,7 @@
       "count": 25,
       "staffId": "S036",
       "staffName": "村上 智也",
-      "time": "12/23 18:00"
+      "time": "12/24 13:00"
     },
     {
       "recordId": "DEMO_ACT_0002",
@@ -2864,7 +2852,7 @@
       "count": 62,
       "staffId": "S006",
       "staffName": "石川 陽菜",
-      "time": "12/23 13:44"
+      "time": "12/24 11:44"
     },
     {
       "recordId": "DEMO_ACT_0003",
@@ -2874,177 +2862,177 @@
       "count": 26,
       "staffId": "S049",
       "staffName": "長谷川 智也",
-      "time": "12/23 13:41"
+      "time": "12/24 11:41"
     },
     {
       "recordId": "DEMO_ACT_0004",
-      "rowId": 183,
-      "cityName": "函館市",
-      "townName": "美原一丁目",
-      "count": 0,
-      "staffId": "S020",
-      "staffName": "青木 千尋",
-      "time": "12/23 09:02"
-    },
-    {
-      "recordId": "DEMO_ACT_0005",
       "rowId": 156,
       "cityName": "函館市",
       "townName": "深堀町",
       "count": 34,
       "staffId": "S040",
       "staffName": "伊藤 拓海",
-      "time": "12/22 09:43"
+      "time": "12/23 09:43"
     },
     {
-      "recordId": "DEMO_ACT_0006",
+      "recordId": "DEMO_ACT_0005",
       "rowId": 201,
       "cityName": "函館市",
       "townName": "弥生町",
       "count": 66,
       "staffId": "S008",
       "staffName": "渡辺 優子",
-      "time": "12/21 15:07"
+      "time": "12/22 15:07"
     },
     {
-      "recordId": "DEMO_ACT_0007",
+      "recordId": "DEMO_ACT_0006",
       "rowId": 46,
       "cityName": "函館市",
       "townName": "上湯川町",
       "count": 111,
       "staffId": "S004",
       "staffName": "中村 萌",
-      "time": "12/21 14:39"
+      "time": "12/22 14:39"
     },
     {
-      "recordId": "DEMO_ACT_0008",
-      "rowId": 128,
+      "recordId": "DEMO_ACT_0007",
+      "rowId": 16,
       "cityName": "函館市",
-      "townName": "西旭岡町一丁目",
+      "townName": "臼尻町",
       "count": 105,
       "staffId": "S001",
       "staffName": "田中 麻衣",
-      "time": "12/21 11:57"
+      "time": "12/22 11:57"
     },
     {
-      "recordId": "DEMO_ACT_0009",
-      "rowId": 202,
+      "recordId": "DEMO_ACT_0008",
+      "rowId": 203,
       "cityName": "函館市",
-      "townName": "湯川町一丁目",
+      "townName": "湯川町二丁目",
       "count": 23,
       "staffId": "S047",
       "staffName": "渡辺 隆",
-      "time": "12/21 09:23"
+      "time": "12/22 09:23"
     },
     {
-      "recordId": "DEMO_ACT_0010",
+      "recordId": "DEMO_ACT_0009",
       "rowId": 4,
       "cityName": "函館市",
       "townName": "赤坂町",
       "count": 36,
       "staffId": "S044",
       "staffName": "木村 浩二",
-      "time": "12/20 15:33"
+      "time": "12/21 15:33"
     },
     {
-      "recordId": "DEMO_ACT_0011",
+      "recordId": "DEMO_ACT_0010",
       "rowId": 95,
       "cityName": "函館市",
       "townName": "瀬田来町",
       "count": 38,
       "staffId": "S038",
       "staffName": "加藤 奈々",
-      "time": "12/20 14:30"
+      "time": "12/21 14:30"
     },
     {
-      "recordId": "DEMO_ACT_0012",
-      "rowId": 145,
+      "recordId": "DEMO_ACT_0011",
+      "rowId": 44,
       "cityName": "函館市",
-      "townName": "東山三丁目",
+      "townName": "神山三丁目",
       "count": 58,
       "staffId": "S009",
       "staffName": "遠藤 誠",
-      "time": "12/20 14:08"
+      "time": "12/21 14:08"
     },
     {
-      "recordId": "DEMO_ACT_0013",
-      "rowId": 23,
+      "recordId": "DEMO_ACT_0012",
+      "rowId": 7,
       "cityName": "函館市",
-      "townName": "大手町",
+      "townName": "旭町",
       "count": 114,
       "staffId": "S005",
       "staffName": "木村 杏奈",
-      "time": "12/20 10:24"
+      "time": "12/21 10:24"
     },
     {
-      "recordId": "DEMO_ACT_0014",
+      "recordId": "DEMO_ACT_0013",
       "rowId": 91,
       "cityName": "函館市",
       "townName": "末広町",
       "count": 44,
       "staffId": "S019",
       "staffName": "中島 修",
-      "time": "12/19 09:43"
+      "time": "12/20 09:43"
     },
     {
-      "recordId": "DEMO_ACT_0015",
+      "recordId": "DEMO_ACT_0014",
       "rowId": 70,
       "cityName": "函館市",
       "townName": "栄町",
       "count": 102,
       "staffId": "S003",
       "staffName": "斎藤 紗季",
-      "time": "12/18 17:01"
+      "time": "12/19 17:01"
     },
     {
-      "recordId": "DEMO_ACT_0016",
+      "recordId": "DEMO_ACT_0015",
       "rowId": 42,
       "cityName": "函館市",
       "townName": "神山一丁目",
       "count": 89,
       "staffId": "S002",
       "staffName": "後藤 哲也",
-      "time": "12/18 14:20"
+      "time": "12/19 14:20"
     },
     {
-      "recordId": "DEMO_ACT_0017",
+      "recordId": "DEMO_ACT_0016",
       "rowId": 116,
       "cityName": "函館市",
       "townName": "富岡町二丁目",
       "count": 41,
       "staffId": "S022",
       "staffName": "山崎 由美",
-      "time": "12/18 11:04"
+      "time": "12/19 11:04"
     },
     {
-      "recordId": "DEMO_ACT_0018",
+      "recordId": "DEMO_ACT_0017",
       "rowId": 174,
       "cityName": "函館市",
       "townName": "松川町",
       "count": 29,
       "staffId": "S050",
       "staffName": "林 愛美",
-      "time": "12/17 16:34"
+      "time": "12/18 16:34"
     },
     {
-      "recordId": "DEMO_ACT_0019",
+      "recordId": "DEMO_ACT_0018",
       "rowId": 80,
       "cityName": "函館市",
       "townName": "白鳥町",
       "count": 33,
       "staffId": "S042",
       "staffName": "斎藤 慎吾",
-      "time": "12/17 15:02"
+      "time": "12/18 15:02"
     },
     {
-      "recordId": "DEMO_ACT_0020",
+      "recordId": "DEMO_ACT_0019",
       "rowId": 51,
       "cityName": "函館市",
       "townName": "亀田町",
       "count": 37,
       "staffId": "S046",
       "staffName": "佐藤 慶太",
-      "time": "12/17 13:32"
+      "time": "12/18 13:32"
+    },
+    {
+      "recordId": "DEMO_ACT_0020",
+      "rowId": 25,
+      "cityName": "函館市",
+      "townName": "大船町",
+      "count": 36,
+      "staffId": "S034",
+      "staffName": "清水 隆",
+      "time": "12/17 15:51"
     }
   ]
 }
