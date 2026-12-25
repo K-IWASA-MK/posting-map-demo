@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="ja" data-dash-view="areas">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#0B1019">
+  <title>POSTING MAP</title>
+  <meta name="description" content="スマートフォンのブラウザで開き、ホーム画面に追加してご利用ください。">
+  <meta property="og:title" content="POSTING MAP">
+  <meta property="og:description" content="スマートフォンのブラウザで開き、ホーム画面に追加してご利用ください。">
+  <meta property="og:type" content="website">
+  <meta name="apple-mobile-web-app-title" content="POSTING MAP">
+  <link rel="icon" type="image/png" href="../h-app/assets/icon180-v2.png">
+  <link rel="apple-touch-icon" href="../h-app/assets/icon180-v2.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+  <!-- 1. Leaflet Map CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+
+  <!-- 1-B. Apache ECharts 5.6.0 (PC >=1024px Analytics Only, fail-safe deferred) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/echarts@5.6.0/dist/echarts.min.js" integrity="sha384-pPi0zxBAoDu6+JXW/C68UZLvBUUtU+7zonhif43rqj7pxsGyqyqzcian2Rj37Rss" crossorigin="anonymous"></script>
+
+  <!-- 2. Unified UI Design System & Precompiled Tailwind CSS (Production Assets) -->
+  <link rel="stylesheet" href="../shared/ui/tokens.css?v=20261218071415326">
+  <link rel="stylesheet" href="../shared/ui/components.css?v=20261218071415326">
+  <link rel="stylesheet" href="../shared/ui/motion.css?v=20261218071415326">
+  <link rel="stylesheet" href="assets/manager.tailwind.css?v=20261218071415326">
+  <script src="../../data/config.js?v=20261218071415326"></script>
+  <script src="/config.local.js"></script>
+  <script>
+    document.addEventListener('touchmove', function(e) {
+      var target = e.target;
+      var closestFn = target && typeof target.closest === 'function' ? target.closest.bind(target) : null;
+      if (e.touches && e.touches.length > 1) {
+        if (closestFn && closestFn('#map')) {
+          return;
+        }
+        if (e.cancelable) e.preventDefault();
+        return;
+      }
+      if (
+        window.innerWidth < 1024 &&
+        document.body &&
+        document.body.getAttribute('data-dash-view') === 'areas'
+      ) {
+        if (closestFn && (
+          closestFn('#map') ||
+          closestFn('[data-sheet-scroll]') ||
+          closestFn('#manager-pin-gate:not(.hidden)')
+        )) {
+          return;
+        }
+        if (e.cancelable) e.preventDefault();
+      }
+    }, { passive: false });
+  </script>
+  <script>
+    if (window.navigator.standalone || window.matchMedia('(display-mode: standalone)').matches) {
+      document.documentElement.classList.add('is-standalone');
+    }
+  </script>
+</head>
+<body data-dash-view="areas" class="bg-appBg text-textMain w-full flex flex-col lg:flex-row antialiased">
+
+  <!-- ==================== DEVICE ACCESS LOCK SCREEN (Preserved Legacy DOM) ==================== -->
+  <div id="device-lock-screen" class="hidden fixed inset-0 z-50 bg-appBg flex-col items-center justify-center p-6 text-center select-none">
+    <div class="w-16 h-16 rounded-2xl bg-statusRed/10 border border-statusRed/30 flex items-center justify-center text-statusRed mb-4">
+      <svg class="pm-icon" style="width: 30px; height: 30px;" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-shield"></use></svg>
+    </div>
+    <h2 class="text-xl font-bold text-white mb-2">アクセスが制限されています</h2>
+    <p class="text-sm text-textSub max-w-md mb-6 leading-relaxed">
+      アクセス権限がありません<br>
+      管理者へお問い合わせください
+    </p>
+    <div class="px-4 py-2 rounded-xl bg-containerBg border border-borderNormal text-xs font-mono text-textSub">
+      STATUS: 403 FORBIDDEN
+    </div>
+  </div>
+
+  <!-- ==================== MANAGER 6-DIGIT PIN GATE SCREEN ==================== -->
+  <div id="manager-pin-gate" class="fixed inset-0 z-50 bg-appBg flex items-center justify-center p-4 select-none overflow-y-auto overscroll-contain">
+    <div id="manager-pin-card" class="pm-pin-card w-full max-w-sm p-6 sm:p-7 flex flex-col items-center text-center my-auto">
+      <!-- 公式ロゴ -->
+      <div class="w-[74px] h-[74px] rounded-2xl bg-appBg border border-white/10 flex items-center justify-center p-1.5 mb-4 shadow-lg">
+        <div class="w-full h-full rounded-xl overflow-hidden bg-white flex items-center justify-center p-0.5">
+          <img src="../h-app/assets/icon180-v2.png" alt="POSTING MAP" class="w-full h-full object-cover">
+        </div>
+      </div>
+
+      <h2 class="text-lg font-bold text-white tracking-wide mb-1">管理画面ログイン</h2>
+      <p class="text-xs text-textSub mb-5">6桁の管理者パスコードを入力してください</p>
+
+      <!-- 6桁PIN入力フォーム（既存認証契約完全保護） -->
+      <form id="manager-pin-form" class="w-full space-y-4">
+        <div class="relative w-full">
+          <div id="manager-pin-slots" class="pm-pin-slot-grid" aria-hidden="true">
+            <div class="pm-pin-slot" data-pin-slot="0"><span class="pm-pin-slot-dot"></span></div>
+            <div class="pm-pin-slot" data-pin-slot="1"><span class="pm-pin-slot-dot"></span></div>
+            <div class="pm-pin-slot" data-pin-slot="2"><span class="pm-pin-slot-dot"></span></div>
+            <div class="pm-pin-slot" data-pin-slot="3"><span class="pm-pin-slot-dot"></span></div>
+            <div class="pm-pin-slot" data-pin-slot="4"><span class="pm-pin-slot-dot"></span></div>
+            <div class="pm-pin-slot" data-pin-slot="5"><span class="pm-pin-slot-dot"></span></div>
+          </div>
+          <input
+            type="password"
+            id="manager-pin-input"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            maxlength="6"
+            autocomplete="off"
+            aria-label="6桁の管理者パスワード"
+            class="pm-pin-input-overlay"
+            required
+          />
+        </div>
+        <div id="manager-pin-error" role="alert" aria-live="polite" class="text-xs text-statusRed font-medium min-h-[1.25rem] transition-opacity"></div>
+        <button
+          type="submit"
+          id="manager-pin-btn"
+          class="pm-dash-action-btn w-full rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 cursor-pointer"
+          style="min-height: var(--pm-tap-comfortable);"
+        >
+          <span id="manager-pin-btn-text">ログイン</span>
+          <span id="manager-pin-btn-spinner" class="hidden animate-spin inline-flex">
+            <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-refresh"></use></svg>
+          </span>
+        </button>
+      </form>
+
+      <!-- フッターセキュリティバッジ -->
+      <div class="mt-5 pt-4 border-t border-white/10 w-full flex items-center justify-center gap-1.5 text-[11px] text-textSub">
+        <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-lock"></use></svg>
+        <span>関係者専用　ダッシュボード</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MOBILE TOP HEADER (lg:hidden, Unified 1-Entry Area Pill) ==================== -->
+  <header class="lg:hidden pm-mobile-header min-h-[52px] border-b border-white/10 px-3 flex items-center justify-between flex-shrink-0 z-30">
+    <div class="flex items-center gap-2 flex-shrink-0">
+      <div class="pm-mobile-logo-box w-7 h-7 rounded-lg overflow-hidden border border-white/10 bg-white flex items-center justify-center p-0.5 flex-shrink-0">
+        <img src="../h-app/assets/icon180-v2.png" alt="POSTING MAP" class="w-full h-full object-cover">
+      </div>
+      <span class="pm-mobile-brand-label font-bold text-[11px] text-white font-mono tracking-tight hidden min-[360px]:inline">POSTING MAP</span>
+    </div>
+
+    <!-- スマホ唯一のエリア選択入口（共通ヘッダー1本化・既存2段階選択維持） -->
+    <div class="pm-mobile-city-wrap relative flex-1 min-w-0 max-w-[200px] mx-1.5">
+      <button id="mobile-city-selector-trigger" type="button" aria-expanded="false" aria-controls="mobile-area-modal" class="w-full h-9 text-white px-3 text-xs font-semibold flex items-center justify-between gap-1.5 truncate cursor-pointer">
+        <span class="inline-flex items-center gap-1.5 min-w-0">
+          <svg class="pm-icon pm-icon--sm text-brandLight flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-pin"></use></svg>
+          <span id="mobile-city-selector-current" class="truncate font-semibold text-white">全域</span>
+        </span>
+        <svg class="pm-icon pm-icon--sm text-textSub flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-down"></use></svg>
+      </button>
+    </div>
+
+    <!-- 同期状態 & ログアウト -->
+    <div class="pm-mobile-header-right flex items-center gap-1.5 text-[10px] font-mono text-textSub flex-shrink-0">
+      <span id="mobile-live-dot" class="w-2 h-2 rounded-full bg-statusGreen flex-shrink-0"></span>
+      <span id="mobile-sync-clock" class="pm-num">--:--</span>
+      <button data-manager-action="logout" type="button" class="pm-mobile-logout-btn ml-0.5 w-8 h-8 rounded-lg bg-transparent border border-borderNormal hover:border-statusRed/40 text-textSub hover:text-statusRed flex items-center justify-center cursor-pointer" title="ログアウト" aria-label="ログアウト">
+        <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-log-out"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== SHEET #1: MOBILE AREA SELECTION BOTTOM SHEET (lg:hidden, z-[45]) ==================== -->
+  <div id="mobile-area-modal" data-mobile-sheet="area" class="hidden lg:hidden fixed inset-0 z-[45] pm-sheet-backdrop pm-dash-sheet-modal flex flex-col justify-end select-none" role="dialog" aria-modal="true" aria-labelledby="mobile-area-modal-title">
+    <div id="mobile-area-sheet" data-sheet-panel class="pm-sheet-panel pm-dash-sheet-panel w-full flex flex-col overflow-hidden">
+      <div class="pm-sheet-grabber-zone" data-sheet-grabber><span class="pm-sheet-grabber"></span></div>
+      <div class="pm-area-sheet-header flex items-center justify-between px-3.5 pb-2 border-b border-white/10 flex-shrink-0 gap-2">
+        <button id="mobile-area-modal-back" type="button" class="hidden min-h-[44px] px-2 -ml-1 rounded-lg text-brandLight hover:bg-white/5 text-xs font-bold flex items-center gap-1 flex-shrink-0 cursor-pointer">
+          <svg class="pm-icon pm-icon--md" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-left"></use></svg>
+          <span>市町村</span>
+        </button>
+        <div id="mobile-area-modal-title" class="flex-1 min-w-0 truncate text-xs font-bold text-white">エリア選択（市町村）</div>
+        <button id="mobile-area-modal-close" type="button" aria-label="閉じる" class="min-w-[44px] min-h-[44px] -mr-1 rounded-lg text-textSub hover:text-white hover:bg-white/5 flex items-center justify-center flex-shrink-0 cursor-pointer">
+          <svg class="pm-icon pm-icon--md" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-x"></use></svg>
+        </button>
+      </div>
+      <div id="mobile-area-selector-list" data-sheet-scroll class="pm-sheet-scroll-body flex-1 min-h-0 p-2.5 space-y-1"></div>
+    </div>
+  </div>
+
+  <!-- ==================== SHEET #2: MOBILE STATUS DETAIL BOTTOM SHEET (lg:hidden, z-[45]) ==================== -->
+  <div id="mobile-status-modal" data-mobile-sheet="status" class="hidden lg:hidden fixed inset-0 z-[45] pm-sheet-backdrop pm-dash-sheet-modal flex flex-col justify-end select-none" role="dialog" aria-modal="true" aria-labelledby="mobile-status-sheet-title">
+    <div id="mobile-status-sheet" data-sheet-panel class="pm-sheet-panel pm-dash-sheet-panel w-full flex flex-col overflow-hidden">
+      <div class="pm-sheet-grabber-zone" data-sheet-grabber><span class="pm-sheet-grabber"></span></div>
+      <div class="flex items-center justify-between px-4 pb-2.5 border-b border-white/10 flex-shrink-0 gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <svg class="pm-icon pm-icon--md text-brandLight flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-bar-chart"></use></svg>
+          <h3 id="mobile-status-sheet-title" class="text-sm font-bold text-white truncate">状況詳細</h3>
+        </div>
+        <button id="mobile-status-modal-close" type="button" aria-label="閉じる" class="min-w-[44px] min-h-[44px] -mr-1.5 rounded-lg text-textSub hover:text-white hover:bg-white/5 flex items-center justify-center flex-shrink-0 cursor-pointer">
+          <svg class="pm-icon pm-icon--md" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-x"></use></svg>
+        </button>
+      </div>
+      <div id="mobile-status-sheet-body" data-sheet-scroll class="pm-sheet-scroll-body p-4 space-y-4">
+        <!-- renderMobileStatusSheet() による既存 DashboardState 描画 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHEET #3: MOBILE MAP PIN DETAIL BOTTOM SHEET (lg:hidden, z-[45]) ==================== -->
+  <div id="mobile-pin-modal" data-mobile-sheet="pin" class="hidden lg:hidden fixed inset-0 z-[45] pm-sheet-backdrop pm-dash-sheet-modal flex flex-col justify-end select-none" role="dialog" aria-modal="true" aria-labelledby="mobile-pin-sheet-title">
+    <div id="mobile-pin-sheet" data-sheet-panel class="pm-sheet-panel pm-dash-sheet-panel w-full flex flex-col overflow-hidden">
+      <div class="pm-sheet-grabber-zone" data-sheet-grabber><span class="pm-sheet-grabber"></span></div>
+      <div class="flex items-center justify-between px-4 pb-2.5 border-b border-white/10 flex-shrink-0 gap-2">
+        <div class="min-w-0 flex-1">
+          <div id="mobile-pin-sheet-title" class="text-sm font-bold text-white truncate">--</div>
+          <div class="flex items-center gap-2 mt-0.5 text-xs">
+            <span id="mobile-pin-sheet-status" class="font-mono font-bold">--</span>
+            <span id="mobile-pin-sheet-turnout" class="font-mono text-textSub pm-num"></span>
+          </div>
+        </div>
+        <button id="mobile-pin-deselect-btn" type="button" class="h-8 px-2.5 rounded-lg bg-white/[0.05] border border-white/10 text-[11px] font-semibold text-textSub hover:text-white flex-shrink-0 cursor-pointer">
+          選択解除
+        </button>
+        <button id="mobile-pin-modal-close" type="button" aria-label="閉じる" class="min-w-[44px] min-h-[44px] -mr-1.5 rounded-lg text-textSub hover:text-white hover:bg-white/5 flex items-center justify-center flex-shrink-0 cursor-pointer">
+          <svg class="pm-icon pm-icon--md" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-x"></use></svg>
+        </button>
+      </div>
+      <div id="mobile-pin-sheet-body" data-sheet-scroll class="pm-sheet-scroll-body p-4 space-y-3">
+        <!-- renderMobilePinSheet() による既存 selectedPin 詳細・履歴描画 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SHEET #4: MOBILE MENU BOTTOM SHEET (lg:hidden, z-[45], Independently Scrollable) ==================== -->
+  <div id="mobile-menu-modal" data-mobile-sheet="menu" class="hidden lg:hidden fixed inset-0 z-[45] pm-sheet-backdrop pm-dash-sheet-modal flex flex-col justify-end select-none" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-sheet-title">
+    <div id="mobile-menu-sheet" data-sheet-panel class="pm-sheet-panel pm-dash-sheet-panel w-full flex flex-col overflow-hidden">
+      <div class="pm-sheet-grabber-zone" data-sheet-grabber><span class="pm-sheet-grabber"></span></div>
+      <div class="flex items-center justify-between px-4 pb-2.5 border-b border-white/10 flex-shrink-0 gap-2">
+        <div class="flex items-center gap-2">
+          <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-grid"></use></svg>
+          <h3 id="mobile-menu-sheet-title" class="text-sm font-bold text-white">メニュー</h3>
+        </div>
+        <button id="mobile-menu-modal-close" type="button" aria-label="閉じる" class="min-w-[44px] min-h-[44px] -mr-1.5 rounded-lg text-textSub hover:text-white hover:bg-white/5 flex items-center justify-center flex-shrink-0 cursor-pointer">
+          <svg class="pm-icon pm-icon--md" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-x"></use></svg>
+        </button>
+      </div>
+      <div id="mobile-menu-sheet-list" data-sheet-scroll class="pm-sheet-scroll-body p-3 space-y-2">
+        <button id="mobile-nav-roster" type="button" data-mobile-menu-view="roster" class="pm-menu-sheet-row">
+          <span class="inline-flex items-center gap-3">
+            <svg class="pm-icon pm-icon--md text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-users"></use></svg>
+            <span>名簿</span>
+          </span>
+          <svg class="pm-icon pm-icon--sm text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-right"></use></svg>
+        </button>
+        <button id="mobile-nav-requests" type="button" data-mobile-menu-view="requests" class="pm-menu-sheet-row">
+          <span class="inline-flex items-center gap-3">
+            <svg class="pm-icon pm-icon--md text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-arrow-left-right"></use></svg>
+            <span>受渡要請</span>
+          </span>
+          <svg class="pm-icon pm-icon--sm text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-right"></use></svg>
+        </button>
+        <button id="mobile-nav-mail" type="button" data-mobile-menu-view="mail" class="pm-menu-sheet-row">
+          <span class="inline-flex items-center gap-3">
+            <svg class="pm-icon pm-icon--md text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-mail"></use></svg>
+            <span>活動メール</span>
+          </span>
+          <svg class="pm-icon pm-icon--sm text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-right"></use></svg>
+        </button>
+        <button id="mobile-nav-bulletin" type="button" data-mobile-menu-view="bulletin" class="pm-menu-sheet-row">
+          <span class="inline-flex items-center gap-3">
+            <svg class="pm-icon pm-icon--md text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-message"></use></svg>
+            <span>掲示板</span>
+          </span>
+          <svg class="pm-icon pm-icon--sm text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-right"></use></svg>
+        </button>
+        <button id="mobile-nav-mobile" type="button" data-mobile-menu-view="mobile" class="pm-menu-sheet-row">
+          <span class="inline-flex items-center gap-3">
+            <svg class="pm-icon pm-icon--md text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-smartphone"></use></svg>
+            <span>スマホ連携</span>
+          </span>
+          <svg class="pm-icon pm-icon--sm text-textSub" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-right"></use></svg>
+        </button>
+        <div class="pt-2 mt-2 border-t border-white/10">
+          <button type="button" data-manager-action="logout" class="w-full min-h-[44px] rounded-xl bg-transparent hover:bg-statusRed/10 border border-white/10 text-statusRed text-xs font-bold inline-flex items-center justify-center gap-2 cursor-pointer">
+            <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-log-out"></use></svg>
+            <span>ログアウト</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== LEFT SIDEBAR (FIXED 3-PANE COCKPIT: PC 1024px+ ONLY) ==================== -->
+  <aside class="hidden lg:flex lg:w-56 bg-containerBg border-r border-white/10 p-3 flex-col justify-between flex-shrink-0 z-20 overflow-hidden">
+
+    <!-- Top: Branding + Independent 2-Tier Scrollable Area Selector & Menu -->
+    <div class="flex flex-col flex-1 min-h-0 overflow-hidden">
+      <div id="sidebar-logo-container" class="flex items-center justify-center pt-0.5 pb-1.5 flex-shrink-0">
+        <div id="sidebar-logo-outer" class="w-[78px] h-[78px] rounded-[20px] bg-appBg border border-white/10 flex items-center justify-center">
+          <div id="sidebar-logo-inner" class="w-[52px] h-[52px] rounded-[10px] overflow-hidden flex items-center justify-center">
+            <img src="../h-app/assets/icon180-v2.png" alt="POSTING MAP" class="w-full h-full object-contain block">
+          </div>
+        </div>
+      </div>
+
+      <!-- 互換性維持用 (Preserved Legacy Hidden DOM) -->
+      <div id="city-selector-container" class="hidden">
+        <button id="city-selector-trigger" type="button" aria-expanded="false">
+          <span id="city-selector-current">全域</span>
+          <span id="city-selector-arrow">▼</span>
+        </button>
+        <div id="city-selector-list" class="hidden"></div>
+      </div>
+
+      <!-- 中央スプリット領域 (上段：エリア選択 / 下段：業務ナビ — 独立縦スクロール保護) -->
+      <div class="pm-sidebar-split flex-1 min-h-0 flex flex-col gap-2 mt-1 mb-1 overflow-hidden">
+
+        <!-- 【上段】エリア選択 -->
+        <div id="area-selector-card" class="flex-1 min-h-0 flex flex-col pt-2 border-t border-white/10 overflow-hidden">
+          <div class="pm-sidebar-section-header flex items-center justify-between px-1 pb-1.5 flex-shrink-0 border-b border-white/[0.06] mb-1">
+            <span class="text-xs font-bold text-white tracking-wide flex items-center gap-1.5">
+              <svg class="pm-icon pm-icon--sm text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-pin"></use></svg>
+              <span>エリア選択</span>
+            </span>
+            <span id="area-selector-count" class="text-[10px] font-mono font-bold bg-white/[0.07] text-white border border-white/10 px-1.5 py-0.5 rounded-full pm-num">--</span>
+          </div>
+          <!-- 町丁目スクロールリスト -->
+          <div id="area-selector-list" class="flex-1 min-h-0 overflow-y-auto space-y-0.5 pr-0.5">
+            <!-- populateAreaSelector で動的生成 -->
+          </div>
+        </div>
+
+        <!-- 【下段】業務ナビゲーション (8項目・将来拡張時も独立縦スクロール維持) -->
+        <nav id="nav-menu-card" class="flex flex-col pt-2 border-t border-white/10 overflow-hidden" aria-label="管理画面ナビゲーション">
+          <div class="pm-sidebar-section-header flex items-center justify-between px-1 pb-1.5 flex-shrink-0 border-b border-white/[0.06] mb-1">
+            <span class="text-xs font-bold text-white tracking-wide flex items-center gap-1.5">
+              <svg class="pm-icon pm-icon--sm text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-grid"></use></svg>
+              <span>項目選択</span>
+            </span>
+            <span id="nav-menu-count" class="text-[10px] font-mono font-bold bg-white/[0.07] text-white border border-white/10 px-1.5 py-0.5 rounded-full pm-num">8</span>
+          </div>
+          <div class="pm-nav-scroll space-y-0.5 pr-0.5">
+            <button id="nav-areas" type="button" data-nav-view="areas" class="nav-item nav-item-active w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg border border-white/15 text-white font-semibold text-left cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-map"></use></svg>
+                <span class="text-xs font-semibold truncate">配布エリア</span>
+              </span>
+            </button>
+            <button id="nav-records" type="button" data-nav-view="records" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-history"></use></svg>
+                <span class="text-xs font-semibold truncate">配布実績</span>
+              </span>
+            </button>
+            <button id="nav-stocks" type="button" data-nav-view="stocks" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-package"></use></svg>
+                <span class="text-xs font-semibold truncate">保有チラシ</span>
+              </span>
+            </button>
+            <button id="nav-roster" type="button" data-nav-view="roster" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-users"></use></svg>
+                <span class="text-xs font-semibold truncate">名簿</span>
+              </span>
+            </button>
+            <button id="nav-requests" type="button" data-nav-view="requests" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-arrow-left-right"></use></svg>
+                <span class="text-xs font-semibold truncate">受渡要請</span>
+              </span>
+            </button>
+            <button id="nav-mail" type="button" data-nav-view="mail" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-mail"></use></svg>
+                <span class="text-xs font-semibold truncate">活動メール</span>
+              </span>
+            </button>
+            <button id="nav-mobile" type="button" data-nav-view="mobile" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-smartphone"></use></svg>
+                <span class="text-xs font-semibold truncate">スマホ連携</span>
+              </span>
+            </button>
+            <button id="nav-bulletin" type="button" data-nav-view="bulletin" class="nav-item w-full h-8 flex items-center gap-2.5 px-2.5 rounded-lg text-textSub border border-transparent hover:text-white hover:bg-white/5 text-left font-medium cursor-pointer">
+              <span class="pm-nav-pill">
+                <svg class="pm-icon pm-icon--md flex-shrink-0" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-message"></use></svg>
+                <span class="text-xs font-semibold truncate">掲示板</span>
+              </span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Bottom: 常時監視ステータスライン (最下部常時固定) -->
+    <div id="sidebar-bottom-status" class="pt-2 border-t border-white/10 flex-shrink-0">
+      <div class="pm-sidebar-sync-row px-1 py-1 text-[11px]">
+        <span id="live-dot" class="w-2 h-2 rounded-full bg-statusGreen flex-shrink-0"></span>
+        <span id="live-status-text" class="pm-sidebar-sync-status font-medium text-white/90 truncate">現場データ同期</span>
+        <span class="pm-sidebar-sync-short font-medium text-white/90 whitespace-nowrap" aria-hidden="true">データ同期</span>
+        <span id="sync-clock" class="font-mono text-[11px] text-textSub pm-num whitespace-nowrap">--:--:--</span>
+      </div>
+      <!-- ログアウトボタン (PC用: handleManagerLogout) -->
+      <button data-manager-action="logout" type="button" class="w-full mt-1.5 h-8 rounded-lg bg-transparent hover:bg-statusRed/10 border border-white/10 hover:border-statusRed/40 text-textSub hover:text-statusRed text-[11px] font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+        <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-log-out"></use></svg>
+        <span>ログアウト</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN CONTROL CANVAS (管制メインキャンバス) ==================== -->
+  <main id="main-control-canvas" class="flex-1 flex flex-col p-2 lg:p-2.5 gap-2 overflow-hidden bg-appBg min-w-0 min-h-0 lg:pb-2.5">
+
+    <!-- ========== ① 統括状況 BAR (PC用: Flowbite 4 KPIカード + ECharts スパークライン + 公式5指標) ========== -->
+    <div id="situation-bar" class="hidden lg:grid flex-shrink-0 overflow-hidden pm-num">
+
+      <!-- Card 1: 実績ありエリア数／率 + 3状態集合進捗バー + スパークライン -->
+      <div class="pm-pc-kpi-card flex flex-col justify-between gap-1 min-w-0">
+        <div class="flex items-start justify-between gap-2 min-w-0">
+          <div class="min-w-0">
+            <span class="text-[11px] font-bold text-textSub font-sans block truncate">実績ありエリア</span>
+            <div class="flex items-center gap-2 mt-0.5 min-w-0">
+              <div class="inline-flex items-baseline gap-1 shrink-0">
+                <span id="fact-done-areas" class="text-xl font-black font-mono text-white leading-none tracking-tight">--</span>
+                <span class="text-xs text-textSub font-mono font-normal">/ <span id="fact-total-areas">--</span></span>
+              </div>
+              <span id="fact-progress-badge" class="pm-kpi-progress-badge px-1.5 py-0.5 rounded-md text-[11px] font-mono font-bold leading-none shrink-0">
+                --%
+              </span>
+            </div>
+          </div>
+          <div id="pc-kpi-spark-areas" class="pm-pc-spark pm-pc-spark--inline" aria-hidden="true"></div>
+        </div>
+        <div class="space-y-1">
+          <div class="pm-agg-bar" aria-label="エリア進捗内訳バー">
+            <div id="fact-bar-active" class="pm-agg-seg--active" style="width: 0%;"></div>
+            <div id="fact-bar-inprogress" class="pm-agg-seg--inprogress" style="width: 0%;"></div>
+          </div>
+          <div class="pm-kpi-legend flex items-center justify-start gap-3 text-[10px] whitespace-nowrap">
+            <span class="inline-flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+              <span class="text-textSub font-sans">実績</span>
+              <span id="fact-completed-areas" class="font-bold text-white">--</span>
+            </span>
+            <span class="inline-flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-brandBlue"></span>
+              <span class="text-textSub font-sans">作業中</span>
+              <span id="fact-inprogress-areas" class="font-bold text-white">--</span>
+            </span>
+            <span class="inline-flex items-center gap-1">
+              <span class="w-1.5 h-1.5 rounded-full bg-statusGreen"></span>
+              <span class="text-textSub font-sans">未着手</span>
+              <span id="fact-unallocated-areas" class="font-bold text-white">--</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: 当期累計配布枚数 + 日別推移スパークライン -->
+      <div class="pm-pc-kpi-card flex flex-col justify-between gap-1 min-w-0">
+        <div class="flex items-start justify-between gap-1.5 min-w-0">
+          <div class="min-w-0">
+            <span class="text-[11px] font-bold text-textSub font-sans block truncate">当期累計配布</span>
+            <div class="flex items-baseline gap-1 mt-0.5 min-w-0">
+              <span id="fact-total-records" class="font-mono font-black text-white text-xl leading-none truncate">--</span>
+              <span class="text-[10px] font-normal text-textSub font-sans shrink-0">枚</span>
+            </div>
+          </div>
+          <span id="pc-kpi-qty-meta" class="hidden text-[10px] font-mono text-textSub truncate max-w-[110px] text-right" hidden aria-hidden="true">--</span>
+        </div>
+        <div id="pc-kpi-spark-qty" class="pm-pc-spark" aria-hidden="true"></div>
+      </div>
+
+      <!-- Card 3: 配布回数 + 稼働回数スパークライン -->
+      <div class="pm-pc-kpi-card flex flex-col justify-between gap-1 min-w-0">
+        <div class="flex items-start justify-between gap-1.5 min-w-0">
+          <div class="min-w-0">
+            <span class="text-[11px] font-bold text-textSub font-sans block truncate">配布回数</span>
+            <div class="flex items-baseline gap-1 mt-0.5 min-w-0">
+              <span id="fact-distribution-count" class="font-mono font-black text-white text-xl leading-none truncate">--</span>
+              <span class="text-[10px] font-normal text-textSub font-sans shrink-0">回</span>
+            </div>
+          </div>
+          <span id="pc-kpi-count-meta" class="hidden text-[10px] font-mono text-textSub truncate max-w-[110px] text-right" hidden aria-hidden="true">--</span>
+        </div>
+        <div id="pc-kpi-spark-count" class="pm-pc-spark" aria-hidden="true"></div>
+      </div>
+
+      <!-- Card 4: 保有チラシ ＆ 名簿 + 拠点在庫スパークバー -->
+      <div class="pm-pc-kpi-card flex flex-col justify-between gap-1 min-w-0">
+        <div class="flex items-start justify-between gap-2 min-w-0">
+          <div class="min-w-0">
+            <span class="text-[11px] font-bold text-textSub font-sans block truncate">保有チラシ</span>
+            <div class="flex items-baseline gap-1 mt-0.5 min-w-0">
+              <span id="fact-total-stocks" class="font-mono font-black text-white text-xl leading-none truncate">--</span>
+              <span class="text-[10px] font-normal text-textSub font-sans shrink-0">枚</span>
+            </div>
+          </div>
+          <div class="hidden flex-col items-end shrink-0" hidden aria-hidden="true">
+            <span class="text-[10px] font-bold text-textSub font-sans">名簿</span>
+            <div class="flex items-baseline gap-0.5 mt-0.5">
+              <span id="fact-total-roster" class="font-mono font-bold text-white text-base leading-none">--</span>
+              <span class="text-[10px] font-normal text-textSub font-sans">名</span>
+            </div>
+          </div>
+        </div>
+        <div id="pc-kpi-spark-stock" class="pm-pc-spark" aria-hidden="true"></div>
+      </div>
+
+    </div>
+
+    <!-- ========== ①-B 統括状況 Strip (Mobile用: タップで状況詳細シート展開・9番目ビュー非新設) ========== -->
+    <div id="mobile-situation-bar" role="button" tabindex="0" aria-expanded="false" aria-controls="mobile-status-modal" class="lg:hidden flex-shrink-0 px-3 py-2 rounded-xl flex flex-col gap-1.5 text-xs font-mono">
+      <div class="pm-sit-top-row flex items-center justify-between gap-2 min-w-0">
+        <div class="pm-sit-primary flex items-baseline gap-1.5 min-w-0">
+          <span class="pm-sit-label text-[11px] font-bold text-textSub font-sans whitespace-nowrap">実績ありエリア</span>
+          <span class="pm-sit-metric-group inline-flex items-baseline gap-1.5 whitespace-nowrap shrink-0">
+            <span class="pm-sit-fraction inline-flex items-baseline gap-1 whitespace-nowrap">
+              <span id="mobile-fact-done-areas" class="font-black text-white text-base leading-none">--</span>
+              <span class="pm-sit-total text-[11px] text-textSub font-normal whitespace-nowrap">/ <span id="mobile-fact-total-areas">--</span></span>
+            </span>
+            <span id="mobile-fact-progress-badge" class="pm-sit-pct-badge px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-brand/15 text-brandLight border border-brand/35 whitespace-nowrap shrink-0">--%</span>
+          </span>
+        </div>
+        <div class="pm-sit-actions flex items-center gap-1.5 shrink-0">
+          <span class="pm-sit-sync-pill inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white/[0.05] border border-white/10 text-[10px] font-sans font-semibold text-white/90 whitespace-nowrap">
+            <span id="mobile-sync-state-dot" class="w-1.5 h-1.5 rounded-full bg-statusGreen"></span>
+            <span id="mobile-sync-state-label">同期正常</span>
+          </span>
+          <span class="pm-sit-detail-link inline-flex items-center gap-0.5 text-[10px] font-sans font-semibold text-textSub whitespace-nowrap">
+            <span>詳細</span>
+            <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-chevron-right"></use></svg>
+          </span>
+        </div>
+      </div>
+      <div class="pm-agg-bar" aria-label="エリア進捗内訳バー">
+        <div id="mobile-fact-bar-active" class="pm-agg-seg--active" style="width: 0%;"></div>
+        <div id="mobile-fact-bar-inprogress" class="pm-agg-seg--inprogress" style="width: 0%;"></div>
+      </div>
+      <div class="pm-sit-bottom-row flex items-center justify-between gap-2 text-[10px] font-sans text-textSub pt-0.5">
+        <div class="pm-sit-counts flex items-center gap-2 min-w-0">
+          <span class="inline-flex items-center gap-1 whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-statusGreen"></span>未着手 <strong class="font-mono text-white" id="mobile-fact-unallocated-areas">--</strong></span>
+          <span class="inline-flex items-center gap-1 whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-brandBlue"></span>作業中 <strong class="font-mono text-white" id="mobile-fact-inprogress-areas">--</strong></span>
+          <span class="inline-flex items-center gap-1 whitespace-nowrap"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span>実績 <strong class="font-mono text-white" id="mobile-fact-completed-areas">--</strong></span>
+        </div>
+        <div class="pm-sit-totals flex items-center gap-2 font-mono text-white shrink-0">
+          <span class="whitespace-nowrap"><span id="mobile-fact-total-records">--</span><span class="text-textSub font-sans ml-0.5">枚</span></span>
+          <span class="text-brandLight whitespace-nowrap"><span id="mobile-fact-distribution-count">--</span><span class="text-textSub font-sans ml-0.5">回</span></span>
+          <span class="hidden" aria-hidden="true"><span id="mobile-fact-total-stocks">--</span>/<span id="mobile-fact-total-roster">--</span></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ========== ② & ③ MAIN COCKPIT BODY (中央MAIN STAGE ＆ 右側判断パネル) ========== -->
+    <div id="default-view-grid" class="flex-1 flex gap-2 min-h-0 overflow-hidden">
+
+      <!-- ===== ② CENTER: MAIN STAGE 【既存8ビュー排他的切替】 ===== -->
+      <div id="main-stage-container" class="flex-1 flex flex-col pm-card p-2.5 lg:p-3 relative overflow-hidden min-w-0">
+
+        <!-- 1. 配布エリア MAP ビュー (areas) -->
+        <div id="main-view-areas" class="flex-1 flex flex-col min-h-0">
+          <div class="pm-stage-header pm-map-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-map"></use></svg>
+              <span class="whitespace-nowrap">配布エリア MAP</span>
+            </div>
+            <span id="map-district-label" class="text-xs font-mono text-brandLight font-bold truncate">全域</span>
+          </div>
+
+          <!-- Leaflet Map Canvas (最大面積確保・OSMタイル保護・暗色/標準切替) -->
+          <div class="flex-1 min-h-0 w-full rounded-xl overflow-hidden relative border border-white/10">
+            <div id="map" class="w-full h-full pm-map-dark"></div>
+
+            <!-- 地図右上: 暗色／標準テーマ切替チップ（タイルレイヤーのみに適用・マーカー非反転） -->
+            <div id="map-theme-toggle" class="pm-map-theme-switch absolute top-2.5 right-2.5 z-[900]" role="group" aria-label="地図テーマ切替">
+              <button id="map-theme-btn-dark" type="button" data-map-theme="dark" aria-pressed="true" class="pm-map-theme-btn is-active">暗色</button>
+              <button id="map-theme-btn-standard" type="button" data-map-theme="standard" aria-pressed="false" class="pm-map-theme-btn">標準</button>
+            </div>
+
+            <!-- PC 左下スリム選択小窓 (Mobileでは #mobile-pin-modal ボトムシートが担当し、DOM ID契約は100%同期維持) -->
+            <div id="map-area-detail" class="hidden">
+              <div class="flex items-center justify-between gap-2">
+                <div id="selected-area-name" class="min-w-0 flex-1 font-bold text-xs text-white truncate">--</div>
+                <button data-manager-action="close-area-detail" type="button" aria-label="閉じる" class="text-textSub hover:text-white p-1 rounded-md hover:bg-white/10 flex items-center justify-center flex-shrink-0 cursor-pointer">
+                  <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-x"></use></svg>
+                </button>
+              </div>
+              <div class="text-[11px] text-textSub mt-0.5 flex items-center justify-between gap-2 min-w-0">
+                <span class="flex-shrink-0 whitespace-nowrap">状態: <span id="selected-area-status" class="font-mono font-bold">--</span></span>
+                <div id="selected-area-turnout" class="min-w-0 flex items-center gap-1 font-mono text-[11px] text-textSub lg:hidden">
+                  <svg class="pm-icon pm-icon--sm flex-shrink-0 text-brandBlue" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-bar-chart"></use></svg>
+                  <span id="selected-area-turnout-city" class="min-w-0 truncate"></span>
+                  <span id="selected-area-turnout-val" class="flex-shrink-0 font-bold text-white"></span>
+                </div>
+              </div>
+
+              <!-- 詳細グリッド (PCでは右パネルが主表示のため lg:hidden、SSOT契約同期維持) -->
+              <div id="selected-area-stats-grid" class="mt-2 pt-2 border-t border-borderNormal/60 grid grid-cols-2 gap-2 text-[10px] font-mono lg:hidden">
+                <div id="selected-area-basic-col" class="space-y-0.5 text-textSub">
+                  <div id="selected-area-households" class="text-textSub"></div>
+                  <div id="selected-area-meta" class="text-textSub"></div>
+                </div>
+                <div id="selected-area-result-col" class="space-y-0.5 text-textSub"></div>
+              </div>
+              <div id="selected-area-history-slot" class="mt-2 lg:hidden"></div>
+            </div>
+          </div>
+
+          <!-- PC専用 (>=1024px): 日別配布推移 ECharts スプラインエリアチャート -->
+          <section id="pc-areas-daily-panel" class="hidden lg:flex flex-col pm-pc-chart-card flex-shrink-0" aria-label="日別配布推移">
+            <div class="flex items-center justify-between gap-2 pb-1 mb-1 border-b border-white/[0.06] flex-shrink-0 min-w-0">
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="text-[11px] font-bold text-white whitespace-nowrap">日別配布推移</span>
+                <div class="flex items-center gap-2.5 text-[10px] text-textSub whitespace-nowrap">
+                  <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background-color:#00B7FF;"></span>配布枚数</span>
+                  <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full" style="background-color:#EA5F08;"></span>実施エリア</span>
+                </div>
+              </div>
+              <span id="pc-areas-daily-scope-badge" class="pm-pc-scope-pill truncate">読み込み中...</span>
+            </div>
+            <div class="relative flex-1 min-h-0 w-full">
+              <div id="pc-areas-daily-trend-chart" class="w-full h-full"></div>
+              <div id="pc-areas-daily-trend-overlay" class="pm-pc-chart-overlay hidden"></div>
+            </div>
+          </section>
+        </div>
+
+        <!-- 2. 配布実績 ビュー (records: PC分析チャート + 個人・エリアランキング + 全件配布履歴) -->
+        <div id="main-view-records" class="flex-1 flex flex-col min-h-0 hidden">
+          <div class="pm-stage-header flex-wrap">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-trophy"></use></svg>
+              <span>配布実績　ランキング・履歴</span>
+            </div>
+            <div class="records-header-actions hidden lg:flex flex-wrap items-center justify-end gap-1.5 flex-shrink-0">
+              <select id="records-export-month-select" aria-label="帳票出力対象期間" title="帳票出力対象期間" class="pm-dash-ghost-btn h-8 px-2.5 rounded-lg text-xs font-bold text-white bg-appBg cursor-pointer">
+                <option value="">当期累計</option>
+              </select>
+              <button id="btn-export-records-pdf" type="button" class="pm-dash-ghost-btn h-8 px-3 rounded-lg text-xs font-bold flex items-center gap-1.5 cursor-pointer" title="A4帳票をPDF出力 / 印刷">
+                <svg class="pm-icon pm-icon--sm text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-file-text"></use></svg>
+                <span>帳票出力 (PDF)</span>
+              </button>
+              <button id="btn-export-records-csv" type="button" class="pm-dash-ghost-btn h-8 px-3 rounded-lg text-xs font-bold flex items-center gap-1.5 cursor-pointer" title="配布実績データをCSVダウンロード">
+                <svg class="pm-icon pm-icon--sm text-brandBlue" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-download"></use></svg>
+                <span>CSV出力</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- PC専用 (>=1024px): 配布実績 2軸複合クロスヘアチャート -->
+          <section id="pc-records-combo-panel" class="hidden lg:flex flex-col pm-pc-chart-card flex-shrink-0" aria-label="配布実績の時系列複合グラフ">
+            <div class="flex items-center justify-between gap-2 pb-1 mb-1 border-b border-white/[0.06] flex-shrink-0 min-w-0">
+              <span class="text-xs font-bold text-white truncate">配布推移と累計進捗</span>
+              <span id="pc-records-combo-scope-badge" class="pm-pc-scope-pill truncate">読み込み中...</span>
+            </div>
+            <div class="relative flex-1 min-h-0 w-full">
+              <div id="pc-records-combo-chart" class="w-full h-full"></div>
+              <div id="pc-records-combo-overlay" class="pm-pc-chart-overlay hidden"></div>
+            </div>
+          </section>
+
+          <!-- 下段: モバイルは既存縦フロー完全不変 / PCは左ランキング履歴 + 右エリア構成比ドーナツ -->
+          <div id="pc-records-lower-split" class="flex-1 min-h-0 flex flex-col lg:flex-row lg:gap-2.5">
+            <div id="main-stage-records-content" class="flex-1 min-w-0 overflow-y-auto pt-1 space-y-2 pr-0.5">
+              <!-- 動的レンダリング -->
+            </div>
+
+            <!-- PC専用 (>=1024px): エリア構成比ドーナツ -->
+            <aside id="pc-records-donut-panel" class="hidden lg:flex lg:w-72 xl:w-80 flex-shrink-0 flex-col pm-pc-chart-card min-h-0 overflow-hidden" aria-label="エリア構成比">
+              <div class="flex items-center justify-between gap-2 pb-1.5 mb-1 border-b border-white/[0.06] flex-shrink-0 min-w-0">
+                <span class="text-xs font-bold text-white truncate">エリア別構成比</span>
+                <span id="pc-records-donut-scope-badge" class="pm-pc-scope-pill is-complete truncate">全域</span>
+              </div>
+              <div id="pc-records-donut-body" class="flex-1 min-h-0 flex flex-col overflow-y-auto overscroll-contain pr-0.5" tabindex="0" aria-label="エリア別構成比のグラフと内訳">
+                <div class="pm-pc-records-donut-box relative flex-1 min-h-[132px] w-full flex-shrink-0">
+                  <div id="pc-records-area-donut" class="w-full h-full"></div>
+                  <div id="pc-records-area-donut-overlay" class="pm-pc-chart-overlay hidden"></div>
+                </div>
+                <div id="pc-records-donut-legend" class="pt-1.5 mt-1 border-t border-white/[0.07] space-y-0.5 flex-shrink-0"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <!-- 3. 保有チラシ ビュー (stocks) -->
+        <div id="main-view-stocks" class="flex-1 flex flex-col min-h-0 hidden">
+          <div class="pm-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-package"></use></svg>
+              <span>保有チラシ　拠点別一覧</span>
+            </div>
+          </div>
+          <div id="main-stage-stocks-content" class="flex-1 overflow-y-auto pt-1 pr-0.5">
+            <!-- 動的レンダリング -->
+          </div>
+        </div>
+
+        <!-- 4. 名簿 ビュー (roster) -->
+        <div id="main-view-roster" class="flex-1 flex flex-col min-h-0 hidden">
+          <div class="pm-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-users"></use></svg>
+              <span>登録配布員　名簿一覧</span>
+            </div>
+          </div>
+          <div id="main-stage-roster-content" class="flex-1 overflow-y-auto pt-1 pr-0.5">
+            <!-- 動的レンダリング -->
+          </div>
+        </div>
+
+        <!-- 5. 受渡要請 ビュー (requests) -->
+        <div id="main-view-requests" class="flex-1 flex flex-col min-h-0 hidden">
+          <div class="pm-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-arrow-left-right"></use></svg>
+              <span>チラシ受渡要請　一覧</span>
+            </div>
+          </div>
+          <div id="main-stage-requests-content" class="flex-1 overflow-y-auto pt-1 pr-0.5">
+            <!-- 動的レンダリング -->
+          </div>
+        </div>
+
+        <!-- 6. 活動メール ビュー (mail) -->
+        <div id="main-view-mail" class="flex-1 flex flex-col min-h-0 hidden relative">
+          <div class="pm-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-mail"></use></svg>
+              <span>党員活動メール</span>
+            </div>
+          </div>
+          <div id="main-stage-mail-content" class="flex-1 flex flex-col min-h-0 pt-1 overflow-y-auto overflow-x-hidden lg:overflow-hidden">
+            <!-- 動的レンダリング -->
+          </div>
+        </div>
+
+        <!-- 7. 外出先スマホ連携 ビュー (mobile) -->
+        <div id="main-view-mobile" class="flex-1 flex flex-col min-h-0 hidden relative">
+          <div class="pm-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-smartphone"></use></svg>
+              <span>外出先スマホ連携</span>
+            </div>
+          </div>
+          <div id="main-stage-mobile-content" class="flex-1 flex flex-col min-h-0 pt-1 overflow-y-auto overflow-x-hidden"></div>
+        </div>
+
+        <!-- 8. 掲示板 ビュー (bulletin) -->
+        <div id="main-view-bulletin" class="flex-1 flex flex-col min-h-0 hidden">
+          <div class="pm-stage-header">
+            <div class="pm-stage-title">
+              <svg class="pm-icon pm-icon--md text-brandLight" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-message"></use></svg>
+              <span>配布員　情報交換掲示板</span>
+            </div>
+            <button data-manager-action="refresh-bulletin" type="button" class="pm-dash-ghost-btn h-8 px-2.5 rounded-lg text-xs font-bold inline-flex items-center gap-1.5 shrink-0 whitespace-nowrap cursor-pointer" title="最新の投稿を取得">
+              <svg class="pm-icon pm-icon--sm" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-refresh"></use></svg>
+              <span>更新</span>
+            </button>
+          </div>
+          <div id="main-stage-bulletin-content" class="flex-1 overflow-y-auto pt-1 pr-0.5"></div>
+        </div>
+
+      </div>
+
+      <!-- ===== ③ RIGHT: 現場判断パネル (PC 1024px+ 常時固定・配布実績ビューでは分析幅最大化のため自動非表示) ===== -->
+      <div id="right-panel-container" class="hidden lg:flex lg:w-72 xl:w-80 flex-shrink-0 flex-col gap-2 min-h-0 overflow-hidden">
+
+        <!-- PC専用: エリア進捗構成比ドーナツ -->
+        <section id="pc-right-progress-card" class="pm-pc-chart-card flex-shrink-0 flex flex-col" aria-label="エリア進捗構成比">
+          <div class="flex items-center justify-between gap-2 pb-1 mb-0.5 border-b border-white/[0.06]">
+            <span class="text-[11px] font-bold text-white">エリア進捗構成比</span>
+            <span id="pc-donut-city-badge" class="pm-pc-scope-pill is-complete truncate">全域</span>
+          </div>
+          <div class="pm-pc-donut-box relative h-[108px] w-full">
+            <div id="pc-area-progress-donut" class="w-full h-full"></div>
+            <div id="pc-area-progress-donut-overlay" class="pm-pc-chart-overlay hidden"></div>
+          </div>
+          <div class="grid grid-cols-3 gap-1 pt-1 mt-0.5 border-t border-white/[0.06] text-[10px] text-center pm-num">
+            <div class="flex flex-col items-center">
+              <span class="inline-flex items-center gap-1 text-textSub"><span class="w-1.5 h-1.5 rounded-full bg-brand"></span>実績</span>
+              <strong id="pc-donut-legend-active" class="font-mono text-white text-xs">--</strong>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="inline-flex items-center gap-1 text-textSub"><span class="w-1.5 h-1.5 rounded-full" style="background-color:#00B7FF;"></span>作業中</span>
+              <strong id="pc-donut-legend-inprogress" class="font-mono text-white text-xs">--</strong>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="inline-flex items-center gap-1 text-textSub"><span class="w-1.5 h-1.5 rounded-full bg-statusGreen"></span>未着手</span>
+              <strong id="pc-donut-legend-untouched" class="font-mono text-white text-xs">--</strong>
+            </div>
+          </div>
+        </section>
+
+        <!-- 上段スロット (投票率データ + ミニ比例バー推移) -->
+        <div id="right-slot-top" class="flex-[11] min-h-0 pm-card p-2.5 flex flex-col justify-between overflow-y-auto">
+        </div>
+
+        <!-- 下段スロット (エリア統計 + 配布履歴 + 引き継ぎメモ) -->
+        <div id="right-slot-bottom" class="flex-[10] min-h-0 pm-card p-2.5 flex flex-col overflow-hidden">
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ========== ④ LIVE (PC下端ティッカー: 全履歴極低速循環表示・スマホは状況詳細シートで閲覧しMAP面積最大化) ========== -->
+    <div id="live-feed-bar" class="hidden lg:flex h-9 pm-card px-3 items-center justify-between flex-shrink-0 overflow-hidden">
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <span class="w-2 h-2 rounded-full bg-statusGreen"></span>
+        <span class="font-bold text-[11px] text-white tracking-widest uppercase whitespace-nowrap">LIVE</span>
+      </div>
+
+      <div class="h-4 w-px bg-white/10 mx-2.5 flex-shrink-0"></div>
+
+      <!-- 全履歴循環ウィンドウ（約3件同時表示・1カード60秒左→右移動） -->
+      <div id="live-feed-container" class="flex-1 flex items-center gap-3 overflow-hidden px-1 min-w-0">
+        <div class="text-[11px] text-textSub/60">配布実績データを読み込み中...</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ==================== MOBILE 4-ITEM FLOATING MONOCHROME GLASS DOCK (lg:hidden) ==================== -->
+  <nav id="mobile-bottom-dock" class="lg:hidden" aria-label="モバイルナビゲーション">
+    <button id="mobile-nav-areas" type="button" data-nav-view="areas" class="pm-dock-btn mobile-nav-item mobile-nav-active">
+      <svg class="pm-icon" style="width: 18px; height: 18px;" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-map"></use></svg>
+      <span>地図</span>
+    </button>
+    <button id="mobile-nav-records" type="button" data-nav-view="records" class="pm-dock-btn mobile-nav-item">
+      <svg class="pm-icon" style="width: 18px; height: 18px;" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-history"></use></svg>
+      <span>実績</span>
+    </button>
+    <button id="mobile-nav-stocks" type="button" data-nav-view="stocks" class="pm-dock-btn mobile-nav-item">
+      <svg class="pm-icon" style="width: 18px; height: 18px;" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-package"></use></svg>
+      <span>在庫</span>
+    </button>
+    <button id="mobile-nav-menu-trigger" type="button" aria-expanded="false" aria-controls="mobile-menu-modal" class="pm-dock-btn mobile-nav-item">
+      <svg class="pm-icon" style="width: 18px; height: 18px;" aria-hidden="true"><use href="../shared/ui/icons.svg#pm-grid"></use></svg>
+      <span>メニュー</span>
+    </button>
+  </nav>
+
+  <script defer src="modules/report-export.js?v=20261218071415326"></script>
+  <script defer src="modules/mail.js?v=20261218071415326"></script>
+  <script defer src="modules/pc-charts.js?v=20261218071415326"></script>
+  <script defer src="modules/qrcode-generator.js?v=20261218071415326"></script>
+  <script defer src="modules/core-state.js?v=20261218071415326"></script>
+  <script defer src="../business/area/address_master_service.js?v=20261218071415326"></script>
+  <script defer src="modules/api-sync.js?v=20261218071415326"></script>
+  <script defer src="modules/map-areas.js?v=20261218071415326"></script>
+  <script defer src="modules/live-turnout-panel.js?v=20261218071415326"></script>
+  <script defer src="modules/records-view.js?v=20261218071415326"></script>
+  <script defer src="modules/workspace-views.js?v=20261218071415326"></script>
+  <script defer src="manager.js?v=20261218071415326"></script>
+</body>
+</html>
