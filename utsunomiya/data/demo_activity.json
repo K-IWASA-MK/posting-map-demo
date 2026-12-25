@@ -6,270 +6,270 @@
   "activePeriodId": "2026-12",
   "productMode": "MUNICIPAL_ELECTION",
   "periodPolicy": "CONTRACT_FIXED",
-  "contractStartAt": "2026-10-24T00:00:00+09:00",
-  "contractEndAt": "2027-02-21T23:59:59+09:00",
-  "generatedReferenceDate": "2026-12-23",
+  "contractStartAt": "2026-10-26T00:00:00+09:00",
+  "contractEndAt": "2027-02-23T23:59:59+09:00",
+  "generatedReferenceDate": "2026-12-25",
   "currentUser": {
     "staffId": "S001",
     "staffName": "藤田 陽菜"
   },
   "inProgress": [
-    276,
     298,
-    429,
-    443
+    345,
+    396,
+    429
   ],
   "myInProgress": [],
   "roster": [
     {
       "id": "S001",
       "name": "藤田 陽菜",
-      "registeredAt": "2026-10-27T22:08:00+09:00"
+      "registeredAt": "2026-10-29T22:08:00+09:00"
     },
     {
       "id": "S002",
       "name": "中村 雄太",
-      "registeredAt": "2026-10-28T02:39:00+09:00"
+      "registeredAt": "2026-10-30T02:39:00+09:00"
     },
     {
       "id": "S003",
       "name": "木村 学",
-      "registeredAt": "2026-11-01T09:21:00+09:00"
+      "registeredAt": "2026-11-03T09:21:00+09:00"
     },
     {
       "id": "S004",
       "name": "佐々木 亮太",
-      "registeredAt": "2026-10-25T16:49:00+09:00"
+      "registeredAt": "2026-10-27T16:49:00+09:00"
     },
     {
       "id": "S005",
       "name": "阿部 さくら",
-      "registeredAt": "2026-10-31T01:36:00+09:00"
+      "registeredAt": "2026-11-02T01:36:00+09:00"
     },
     {
       "id": "S006",
       "name": "山本 真由",
-      "registeredAt": "2026-10-25T03:29:00+09:00"
+      "registeredAt": "2026-10-27T03:29:00+09:00"
     },
     {
       "id": "S007",
       "name": "近藤 琴音",
-      "registeredAt": "2026-10-26T02:46:00+09:00"
+      "registeredAt": "2026-10-28T02:46:00+09:00"
     },
     {
       "id": "S008",
       "name": "遠藤 浩二",
-      "registeredAt": "2026-10-28T07:13:00+09:00"
+      "registeredAt": "2026-10-30T07:13:00+09:00"
     },
     {
       "id": "S009",
       "name": "佐藤 美咲",
-      "registeredAt": "2026-10-24T18:36:00+09:00"
+      "registeredAt": "2026-10-26T18:36:00+09:00"
     },
     {
       "id": "S010",
       "name": "坂本 萌",
-      "registeredAt": "2026-10-27T06:16:00+09:00"
+      "registeredAt": "2026-10-29T06:16:00+09:00"
     },
     {
       "id": "S011",
       "name": "後藤 大輔",
-      "registeredAt": "2026-11-22T21:22:00+09:00"
+      "registeredAt": "2026-11-24T21:22:00+09:00"
     },
     {
       "id": "S012",
       "name": "石川 明日香",
-      "registeredAt": "2026-11-13T00:32:00+09:00"
+      "registeredAt": "2026-11-15T00:32:00+09:00"
     },
     {
       "id": "S013",
       "name": "村上 悠斗",
-      "registeredAt": "2026-10-26T03:47:00+09:00"
+      "registeredAt": "2026-10-28T03:47:00+09:00"
     },
     {
       "id": "S014",
       "name": "渡辺 隆",
-      "registeredAt": "2026-11-15T11:26:00+09:00"
+      "registeredAt": "2026-11-17T11:26:00+09:00"
     },
     {
       "id": "S015",
       "name": "田中 哲也",
-      "registeredAt": "2026-11-15T20:56:00+09:00"
+      "registeredAt": "2026-11-17T20:56:00+09:00"
     },
     {
       "id": "S016",
       "name": "松本 慶太",
-      "registeredAt": "2026-11-18T15:47:00+09:00"
+      "registeredAt": "2026-11-20T15:47:00+09:00"
     },
     {
       "id": "S017",
       "name": "山崎 紗季",
-      "registeredAt": "2026-11-20T15:46:00+09:00"
+      "registeredAt": "2026-11-22T15:46:00+09:00"
     },
     {
       "id": "S018",
       "name": "山口 慎吾",
-      "registeredAt": "2026-11-08T08:23:00+09:00"
+      "registeredAt": "2026-11-10T08:23:00+09:00"
     },
     {
       "id": "S019",
       "name": "山田 愛美",
-      "registeredAt": "2026-11-15T09:20:00+09:00"
+      "registeredAt": "2026-11-17T09:20:00+09:00"
     },
     {
       "id": "S020",
       "name": "小川 麻衣",
-      "registeredAt": "2026-11-01T07:52:00+09:00"
+      "registeredAt": "2026-11-03T07:52:00+09:00"
     },
     {
       "id": "S021",
       "name": "伊藤 香織",
-      "registeredAt": "2026-11-06T01:04:00+09:00"
+      "registeredAt": "2026-11-08T01:04:00+09:00"
     },
     {
       "id": "S022",
       "name": "前田 拓海",
-      "registeredAt": "2026-11-20T15:46:00+09:00"
+      "registeredAt": "2026-11-22T15:46:00+09:00"
     },
     {
       "id": "S023",
       "name": "青木 健一",
-      "registeredAt": "2026-10-26T14:40:00+09:00"
+      "registeredAt": "2026-10-28T14:40:00+09:00"
     },
     {
       "id": "S024",
       "name": "斎藤 優子",
-      "registeredAt": "2026-11-12T07:30:00+09:00"
+      "registeredAt": "2026-11-14T07:30:00+09:00"
     },
     {
       "id": "S025",
       "name": "鈴木 和也",
-      "registeredAt": "2026-11-17T01:07:00+09:00"
+      "registeredAt": "2026-11-19T01:07:00+09:00"
     },
     {
       "id": "S026",
       "name": "長谷川 修",
-      "registeredAt": "2026-11-17T23:27:00+09:00"
+      "registeredAt": "2026-11-19T23:27:00+09:00"
     },
     {
       "id": "S027",
       "name": "林 千尋",
-      "registeredAt": "2026-11-29T19:33:00+09:00"
+      "registeredAt": "2026-12-01T19:33:00+09:00"
     },
     {
       "id": "S028",
       "name": "池田 里奈",
-      "registeredAt": "2026-11-04T06:40:00+09:00"
+      "registeredAt": "2026-11-06T06:40:00+09:00"
     },
     {
       "id": "S029",
       "name": "井上 翔太",
-      "registeredAt": "2026-12-04T20:30:00+09:00"
+      "registeredAt": "2026-12-06T20:30:00+09:00"
     },
     {
       "id": "S030",
       "name": "吉田 光",
-      "registeredAt": "2026-11-24T01:11:00+09:00"
+      "registeredAt": "2026-11-26T01:11:00+09:00"
     },
     {
       "id": "S031",
       "name": "小林 直樹",
-      "registeredAt": "2026-11-21T15:45:00+09:00"
+      "registeredAt": "2026-11-23T15:45:00+09:00"
     },
     {
       "id": "S032",
       "name": "橋本 智也",
-      "registeredAt": "2026-10-29T12:37:00+09:00"
+      "registeredAt": "2026-10-31T12:37:00+09:00"
     },
     {
       "id": "S033",
       "name": "石井 彩花",
-      "registeredAt": "2026-10-26T11:35:00+09:00"
+      "registeredAt": "2026-10-28T11:35:00+09:00"
     },
     {
       "id": "S034",
       "name": "高橋 剛",
-      "registeredAt": "2026-10-28T12:11:00+09:00"
+      "registeredAt": "2026-10-30T12:11:00+09:00"
     },
     {
       "id": "S035",
       "name": "清水 由美",
-      "registeredAt": "2026-10-24T22:49:00+09:00"
+      "registeredAt": "2026-10-26T22:49:00+09:00"
     },
     {
       "id": "S036",
       "name": "岡田 杏奈",
-      "registeredAt": "2026-11-12T13:30:00+09:00"
+      "registeredAt": "2026-11-14T13:30:00+09:00"
     },
     {
       "id": "S037",
       "name": "森 誠",
-      "registeredAt": "2026-11-08T03:35:00+09:00"
+      "registeredAt": "2026-11-10T03:35:00+09:00"
     },
     {
       "id": "S038",
       "name": "中島 絵里",
-      "registeredAt": "2026-11-14T16:00:00+09:00"
+      "registeredAt": "2026-11-16T16:00:00+09:00"
     },
     {
       "id": "S039",
       "name": "加藤 結衣",
-      "registeredAt": "2026-11-10T03:13:00+09:00"
+      "registeredAt": "2026-11-12T03:13:00+09:00"
     },
     {
       "id": "S040",
       "name": "山下 奈々",
-      "registeredAt": "2026-11-12T14:28:00+09:00"
+      "registeredAt": "2026-11-14T14:28:00+09:00"
     },
     {
       "id": "S041",
       "name": "中村 里奈",
-      "registeredAt": "2026-10-29T23:59:00+09:00"
+      "registeredAt": "2026-10-31T23:59:00+09:00"
     },
     {
       "id": "S042",
       "name": "木村 翔太",
-      "registeredAt": "2026-11-12T21:37:00+09:00"
+      "registeredAt": "2026-11-14T21:37:00+09:00"
     },
     {
       "id": "S043",
       "name": "佐々木 光",
-      "registeredAt": "2026-11-15T06:28:00+09:00"
+      "registeredAt": "2026-11-17T06:28:00+09:00"
     },
     {
       "id": "S044",
       "name": "阿部 直樹",
-      "registeredAt": "2026-11-08T21:26:00+09:00"
+      "registeredAt": "2026-11-10T21:26:00+09:00"
     },
     {
       "id": "S045",
       "name": "山本 智也",
-      "registeredAt": "2026-10-29T06:19:00+09:00"
+      "registeredAt": "2026-10-31T06:19:00+09:00"
     },
     {
       "id": "S046",
       "name": "近藤 彩花",
-      "registeredAt": "2026-11-03T16:39:00+09:00"
+      "registeredAt": "2026-11-05T16:39:00+09:00"
     },
     {
       "id": "S047",
       "name": "遠藤 剛",
-      "registeredAt": "2026-11-02T17:41:00+09:00"
+      "registeredAt": "2026-11-04T17:41:00+09:00"
     },
     {
       "id": "S048",
       "name": "佐藤 由美",
-      "registeredAt": "2026-11-06T14:36:00+09:00"
+      "registeredAt": "2026-11-08T14:36:00+09:00"
     },
     {
       "id": "S049",
       "name": "坂本 杏奈",
-      "registeredAt": "2026-11-14T22:34:00+09:00"
+      "registeredAt": "2026-11-16T22:34:00+09:00"
     },
     {
       "id": "S050",
       "name": "後藤 誠",
-      "registeredAt": "2026-11-10T00:23:00+09:00"
+      "registeredAt": "2026-11-12T00:23:00+09:00"
     }
   ],
   "stocks": [
@@ -280,7 +280,7 @@
       "staffName": "藤田 陽菜",
       "location": "宇都宮市",
       "count": 1000,
-      "updatedAt": "12/17 15:01"
+      "updatedAt": "12/19 15:01"
     },
     {
       "id": "DEMO_STK_002",
@@ -289,7 +289,7 @@
       "staffName": "中村 雄太",
       "location": "宇都宮市",
       "count": 500,
-      "updatedAt": "12/20 09:02"
+      "updatedAt": "12/22 09:02"
     },
     {
       "id": "DEMO_STK_003",
@@ -298,7 +298,7 @@
       "staffName": "木村 学",
       "location": "宇都宮市",
       "count": 500,
-      "updatedAt": "12/17 17:57"
+      "updatedAt": "12/19 17:57"
     },
     {
       "id": "DEMO_STK_004",
@@ -307,7 +307,7 @@
       "staffName": "佐々木 亮太",
       "location": "宇都宮市",
       "count": 500,
-      "updatedAt": "12/20 16:39"
+      "updatedAt": "12/22 16:39"
     },
     {
       "id": "DEMO_STK_005",
@@ -316,7 +316,7 @@
       "staffName": "阿部 さくら",
       "location": "宇都宮市",
       "count": 800,
-      "updatedAt": "12/21 11:43"
+      "updatedAt": "12/22 11:43"
     },
     {
       "id": "DEMO_STK_006",
@@ -325,7 +325,7 @@
       "staffName": "山本 真由",
       "location": "宇都宮市",
       "count": 1200,
-      "updatedAt": "12/22 09:43"
+      "updatedAt": "12/23 09:43"
     },
     {
       "id": "DEMO_STK_007",
@@ -334,7 +334,7 @@
       "staffName": "近藤 琴音",
       "location": "宇都宮市",
       "count": 800,
-      "updatedAt": "12/20 14:46"
+      "updatedAt": "12/22 14:46"
     },
     {
       "id": "DEMO_STK_008",
@@ -343,13 +343,13 @@
       "staffName": "遠藤 浩二",
       "location": "宇都宮市",
       "count": 500,
-      "updatedAt": "12/22 18:01"
+      "updatedAt": "12/24 18:01"
     }
   ],
   "transferRequests": [
     {
       "rowNumber": 1,
-      "requestTime": "2026-12-21 12:53:00",
+      "requestTime": "2026-12-23 12:53:00",
       "requesterId": "S046",
       "requesterName": "近藤 彩花",
       "holderId": "S003",
@@ -360,7 +360,7 @@
     },
     {
       "rowNumber": 2,
-      "requestTime": "2026-12-21 18:51:00",
+      "requestTime": "2026-12-22 18:51:00",
       "requesterId": "S028",
       "requesterName": "池田 里奈",
       "holderId": "S006",
@@ -371,7 +371,7 @@
     },
     {
       "rowNumber": 3,
-      "requestTime": "2026-12-20 17:37:00",
+      "requestTime": "2026-12-22 17:37:00",
       "requesterId": "S042",
       "requesterName": "木村 翔太",
       "holderId": "S008",
@@ -382,7 +382,7 @@
     },
     {
       "rowNumber": 4,
-      "requestTime": "2026-12-19 17:59:00",
+      "requestTime": "2026-12-21 17:59:00",
       "requesterId": "S012",
       "requesterName": "石川 明日香",
       "holderId": "S002",
@@ -394,39 +394,39 @@
   ],
   "bulletinPosts": [
     {
-      "id": "DEMO_POST_004",
-      "staffId": "S004",
-      "staffName": "佐々木 亮太",
-      "message": "上野町周辺を回りました。集合住宅が多い区画もあるので、少しずつの配布でも進みやすいです。",
-      "updatedAt": "2026-12-22 11:34"
-    },
-    {
       "id": "DEMO_POST_001",
       "staffId": "S006",
       "staffName": "山本 真由",
-      "message": "今週の日曜日にポスティングをしようと思います！六道町周辺で一緒にできる方いませんか？",
-      "updatedAt": "2026-12-22 10:41"
+      "message": "今週の日曜日にポスティングをしようと思います！若松原一丁目周辺で一緒にできる方いませんか？",
+      "updatedAt": "2026-12-24 10:41"
+    },
+    {
+      "id": "DEMO_POST_004",
+      "staffId": "S004",
+      "staffName": "佐々木 亮太",
+      "message": "インターパーク二丁目周辺を回りました。集合住宅が多い区画もあるので、少しずつの配布でも進みやすいです。",
+      "updatedAt": "2026-12-23 11:34"
     },
     {
       "id": "DEMO_POST_003",
       "staffId": "S003",
       "staffName": "木村 学",
-      "message": "さつき三丁目の配布時に郵便受けへの『投函お断り』表示が数件ありました。確認しながら進めると安心です。",
-      "updatedAt": "2026-12-19 16:18"
+      "message": "下小倉町の配布時に郵便受けへの『投函お断り』表示が数件ありました。確認しながら進めると安心です。",
+      "updatedAt": "2026-12-21 16:18"
     },
     {
       "id": "DEMO_POST_002",
       "staffId": "S002",
       "staffName": "中村 雄太",
       "message": "今週末に宇都宮市内で追加のチラシをお渡しできます。必要な方は受渡要請からご連絡ください。",
-      "updatedAt": "2026-12-19 13:30"
+      "updatedAt": "2026-12-21 13:30"
     },
     {
       "id": "DEMO_POST_005",
       "staffId": "S005",
       "staffName": "阿部 さくら",
       "message": "夕方は暗くなるのが早くなってきました。宇都宮市内で活動される際は明るい時間帯で安全にお願いします。",
-      "updatedAt": "2026-12-16 11:29"
+      "updatedAt": "2026-12-17 11:29"
     }
   ],
   "records": [
@@ -441,8 +441,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "木村 学",
-      "occurredAt": "2026-12-23T13:04:00+09:00",
-      "time": "12/23 13:04",
+      "occurredAt": "2026-12-25T11:00:00+09:00",
+      "time": "12/25 11:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -450,16 +450,16 @@
     {
       "activityId": "DEMO_ACT_0002",
       "recordId": "DEMO_ACT_0002",
-      "rowId": 444,
+      "rowId": 316,
       "cityName": "宇都宮市",
-      "townName": "八千代二丁目",
-      "count": 102,
-      "distributedQty": 102,
+      "townName": "針ケ谷一丁目",
+      "count": 31,
+      "distributedQty": 31,
       "isPositive": true,
-      "staffId": "S004",
-      "staffName": "佐々木 亮太",
-      "occurredAt": "2026-12-23T09:44:00+09:00",
-      "time": "12/23 09:44",
+      "staffId": "S031",
+      "staffName": "小林 直樹",
+      "occurredAt": "2026-12-24T16:19:00+09:00",
+      "time": "12/24 16:19",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -467,19 +467,19 @@
     {
       "activityId": "DEMO_ACT_0003",
       "recordId": "DEMO_ACT_0003",
-      "rowId": 345,
+      "rowId": 443,
       "cityName": "宇都宮市",
-      "townName": "兵庫塚二丁目",
-      "count": 31,
-      "distributedQty": 31,
+      "townName": "八千代一丁目",
+      "count": 100,
+      "distributedQty": 100,
       "isPositive": true,
-      "staffId": "S031",
-      "staffName": "小林 直樹",
-      "occurredAt": "2026-12-22T16:19:00+09:00",
-      "time": "12/22 16:19",
-      "note": null,
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "occurredAt": "2026-12-24T14:51:00+09:00",
+      "time": "12/24 14:51",
+      "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
-      "photoStatus": "OK"
+      "photoStatus": "NO"
     },
     {
       "activityId": "DEMO_ACT_0004",
@@ -492,8 +492,8 @@
       "isPositive": true,
       "staffId": "S029",
       "staffName": "井上 翔太",
-      "occurredAt": "2026-12-22T13:52:00+09:00",
-      "time": "12/22 13:52",
+      "occurredAt": "2026-12-24T13:52:00+09:00",
+      "time": "12/24 13:52",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -501,16 +501,16 @@
     {
       "activityId": "DEMO_ACT_0005",
       "recordId": "DEMO_ACT_0005",
-      "rowId": 345,
+      "rowId": 277,
       "cityName": "宇都宮市",
-      "townName": "兵庫塚二丁目",
+      "townName": "西川田東町",
       "count": 106,
       "distributedQty": 106,
       "isPositive": true,
       "staffId": "S002",
       "staffName": "中村 雄太",
-      "occurredAt": "2026-12-22T12:16:00+09:00",
-      "time": "12/22 12:16",
+      "occurredAt": "2026-12-24T12:16:00+09:00",
+      "time": "12/24 12:16",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -518,16 +518,16 @@
     {
       "activityId": "DEMO_ACT_0006",
       "recordId": "DEMO_ACT_0006",
-      "rowId": 140,
+      "rowId": 135,
       "cityName": "宇都宮市",
-      "townName": "桜一丁目",
+      "townName": "材木町",
       "count": 75,
       "distributedQty": 75,
       "isPositive": true,
       "staffId": "S009",
       "staffName": "佐藤 美咲",
-      "occurredAt": "2026-12-22T11:38:00+09:00",
-      "time": "12/22 11:38",
+      "occurredAt": "2026-12-24T11:38:00+09:00",
+      "time": "12/24 11:38",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -535,16 +535,16 @@
     {
       "activityId": "DEMO_ACT_0007",
       "recordId": "DEMO_ACT_0007",
-      "rowId": 134,
+      "rowId": 26,
       "cityName": "宇都宮市",
-      "townName": "駒生町",
+      "townName": "一ノ沢町",
       "count": 22,
       "distributedQty": 22,
       "isPositive": true,
       "staffId": "S036",
       "staffName": "岡田 杏奈",
-      "occurredAt": "2026-12-21T16:39:00+09:00",
-      "time": "12/21 16:39",
+      "occurredAt": "2026-12-23T16:39:00+09:00",
+      "time": "12/23 16:39",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -552,16 +552,16 @@
     {
       "activityId": "DEMO_ACT_0008",
       "recordId": "DEMO_ACT_0008",
-      "rowId": 220,
+      "rowId": 210,
       "cityName": "宇都宮市",
-      "townName": "田野町",
+      "townName": "宝木町一丁目",
       "count": 72,
       "distributedQty": 72,
       "isPositive": true,
       "staffId": "S007",
       "staffName": "近藤 琴音",
-      "occurredAt": "2026-12-21T15:19:00+09:00",
-      "time": "12/21 15:19",
+      "occurredAt": "2026-12-23T15:19:00+09:00",
+      "time": "12/23 15:19",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -569,16 +569,16 @@
     {
       "activityId": "DEMO_ACT_0009",
       "recordId": "DEMO_ACT_0009",
-      "rowId": 209,
+      "rowId": 363,
       "cityName": "宇都宮市",
-      "townName": "宝井町",
+      "townName": "二荒町",
       "count": 78,
       "distributedQty": 78,
       "isPositive": true,
       "staffId": "S010",
       "staffName": "坂本 萌",
-      "occurredAt": "2026-12-21T15:16:00+09:00",
-      "time": "12/21 15:16",
+      "occurredAt": "2026-12-23T15:16:00+09:00",
+      "time": "12/23 15:16",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -594,8 +594,8 @@
       "isPositive": true,
       "staffId": "S048",
       "staffName": "佐藤 由美",
-      "occurredAt": "2026-12-21T09:22:00+09:00",
-      "time": "12/21 09:22",
+      "occurredAt": "2026-12-23T09:22:00+09:00",
+      "time": "12/23 09:22",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -603,16 +603,16 @@
     {
       "activityId": "DEMO_ACT_0011",
       "recordId": "DEMO_ACT_0011",
-      "rowId": 188,
+      "rowId": 486,
       "cityName": "宇都宮市",
-      "townName": "新町二丁目",
+      "townName": "吉野一丁目",
       "count": 31,
       "distributedQty": 31,
       "isPositive": true,
       "staffId": "S034",
       "staffName": "高橋 剛",
-      "occurredAt": "2026-12-20T13:53:00+09:00",
-      "time": "12/20 13:53",
+      "occurredAt": "2026-12-22T13:53:00+09:00",
+      "time": "12/22 13:53",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -628,8 +628,8 @@
       "isPositive": true,
       "staffId": "S050",
       "staffName": "後藤 誠",
-      "occurredAt": "2026-12-20T12:49:00+09:00",
-      "time": "12/20 12:49",
+      "occurredAt": "2026-12-22T12:49:00+09:00",
+      "time": "12/22 12:49",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -645,8 +645,8 @@
       "isPositive": true,
       "staffId": "S021",
       "staffName": "伊藤 香織",
-      "occurredAt": "2026-12-20T11:50:00+09:00",
-      "time": "12/20 11:50",
+      "occurredAt": "2026-12-22T11:50:00+09:00",
+      "time": "12/22 11:50",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -662,8 +662,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-12-20T09:13:00+09:00",
-      "time": "12/20 09:13",
+      "occurredAt": "2026-12-22T09:13:00+09:00",
+      "time": "12/22 09:13",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -671,16 +671,16 @@
     {
       "activityId": "DEMO_ACT_0015",
       "recordId": "DEMO_ACT_0015",
-      "rowId": 309,
+      "rowId": 421,
       "cityName": "宇都宮市",
-      "townName": "塙田三丁目",
+      "townName": "宮町",
       "count": 23,
       "distributedQty": 23,
       "isPositive": true,
       "staffId": "S042",
       "staffName": "木村 翔太",
-      "occurredAt": "2026-12-19T15:37:00+09:00",
-      "time": "12/19 15:37",
+      "occurredAt": "2026-12-21T15:37:00+09:00",
+      "time": "12/21 15:37",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -688,91 +688,23 @@
     {
       "activityId": "DEMO_ACT_0016",
       "recordId": "DEMO_ACT_0016",
-      "rowId": 388,
+      "rowId": 320,
       "cityName": "宇都宮市",
-      "townName": "満美穴町",
-      "count": 26,
-      "distributedQty": 26,
-      "isPositive": true,
-      "staffId": "S035",
-      "staffName": "清水 由美",
-      "occurredAt": "2026-12-19T12:01:00+09:00",
-      "time": "12/19 12:01",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0017",
-      "recordId": "DEMO_ACT_0017",
-      "rowId": 117,
-      "cityName": "宇都宮市",
-      "townName": "清原台三丁目",
-      "count": 89,
-      "distributedQty": 89,
-      "isPositive": true,
-      "staffId": "S003",
-      "staffName": "木村 学",
-      "occurredAt": "2026-12-17T17:38:00+09:00",
-      "time": "12/17 17:38",
-      "note": "夕方の雨天前に主要区画まで完了。",
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0018",
-      "recordId": "DEMO_ACT_0018",
-      "rowId": 201,
-      "cityName": "宇都宮市",
-      "townName": "関堀町",
-      "count": 35,
-      "distributedQty": 35,
-      "isPositive": true,
-      "staffId": "S032",
-      "staffName": "橋本 智也",
-      "occurredAt": "2026-12-17T16:18:00+09:00",
-      "time": "12/17 16:18",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0019",
-      "recordId": "DEMO_ACT_0019",
-      "rowId": 39,
-      "cityName": "宇都宮市",
-      "townName": "今宮四丁目",
-      "count": 107,
-      "distributedQty": 107,
-      "isPositive": true,
-      "staffId": "S002",
-      "staffName": "中村 雄太",
-      "occurredAt": "2026-12-17T10:25:00+09:00",
-      "time": "12/17 10:25",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0020",
-      "recordId": "DEMO_ACT_0020",
-      "rowId": 22,
-      "cityName": "宇都宮市",
-      "townName": "一条三丁目",
-      "count": 100,
-      "distributedQty": 100,
+      "townName": "東浦町",
+      "count": 93,
+      "distributedQty": 93,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "阿部 さくら",
-      "occurredAt": "2026-12-16T14:51:00+09:00",
-      "time": "12/16 14:51",
-      "note": "集合ポストの多い区画があり、効率良く配布できた。",
+      "occurredAt": "2026-12-21T14:30:00+09:00",
+      "time": "12/21 14:30",
+      "note": "夕方の雨天前に主要区画まで完了。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0021",
-      "recordId": "DEMO_ACT_0021",
+      "activityId": "DEMO_ACT_0017",
+      "recordId": "DEMO_ACT_0017",
       "rowId": 320,
       "cityName": "宇都宮市",
       "townName": "東浦町",
@@ -781,25 +713,93 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "佐々木 亮太",
-      "occurredAt": "2026-12-16T14:07:00+09:00",
-      "time": "12/16 14:07",
+      "occurredAt": "2026-12-21T14:07:00+09:00",
+      "time": "12/21 14:07",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
+      "activityId": "DEMO_ACT_0018",
+      "recordId": "DEMO_ACT_0018",
+      "rowId": 462,
+      "cityName": "宇都宮市",
+      "townName": "ゆいの杜三丁目",
+      "count": 26,
+      "distributedQty": 26,
+      "isPositive": true,
+      "staffId": "S035",
+      "staffName": "清水 由美",
+      "occurredAt": "2026-12-21T12:01:00+09:00",
+      "time": "12/21 12:01",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0019",
+      "recordId": "DEMO_ACT_0019",
+      "rowId": 117,
+      "cityName": "宇都宮市",
+      "townName": "清原台三丁目",
+      "count": 89,
+      "distributedQty": 89,
+      "isPositive": true,
+      "staffId": "S003",
+      "staffName": "木村 学",
+      "occurredAt": "2026-12-19T17:38:00+09:00",
+      "time": "12/19 17:38",
+      "note": "夕方の雨天前に主要区画まで完了。",
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0020",
+      "recordId": "DEMO_ACT_0020",
+      "rowId": 201,
+      "cityName": "宇都宮市",
+      "townName": "関堀町",
+      "count": 35,
+      "distributedQty": 35,
+      "isPositive": true,
+      "staffId": "S032",
+      "staffName": "橋本 智也",
+      "occurredAt": "2026-12-19T16:18:00+09:00",
+      "time": "12/19 16:18",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0021",
+      "recordId": "DEMO_ACT_0021",
+      "rowId": 399,
+      "cityName": "宇都宮市",
+      "townName": "みどり野町",
+      "count": 107,
+      "distributedQty": 107,
+      "isPositive": true,
+      "staffId": "S002",
+      "staffName": "中村 雄太",
+      "occurredAt": "2026-12-19T10:25:00+09:00",
+      "time": "12/19 10:25",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
       "activityId": "DEMO_ACT_0022",
       "recordId": "DEMO_ACT_0022",
-      "rowId": 383,
+      "rowId": 221,
       "cityName": "宇都宮市",
-      "townName": "松が峰二丁目",
+      "townName": "中央一丁目",
       "count": 61,
       "distributedQty": 61,
       "isPositive": true,
       "staffId": "S006",
       "staffName": "山本 真由",
-      "occurredAt": "2026-12-16T11:03:00+09:00",
-      "time": "12/16 11:03",
+      "occurredAt": "2026-12-18T11:03:00+09:00",
+      "time": "12/18 11:03",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -815,8 +815,8 @@
       "isPositive": true,
       "staffId": "S030",
       "staffName": "吉田 光",
-      "occurredAt": "2026-12-16T10:57:00+09:00",
-      "time": "12/16 10:57",
+      "occurredAt": "2026-12-18T10:57:00+09:00",
+      "time": "12/18 10:57",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -824,16 +824,16 @@
     {
       "activityId": "DEMO_ACT_0024",
       "recordId": "DEMO_ACT_0024",
-      "rowId": 373,
+      "rowId": 5,
       "cityName": "宇都宮市",
-      "townName": "古田町",
+      "townName": "芦沼町",
       "count": 47,
       "distributedQty": 47,
       "isPositive": true,
       "staffId": "S027",
       "staffName": "林 千尋",
-      "occurredAt": "2026-12-15T17:36:00+09:00",
-      "time": "12/15 17:36",
+      "occurredAt": "2026-12-17T17:36:00+09:00",
+      "time": "12/17 17:36",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -841,16 +841,16 @@
     {
       "activityId": "DEMO_ACT_0025",
       "recordId": "DEMO_ACT_0025",
-      "rowId": 22,
+      "rowId": 21,
       "cityName": "宇都宮市",
-      "townName": "一条三丁目",
+      "townName": "一条二丁目",
       "count": 27,
       "distributedQty": 27,
       "isPositive": true,
       "staffId": "S049",
       "staffName": "坂本 杏奈",
-      "occurredAt": "2026-12-15T16:43:00+09:00",
-      "time": "12/15 16:43",
+      "occurredAt": "2026-12-17T16:43:00+09:00",
+      "time": "12/17 16:43",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -866,8 +866,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-12-15T15:54:00+09:00",
-      "time": "12/15 15:54",
+      "occurredAt": "2026-12-17T15:54:00+09:00",
+      "time": "12/17 15:54",
       "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -883,8 +883,8 @@
       "isPositive": true,
       "staffId": "S014",
       "staffName": "渡辺 隆",
-      "occurredAt": "2026-12-13T18:00:00+09:00",
-      "time": "12/13 18:00",
+      "occurredAt": "2026-12-15T18:00:00+09:00",
+      "time": "12/15 18:00",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -892,16 +892,16 @@
     {
       "activityId": "DEMO_ACT_0028",
       "recordId": "DEMO_ACT_0028",
-      "rowId": 174,
+      "rowId": 409,
       "cityName": "宇都宮市",
-      "townName": "宿郷三丁目",
+      "townName": "峰三丁目",
       "count": 25,
       "distributedQty": 25,
       "isPositive": true,
       "staffId": "S047",
       "staffName": "遠藤 剛",
-      "occurredAt": "2026-12-13T09:20:00+09:00",
-      "time": "12/13 09:20",
+      "occurredAt": "2026-12-15T09:20:00+09:00",
+      "time": "12/15 09:20",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -909,33 +909,33 @@
     {
       "activityId": "DEMO_ACT_0029",
       "recordId": "DEMO_ACT_0029",
-      "rowId": 306,
+      "rowId": 366,
       "cityName": "宇都宮市",
-      "townName": "花房本町",
-      "count": 93,
-      "distributedQty": 93,
+      "townName": "双葉三丁目",
+      "count": 99,
+      "distributedQty": 99,
       "isPositive": true,
       "staffId": "S005",
       "staffName": "阿部 さくら",
-      "occurredAt": "2026-12-12T14:30:00+09:00",
-      "time": "12/12 14:30",
-      "note": "夕方の雨天前に主要区画まで完了。",
+      "occurredAt": "2026-12-12T15:34:00+09:00",
+      "time": "12/12 15:34",
+      "note": null,
       "gpsStatus": "OK",
-      "photoStatus": "NO"
+      "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0030",
       "recordId": "DEMO_ACT_0030",
-      "rowId": 18,
+      "rowId": 210,
       "cityName": "宇都宮市",
-      "townName": "泉町",
+      "townName": "宝木町一丁目",
       "count": 51,
       "distributedQty": 51,
       "isPositive": true,
       "staffId": "S011",
       "staffName": "後藤 大輔",
-      "occurredAt": "2026-12-10T13:40:00+09:00",
-      "time": "12/10 13:40",
+      "occurredAt": "2026-12-12T13:40:00+09:00",
+      "time": "12/12 13:40",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -951,8 +951,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-12-10T12:36:00+09:00",
-      "time": "12/10 12:36",
+      "occurredAt": "2026-12-12T12:36:00+09:00",
+      "time": "12/12 12:36",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -960,16 +960,16 @@
     {
       "activityId": "DEMO_ACT_0032",
       "recordId": "DEMO_ACT_0032",
-      "rowId": 61,
+      "rowId": 290,
       "cityName": "宇都宮市",
-      "townName": "江野町",
+      "townName": "西の宮一丁目",
       "count": 77,
       "distributedQty": 77,
       "isPositive": true,
       "staffId": "S008",
       "staffName": "遠藤 浩二",
-      "occurredAt": "2026-12-10T11:34:00+09:00",
-      "time": "12/10 11:34",
+      "occurredAt": "2026-12-12T11:34:00+09:00",
+      "time": "12/12 11:34",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -977,16 +977,16 @@
     {
       "activityId": "DEMO_ACT_0033",
       "recordId": "DEMO_ACT_0033",
-      "rowId": 49,
+      "rowId": 255,
       "cityName": "宇都宮市",
-      "townName": "上野町",
+      "townName": "中岡本町",
       "count": 34,
       "distributedQty": 34,
       "isPositive": true,
       "staffId": "S037",
       "staffName": "森 誠",
-      "occurredAt": "2026-12-10T10:06:00+09:00",
-      "time": "12/10 10:06",
+      "occurredAt": "2026-12-12T10:06:00+09:00",
+      "time": "12/12 10:06",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1002,8 +1002,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "木村 学",
-      "occurredAt": "2026-12-09T16:34:00+09:00",
-      "time": "12/09 16:34",
+      "occurredAt": "2026-12-11T16:34:00+09:00",
+      "time": "12/11 16:34",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1011,6 +1011,40 @@
     {
       "activityId": "DEMO_ACT_0035",
       "recordId": "DEMO_ACT_0035",
+      "rowId": 124,
+      "cityName": "宇都宮市",
+      "townName": "越戸三丁目",
+      "count": 22,
+      "distributedQty": 22,
+      "isPositive": true,
+      "staffId": "S033",
+      "staffName": "石井 彩花",
+      "occurredAt": "2026-12-10T15:31:00+09:00",
+      "time": "12/10 15:31",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0036",
+      "recordId": "DEMO_ACT_0036",
+      "rowId": 495,
+      "cityName": "宇都宮市",
+      "townName": "若松原一丁目",
+      "count": 106,
+      "distributedQty": 106,
+      "isPositive": true,
+      "staffId": "S002",
+      "staffName": "中村 雄太",
+      "occurredAt": "2026-12-10T11:31:00+09:00",
+      "time": "12/10 11:31",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0037",
+      "recordId": "DEMO_ACT_0037",
       "rowId": 423,
       "cityName": "宇都宮市",
       "townName": "宮本町",
@@ -1019,42 +1053,8 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "佐々木 亮太",
-      "occurredAt": "2026-12-09T10:12:00+09:00",
-      "time": "12/09 10:12",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0036",
-      "recordId": "DEMO_ACT_0036",
-      "rowId": 461,
-      "cityName": "宇都宮市",
-      "townName": "ゆいの杜二丁目",
-      "count": 22,
-      "distributedQty": 22,
-      "isPositive": true,
-      "staffId": "S033",
-      "staffName": "石井 彩花",
-      "occurredAt": "2026-12-08T15:31:00+09:00",
-      "time": "12/08 15:31",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0037",
-      "recordId": "DEMO_ACT_0037",
-      "rowId": 497,
-      "cityName": "宇都宮市",
-      "townName": "若松原三丁目",
-      "count": 106,
-      "distributedQty": 106,
-      "isPositive": true,
-      "staffId": "S002",
-      "staffName": "中村 雄太",
-      "occurredAt": "2026-12-08T11:31:00+09:00",
-      "time": "12/08 11:31",
+      "occurredAt": "2026-12-10T10:12:00+09:00",
+      "time": "12/10 10:12",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1062,16 +1062,16 @@
     {
       "activityId": "DEMO_ACT_0038",
       "recordId": "DEMO_ACT_0038",
-      "rowId": 435,
+      "rowId": 11,
       "cityName": "宇都宮市",
-      "townName": "元今泉六丁目",
+      "townName": "泉が丘一丁目",
       "count": 24,
       "distributedQty": 24,
       "isPositive": true,
       "staffId": "S046",
       "staffName": "近藤 彩花",
-      "occurredAt": "2026-12-07T15:55:00+09:00",
-      "time": "12/07 15:55",
+      "occurredAt": "2026-12-09T15:55:00+09:00",
+      "time": "12/09 15:55",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1079,33 +1079,33 @@
     {
       "activityId": "DEMO_ACT_0039",
       "recordId": "DEMO_ACT_0039",
-      "rowId": 294,
+      "rowId": 334,
       "cityName": "宇都宮市",
-      "townName": "西原三丁目",
-      "count": 99,
-      "distributedQty": 99,
+      "townName": "東原町",
+      "count": 89,
+      "distributedQty": 89,
       "isPositive": true,
-      "staffId": "S005",
-      "staffName": "阿部 さくら",
-      "occurredAt": "2026-12-06T15:34:00+09:00",
-      "time": "12/06 15:34",
-      "note": null,
+      "staffId": "S004",
+      "staffName": "佐々木 亮太",
+      "occurredAt": "2026-12-08T16:21:00+09:00",
+      "time": "12/08 16:21",
+      "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0040",
       "recordId": "DEMO_ACT_0040",
-      "rowId": 494,
+      "rowId": 375,
       "cityName": "宇都宮市",
-      "townName": "若草五丁目",
+      "townName": "星が丘二丁目",
       "count": 38,
       "distributedQty": 38,
       "isPositive": true,
       "staffId": "S040",
       "staffName": "山下 奈々",
-      "occurredAt": "2026-12-06T12:55:00+09:00",
-      "time": "12/06 12:55",
+      "occurredAt": "2026-12-08T12:55:00+09:00",
+      "time": "12/08 12:55",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1113,16 +1113,16 @@
     {
       "activityId": "DEMO_ACT_0041",
       "recordId": "DEMO_ACT_0041",
-      "rowId": 91,
+      "rowId": 375,
       "cityName": "宇都宮市",
-      "townName": "上戸祭一丁目",
+      "townName": "星が丘二丁目",
       "count": 35,
       "distributedQty": 35,
       "isPositive": true,
       "staffId": "S041",
       "staffName": "中村 里奈",
-      "occurredAt": "2026-12-05T15:27:00+09:00",
-      "time": "12/05 15:27",
+      "occurredAt": "2026-12-07T15:27:00+09:00",
+      "time": "12/07 15:27",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1130,16 +1130,16 @@
     {
       "activityId": "DEMO_ACT_0042",
       "recordId": "DEMO_ACT_0042",
-      "rowId": 92,
+      "rowId": 93,
       "cityName": "宇都宮市",
-      "townName": "上戸祭二丁目",
+      "townName": "上戸祭三丁目",
       "count": 28,
       "distributedQty": 28,
       "isPositive": true,
       "staffId": "S039",
       "staffName": "加藤 結衣",
-      "occurredAt": "2026-12-05T12:27:00+09:00",
-      "time": "12/05 12:27",
+      "occurredAt": "2026-12-07T12:27:00+09:00",
+      "time": "12/07 12:27",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1155,8 +1155,8 @@
       "isPositive": true,
       "staffId": "S044",
       "staffName": "阿部 直樹",
-      "occurredAt": "2026-12-05T12:21:00+09:00",
-      "time": "12/05 12:21",
+      "occurredAt": "2026-12-07T12:21:00+09:00",
+      "time": "12/07 12:21",
       "note": "坂道・狭路が多く徒歩での移動が効率的。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1164,16 +1164,16 @@
     {
       "activityId": "DEMO_ACT_0044",
       "recordId": "DEMO_ACT_0044",
-      "rowId": 226,
+      "rowId": 214,
       "cityName": "宇都宮市",
-      "townName": "鶴田一丁目",
+      "townName": "滝の原二丁目",
       "count": 0,
       "distributedQty": 0,
       "isPositive": false,
       "staffId": "S038",
       "staffName": "中島 絵里",
-      "occurredAt": "2026-12-05T11:57:00+09:00",
-      "time": "12/05 11:57",
+      "occurredAt": "2026-12-07T11:57:00+09:00",
+      "time": "12/07 11:57",
       "note": "事前確認のみ実施（集合住宅の掲示ルール確認のため配布保留）。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1189,8 +1189,8 @@
       "isPositive": true,
       "staffId": "S038",
       "staffName": "中島 絵里",
-      "occurredAt": "2026-12-04T13:38:00+09:00",
-      "time": "12/04 13:38",
+      "occurredAt": "2026-12-06T13:38:00+09:00",
+      "time": "12/06 13:38",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1206,8 +1206,8 @@
       "isPositive": true,
       "staffId": "S043",
       "staffName": "佐々木 光",
-      "occurredAt": "2026-12-04T10:26:00+09:00",
-      "time": "12/04 10:26",
+      "occurredAt": "2026-12-06T10:26:00+09:00",
+      "time": "12/06 10:26",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1215,16 +1215,16 @@
     {
       "activityId": "DEMO_ACT_0047",
       "recordId": "DEMO_ACT_0047",
-      "rowId": 275,
+      "rowId": 109,
       "cityName": "宇都宮市",
-      "townName": "西川田六丁目",
+      "townName": "北若松原二丁目",
       "count": 103,
       "distributedQty": 103,
       "isPositive": true,
       "staffId": "S002",
       "staffName": "中村 雄太",
-      "occurredAt": "2026-12-03T18:40:00+09:00",
-      "time": "12/03 18:40",
+      "occurredAt": "2026-12-05T18:40:00+09:00",
+      "time": "12/05 18:40",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1240,8 +1240,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-12-03T11:58:00+09:00",
-      "time": "12/03 11:58",
+      "occurredAt": "2026-12-05T11:58:00+09:00",
+      "time": "12/05 11:58",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1249,16 +1249,16 @@
     {
       "activityId": "DEMO_ACT_0049",
       "recordId": "DEMO_ACT_0049",
-      "rowId": 356,
+      "rowId": 256,
       "cityName": "宇都宮市",
-      "townName": "平松本町",
+      "townName": "中河原町",
       "count": 55,
       "distributedQty": 55,
       "isPositive": true,
       "staffId": "S019",
       "staffName": "山田 愛美",
-      "occurredAt": "2026-12-02T17:38:00+09:00",
-      "time": "12/02 17:38",
+      "occurredAt": "2026-12-04T17:38:00+09:00",
+      "time": "12/04 17:38",
       "note": "戸建て中心の区画のため、少しずつの配布でも進めやすい。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1274,8 +1274,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "木村 学",
-      "occurredAt": "2026-12-02T17:02:00+09:00",
-      "time": "12/02 17:02",
+      "occurredAt": "2026-12-04T17:02:00+09:00",
+      "time": "12/04 17:02",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1283,16 +1283,16 @@
     {
       "activityId": "DEMO_ACT_0051",
       "recordId": "DEMO_ACT_0051",
-      "rowId": 52,
+      "rowId": 338,
       "cityName": "宇都宮市",
-      "townName": "駅前通り二丁目",
+      "townName": "東峰町",
       "count": 56,
       "distributedQty": 56,
       "isPositive": true,
       "staffId": "S024",
       "staffName": "斎藤 優子",
-      "occurredAt": "2026-12-02T16:07:00+09:00",
-      "time": "12/02 16:07",
+      "occurredAt": "2026-12-04T16:07:00+09:00",
+      "time": "12/04 16:07",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1300,16 +1300,16 @@
     {
       "activityId": "DEMO_ACT_0052",
       "recordId": "DEMO_ACT_0052",
-      "rowId": 410,
+      "rowId": 409,
       "cityName": "宇都宮市",
-      "townName": "峰四丁目",
+      "townName": "峰三丁目",
       "count": 33,
       "distributedQty": 33,
       "isPositive": true,
       "staffId": "S045",
       "staffName": "山本 智也",
-      "occurredAt": "2026-12-02T13:09:00+09:00",
-      "time": "12/02 13:09",
+      "occurredAt": "2026-12-04T13:09:00+09:00",
+      "time": "12/04 13:09",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1325,8 +1325,8 @@
       "isPositive": true,
       "staffId": "S025",
       "staffName": "鈴木 和也",
-      "occurredAt": "2026-12-01T15:12:00+09:00",
-      "time": "12/01 15:12",
+      "occurredAt": "2026-12-03T15:12:00+09:00",
+      "time": "12/03 15:12",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1334,33 +1334,33 @@
     {
       "activityId": "DEMO_ACT_0054",
       "recordId": "DEMO_ACT_0054",
-      "rowId": 366,
+      "rowId": 444,
       "cityName": "宇都宮市",
-      "townName": "双葉三丁目",
-      "count": 89,
-      "distributedQty": 89,
+      "townName": "八千代二丁目",
+      "count": 112,
+      "distributedQty": 112,
       "isPositive": true,
-      "staffId": "S004",
-      "staffName": "佐々木 亮太",
-      "occurredAt": "2026-11-30T16:21:00+09:00",
-      "time": "11/30 16:21",
-      "note": "集合ポストの多い区画があり、効率良く配布できた。",
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "occurredAt": "2026-12-03T14:37:00+09:00",
+      "time": "12/03 14:37",
+      "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0055",
       "recordId": "DEMO_ACT_0055",
-      "rowId": 185,
+      "rowId": 314,
       "cityName": "宇都宮市",
-      "townName": "白沢町",
+      "townName": "馬場通り三丁目",
       "count": 68,
       "distributedQty": 68,
       "isPositive": true,
       "staffId": "S010",
       "staffName": "坂本 萌",
-      "occurredAt": "2026-11-30T15:38:00+09:00",
-      "time": "11/30 15:38",
+      "occurredAt": "2026-12-02T15:38:00+09:00",
+      "time": "12/02 15:38",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1368,16 +1368,16 @@
     {
       "activityId": "DEMO_ACT_0056",
       "recordId": "DEMO_ACT_0056",
-      "rowId": 434,
+      "rowId": 318,
       "cityName": "宇都宮市",
-      "townName": "元今泉五丁目",
+      "townName": "東今泉一丁目",
       "count": 34,
       "distributedQty": 34,
       "isPositive": true,
       "staffId": "S046",
       "staffName": "近藤 彩花",
-      "occurredAt": "2026-11-30T13:58:00+09:00",
-      "time": "11/30 13:58",
+      "occurredAt": "2026-12-02T13:58:00+09:00",
+      "time": "12/02 13:58",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1385,16 +1385,16 @@
     {
       "activityId": "DEMO_ACT_0057",
       "recordId": "DEMO_ACT_0057",
-      "rowId": 492,
+      "rowId": 494,
       "cityName": "宇都宮市",
-      "townName": "若草三丁目",
+      "townName": "若草五丁目",
       "count": 28,
       "distributedQty": 28,
       "isPositive": true,
       "staffId": "S039",
       "staffName": "加藤 結衣",
-      "occurredAt": "2026-11-29T15:22:00+09:00",
-      "time": "11/29 15:22",
+      "occurredAt": "2026-12-01T15:22:00+09:00",
+      "time": "12/01 15:22",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1402,50 +1402,50 @@
     {
       "activityId": "DEMO_ACT_0058",
       "recordId": "DEMO_ACT_0058",
-      "rowId": 305,
+      "rowId": 265,
       "cityName": "宇都宮市",
-      "townName": "花房三丁目",
-      "count": 112,
-      "distributedQty": 112,
+      "townName": "西一丁目",
+      "count": 75,
+      "distributedQty": 75,
       "isPositive": true,
-      "staffId": "S005",
-      "staffName": "阿部 さくら",
-      "occurredAt": "2026-11-29T14:37:00+09:00",
-      "time": "11/29 14:37",
-      "note": null,
+      "staffId": "S009",
+      "staffName": "佐藤 美咲",
+      "occurredAt": "2026-12-01T12:51:00+09:00",
+      "time": "12/01 12:51",
+      "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0059",
       "recordId": "DEMO_ACT_0059",
-      "rowId": 135,
+      "rowId": 133,
       "cityName": "宇都宮市",
-      "townName": "材木町",
-      "count": 75,
-      "distributedQty": 75,
-      "isPositive": true,
-      "staffId": "S009",
-      "staffName": "佐藤 美咲",
-      "occurredAt": "2026-11-29T12:51:00+09:00",
-      "time": "11/29 12:51",
-      "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0060",
-      "recordId": "DEMO_ACT_0060",
-      "rowId": 127,
-      "cityName": "宇都宮市",
-      "townName": "古賀志町",
+      "townName": "駒生二丁目",
       "count": 65,
       "distributedQty": 65,
       "isPositive": true,
       "staffId": "S007",
       "staffName": "近藤 琴音",
-      "occurredAt": "2026-11-29T09:25:00+09:00",
-      "time": "11/29 09:25",
+      "occurredAt": "2026-12-01T09:25:00+09:00",
+      "time": "12/01 09:25",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "NO"
+    },
+    {
+      "activityId": "DEMO_ACT_0060",
+      "recordId": "DEMO_ACT_0060",
+      "rowId": 124,
+      "cityName": "宇都宮市",
+      "townName": "越戸三丁目",
+      "count": 51,
+      "distributedQty": 51,
+      "isPositive": true,
+      "staffId": "S018",
+      "staffName": "山口 慎吾",
+      "occurredAt": "2026-11-30T18:55:00+09:00",
+      "time": "11/30 18:55",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1453,16 +1453,16 @@
     {
       "activityId": "DEMO_ACT_0061",
       "recordId": "DEMO_ACT_0061",
-      "rowId": 14,
+      "rowId": 344,
       "cityName": "宇都宮市",
-      "townName": "泉が丘四丁目",
-      "count": 51,
-      "distributedQty": 51,
+      "townName": "兵庫塚一丁目",
+      "count": 107,
+      "distributedQty": 107,
       "isPositive": true,
-      "staffId": "S018",
-      "staffName": "山口 慎吾",
-      "occurredAt": "2026-11-28T18:55:00+09:00",
-      "time": "11/28 18:55",
+      "staffId": "S002",
+      "staffName": "中村 雄太",
+      "occurredAt": "2026-11-30T18:52:00+09:00",
+      "time": "11/30 18:52",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1470,23 +1470,6 @@
     {
       "activityId": "DEMO_ACT_0062",
       "recordId": "DEMO_ACT_0062",
-      "rowId": 277,
-      "cityName": "宇都宮市",
-      "townName": "西川田東町",
-      "count": 107,
-      "distributedQty": 107,
-      "isPositive": true,
-      "staffId": "S002",
-      "staffName": "中村 雄太",
-      "occurredAt": "2026-11-28T18:52:00+09:00",
-      "time": "11/28 18:52",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "NO"
-    },
-    {
-      "activityId": "DEMO_ACT_0063",
-      "recordId": "DEMO_ACT_0063",
       "rowId": 116,
       "cityName": "宇都宮市",
       "townName": "清原台二丁目",
@@ -1495,42 +1478,59 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "木村 学",
-      "occurredAt": "2026-11-28T17:24:00+09:00",
-      "time": "11/28 17:24",
+      "occurredAt": "2026-11-30T17:24:00+09:00",
+      "time": "11/30 17:24",
       "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0063",
+      "recordId": "DEMO_ACT_0063",
+      "rowId": 152,
+      "cityName": "宇都宮市",
+      "townName": "下荒針町",
+      "count": 71,
+      "distributedQty": 71,
+      "isPositive": true,
+      "staffId": "S008",
+      "staffName": "遠藤 浩二",
+      "occurredAt": "2026-11-30T16:36:00+09:00",
+      "time": "11/30 16:36",
+      "note": "坂道・狭路が多く徒歩での移動が効率的。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0064",
       "recordId": "DEMO_ACT_0064",
-      "rowId": 363,
+      "rowId": 330,
       "cityName": "宇都宮市",
-      "townName": "二荒町",
-      "count": 71,
-      "distributedQty": 71,
+      "townName": "東宝木町",
+      "count": 24,
+      "distributedQty": 24,
       "isPositive": true,
-      "staffId": "S008",
-      "staffName": "遠藤 浩二",
-      "occurredAt": "2026-11-28T16:36:00+09:00",
-      "time": "11/28 16:36",
-      "note": "坂道・狭路が多く徒歩での移動が効率的。",
+      "staffId": "S036",
+      "staffName": "岡田 杏奈",
+      "occurredAt": "2026-11-29T15:32:00+09:00",
+      "time": "11/29 15:32",
+      "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0065",
       "recordId": "DEMO_ACT_0065",
-      "rowId": 364,
+      "rowId": 136,
       "cityName": "宇都宮市",
-      "townName": "双葉一丁目",
-      "count": 107,
-      "distributedQty": 107,
+      "townName": "幸町",
+      "count": 52,
+      "distributedQty": 52,
       "isPositive": true,
-      "staffId": "S004",
-      "staffName": "佐々木 亮太",
-      "occurredAt": "2026-11-28T10:58:00+09:00",
-      "time": "11/28 10:58",
+      "staffId": "S026",
+      "staffName": "長谷川 修",
+      "occurredAt": "2026-11-29T09:11:00+09:00",
+      "time": "11/29 09:11",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1538,16 +1538,16 @@
     {
       "activityId": "DEMO_ACT_0066",
       "recordId": "DEMO_ACT_0066",
-      "rowId": 377,
+      "rowId": 387,
       "cityName": "宇都宮市",
-      "townName": "細谷町",
-      "count": 24,
-      "distributedQty": 24,
+      "townName": "松原三丁目",
+      "count": 38,
+      "distributedQty": 38,
       "isPositive": true,
-      "staffId": "S036",
-      "staffName": "岡田 杏奈",
-      "occurredAt": "2026-11-27T15:32:00+09:00",
-      "time": "11/27 15:32",
+      "staffId": "S040",
+      "staffName": "山下 奈々",
+      "occurredAt": "2026-11-28T18:29:00+09:00",
+      "time": "11/28 18:29",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1555,16 +1555,16 @@
     {
       "activityId": "DEMO_ACT_0067",
       "recordId": "DEMO_ACT_0067",
-      "rowId": 489,
+      "rowId": 166,
       "cityName": "宇都宮市",
-      "townName": "六道町",
-      "count": 52,
-      "distributedQty": 52,
+      "townName": "下砥上町",
+      "count": 102,
+      "distributedQty": 102,
       "isPositive": true,
-      "staffId": "S026",
-      "staffName": "長谷川 修",
-      "occurredAt": "2026-11-27T09:11:00+09:00",
-      "time": "11/27 09:11",
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "occurredAt": "2026-11-28T14:53:00+09:00",
+      "time": "11/28 14:53",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1572,16 +1572,16 @@
     {
       "activityId": "DEMO_ACT_0068",
       "recordId": "DEMO_ACT_0068",
-      "rowId": 492,
+      "rowId": 393,
       "cityName": "宇都宮市",
-      "townName": "若草三丁目",
-      "count": 38,
-      "distributedQty": 38,
+      "townName": "御田長島町",
+      "count": 40,
+      "distributedQty": 40,
       "isPositive": true,
-      "staffId": "S040",
-      "staffName": "山下 奈々",
-      "occurredAt": "2026-11-26T18:29:00+09:00",
-      "time": "11/26 18:29",
+      "staffId": "S017",
+      "staffName": "山崎 紗季",
+      "occurredAt": "2026-11-28T14:42:00+09:00",
+      "time": "11/28 14:42",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1589,23 +1589,6 @@
     {
       "activityId": "DEMO_ACT_0069",
       "recordId": "DEMO_ACT_0069",
-      "rowId": 230,
-      "cityName": "宇都宮市",
-      "townName": "天神一丁目",
-      "count": 40,
-      "distributedQty": 40,
-      "isPositive": true,
-      "staffId": "S017",
-      "staffName": "山崎 紗季",
-      "occurredAt": "2026-11-26T14:42:00+09:00",
-      "time": "11/26 14:42",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0070",
-      "recordId": "DEMO_ACT_0070",
       "rowId": 95,
       "cityName": "宇都宮市",
       "townName": "上戸祭町",
@@ -1614,8 +1597,25 @@
       "isPositive": true,
       "staffId": "S038",
       "staffName": "中島 絵里",
-      "occurredAt": "2026-11-26T11:56:00+09:00",
-      "time": "11/26 11:56",
+      "occurredAt": "2026-11-28T11:56:00+09:00",
+      "time": "11/28 11:56",
+      "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0070",
+      "recordId": "DEMO_ACT_0070",
+      "rowId": 61,
+      "cityName": "宇都宮市",
+      "townName": "江野町",
+      "count": 78,
+      "distributedQty": 78,
+      "isPositive": true,
+      "staffId": "S006",
+      "staffName": "山本 真由",
+      "occurredAt": "2026-11-28T09:54:00+09:00",
+      "time": "11/28 09:54",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1623,84 +1623,84 @@
     {
       "activityId": "DEMO_ACT_0071",
       "recordId": "DEMO_ACT_0071",
-      "rowId": 266,
+      "rowId": 102,
       "cityName": "宇都宮市",
-      "townName": "西二丁目",
-      "count": 78,
-      "distributedQty": 78,
-      "isPositive": true,
-      "staffId": "S006",
-      "staffName": "山本 真由",
-      "occurredAt": "2026-11-26T09:54:00+09:00",
-      "time": "11/26 09:54",
-      "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0072",
-      "recordId": "DEMO_ACT_0072",
-      "rowId": 106,
-      "cityName": "宇都宮市",
-      "townName": "菊水町",
+      "townName": "川向町",
       "count": 0,
       "distributedQty": 0,
       "isPositive": false,
       "staffId": "S035",
       "staffName": "清水 由美",
-      "occurredAt": "2026-11-25T12:45:00+09:00",
-      "time": "11/25 12:45",
+      "occurredAt": "2026-11-27T12:45:00+09:00",
+      "time": "11/27 12:45",
       "note": "周辺作業や通行規制により別日に振り替え。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0073",
-      "recordId": "DEMO_ACT_0073",
-      "rowId": 53,
+      "activityId": "DEMO_ACT_0072",
+      "recordId": "DEMO_ACT_0072",
+      "rowId": 401,
       "cityName": "宇都宮市",
-      "townName": "駅前通り三丁目",
+      "townName": "南大通り一丁目",
       "count": 44,
       "distributedQty": 44,
       "isPositive": true,
       "staffId": "S022",
       "staffName": "前田 拓海",
-      "occurredAt": "2026-11-25T12:09:00+09:00",
-      "time": "11/25 12:09",
+      "occurredAt": "2026-11-27T12:09:00+09:00",
+      "time": "11/27 12:09",
       "note": "集合住宅のオートロックあり。日中の管理員在席時間帯に配布。",
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0073",
+      "recordId": "DEMO_ACT_0073",
+      "rowId": 30,
+      "cityName": "宇都宮市",
+      "townName": "今泉三丁目",
+      "count": 52,
+      "distributedQty": 52,
+      "isPositive": true,
+      "staffId": "S016",
+      "staffName": "松本 慶太",
+      "occurredAt": "2026-11-27T11:08:00+09:00",
+      "time": "11/27 11:08",
+      "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0074",
       "recordId": "DEMO_ACT_0074",
-      "rowId": 34,
+      "rowId": 364,
       "cityName": "宇都宮市",
-      "townName": "今泉町",
-      "count": 52,
-      "distributedQty": 52,
+      "townName": "双葉一丁目",
+      "count": 107,
+      "distributedQty": 107,
       "isPositive": true,
-      "staffId": "S016",
-      "staffName": "松本 慶太",
-      "occurredAt": "2026-11-25T11:08:00+09:00",
-      "time": "11/25 11:08",
-      "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
+      "staffId": "S004",
+      "staffName": "佐々木 亮太",
+      "occurredAt": "2026-11-27T10:58:00+09:00",
+      "time": "11/27 10:58",
+      "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0075",
       "recordId": "DEMO_ACT_0075",
-      "rowId": 310,
+      "rowId": 309,
       "cityName": "宇都宮市",
-      "townName": "塙田四丁目",
+      "townName": "塙田三丁目",
       "count": 24,
       "distributedQty": 24,
       "isPositive": true,
       "staffId": "S042",
       "staffName": "木村 翔太",
-      "occurredAt": "2026-11-24T15:49:00+09:00",
-      "time": "11/24 15:49",
+      "occurredAt": "2026-11-26T15:49:00+09:00",
+      "time": "11/26 15:49",
       "note": "集合ポストの多い区画があり、効率良く配布できた。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1716,8 +1716,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-11-23T12:10:00+09:00",
-      "time": "11/23 12:10",
+      "occurredAt": "2026-11-25T12:10:00+09:00",
+      "time": "11/25 12:10",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1725,16 +1725,16 @@
     {
       "activityId": "DEMO_ACT_0077",
       "recordId": "DEMO_ACT_0077",
-      "rowId": 103,
+      "rowId": 341,
       "cityName": "宇都宮市",
-      "townName": "河原町",
+      "townName": "日の出一丁目",
       "count": 49,
       "distributedQty": 49,
       "isPositive": true,
       "staffId": "S028",
       "staffName": "池田 里奈",
-      "occurredAt": "2026-11-22T18:32:00+09:00",
-      "time": "11/22 18:32",
+      "occurredAt": "2026-11-24T18:32:00+09:00",
+      "time": "11/24 18:32",
       "note": "昼間は人通りが多く安全に配布完了。次回は裏通り側を確認。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1750,8 +1750,8 @@
       "isPositive": true,
       "staffId": "S048",
       "staffName": "佐藤 由美",
-      "occurredAt": "2026-11-22T16:59:00+09:00",
-      "time": "11/22 16:59",
+      "occurredAt": "2026-11-24T16:59:00+09:00",
+      "time": "11/24 16:59",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1759,16 +1759,16 @@
     {
       "activityId": "DEMO_ACT_0079",
       "recordId": "DEMO_ACT_0079",
-      "rowId": 491,
+      "rowId": 374,
       "cityName": "宇都宮市",
-      "townName": "若草二丁目",
+      "townName": "星が丘一丁目",
       "count": 22,
       "distributedQty": 22,
       "isPositive": true,
       "staffId": "S041",
       "staffName": "中村 里奈",
-      "occurredAt": "2026-11-22T11:57:00+09:00",
-      "time": "11/22 11:57",
+      "occurredAt": "2026-11-24T11:57:00+09:00",
+      "time": "11/24 11:57",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1776,16 +1776,16 @@
     {
       "activityId": "DEMO_ACT_0080",
       "recordId": "DEMO_ACT_0080",
-      "rowId": 344,
+      "rowId": 347,
       "cityName": "宇都宮市",
-      "townName": "兵庫塚一丁目",
+      "townName": "兵庫塚町",
       "count": 23,
       "distributedQty": 23,
       "isPositive": true,
       "staffId": "S031",
       "staffName": "小林 直樹",
-      "occurredAt": "2026-11-22T11:57:00+09:00",
-      "time": "11/22 11:57",
+      "occurredAt": "2026-11-24T11:57:00+09:00",
+      "time": "11/24 11:57",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1801,8 +1801,8 @@
       "isPositive": true,
       "staffId": "S035",
       "staffName": "清水 由美",
-      "occurredAt": "2026-11-21T17:35:00+09:00",
-      "time": "11/21 17:35",
+      "occurredAt": "2026-11-23T17:35:00+09:00",
+      "time": "11/23 17:35",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
@@ -1818,8 +1818,8 @@
       "isPositive": true,
       "staffId": "S015",
       "staffName": "田中 哲也",
-      "occurredAt": "2026-11-21T11:01:00+09:00",
-      "time": "11/21 11:01",
+      "occurredAt": "2026-11-23T11:01:00+09:00",
+      "time": "11/23 11:01",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1827,16 +1827,16 @@
     {
       "activityId": "DEMO_ACT_0083",
       "recordId": "DEMO_ACT_0083",
-      "rowId": 222,
+      "rowId": 383,
       "cityName": "宇都宮市",
-      "townName": "中央二丁目",
+      "townName": "松が峰二丁目",
       "count": 72,
       "distributedQty": 72,
       "isPositive": true,
       "staffId": "S006",
       "staffName": "山本 真由",
-      "occurredAt": "2026-11-21T10:37:00+09:00",
-      "time": "11/21 10:37",
+      "occurredAt": "2026-11-23T10:37:00+09:00",
+      "time": "11/23 10:37",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1844,16 +1844,16 @@
     {
       "activityId": "DEMO_ACT_0084",
       "recordId": "DEMO_ACT_0084",
-      "rowId": 304,
+      "rowId": 496,
       "cityName": "宇都宮市",
-      "townName": "花房二丁目",
-      "count": 102,
-      "distributedQty": 102,
+      "townName": "若松原二丁目",
+      "count": 91,
+      "distributedQty": 91,
       "isPositive": true,
-      "staffId": "S005",
-      "staffName": "阿部 さくら",
-      "occurredAt": "2026-11-20T14:53:00+09:00",
-      "time": "11/20 14:53",
+      "staffId": "S002",
+      "staffName": "中村 雄太",
+      "occurredAt": "2026-11-22T11:40:00+09:00",
+      "time": "11/22 11:40",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1861,23 +1861,6 @@
     {
       "activityId": "DEMO_ACT_0085",
       "recordId": "DEMO_ACT_0085",
-      "rowId": 108,
-      "cityName": "宇都宮市",
-      "townName": "北若松原一丁目",
-      "count": 91,
-      "distributedQty": 91,
-      "isPositive": true,
-      "staffId": "S002",
-      "staffName": "中村 雄太",
-      "occurredAt": "2026-11-20T11:40:00+09:00",
-      "time": "11/20 11:40",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0086",
-      "recordId": "DEMO_ACT_0086",
       "rowId": 463,
       "cityName": "宇都宮市",
       "townName": "ゆいの杜四丁目",
@@ -1886,15 +1869,15 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "木村 学",
-      "occurredAt": "2026-11-20T10:46:00+09:00",
-      "time": "11/20 10:46",
+      "occurredAt": "2026-11-22T10:46:00+09:00",
+      "time": "11/22 10:46",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0087",
-      "recordId": "DEMO_ACT_0087",
+      "activityId": "DEMO_ACT_0086",
+      "recordId": "DEMO_ACT_0086",
       "rowId": 295,
       "cityName": "宇都宮市",
       "townName": "西原町",
@@ -1903,8 +1886,25 @@
       "isPositive": true,
       "staffId": "S013",
       "staffName": "村上 悠斗",
-      "occurredAt": "2026-11-20T10:46:00+09:00",
-      "time": "11/20 10:46",
+      "occurredAt": "2026-11-22T10:46:00+09:00",
+      "time": "11/22 10:46",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0087",
+      "recordId": "DEMO_ACT_0087",
+      "rowId": 132,
+      "cityName": "宇都宮市",
+      "townName": "駒生一丁目",
+      "count": 74,
+      "distributedQty": 74,
+      "isPositive": true,
+      "staffId": "S007",
+      "staffName": "近藤 琴音",
+      "occurredAt": "2026-11-20T17:33:00+09:00",
+      "time": "11/20 17:33",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1912,16 +1912,16 @@
     {
       "activityId": "DEMO_ACT_0088",
       "recordId": "DEMO_ACT_0088",
-      "rowId": 357,
+      "rowId": 20,
       "cityName": "宇都宮市",
-      "townName": "福岡町",
-      "count": 74,
-      "distributedQty": 74,
+      "townName": "一条一丁目",
+      "count": 35,
+      "distributedQty": 35,
       "isPositive": true,
-      "staffId": "S007",
-      "staffName": "近藤 琴音",
-      "occurredAt": "2026-11-18T17:33:00+09:00",
-      "time": "11/18 17:33",
+      "staffId": "S049",
+      "staffName": "坂本 杏奈",
+      "occurredAt": "2026-11-20T11:09:00+09:00",
+      "time": "11/20 11:09",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -1929,40 +1929,23 @@
     {
       "activityId": "DEMO_ACT_0089",
       "recordId": "DEMO_ACT_0089",
-      "rowId": 294,
+      "rowId": 258,
       "cityName": "宇都宮市",
-      "townName": "西原三丁目",
-      "count": 35,
-      "distributedQty": 35,
-      "isPositive": true,
-      "staffId": "S049",
-      "staffName": "坂本 杏奈",
-      "occurredAt": "2026-11-18T11:09:00+09:00",
-      "time": "11/18 11:09",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0090",
-      "recordId": "DEMO_ACT_0090",
-      "rowId": 270,
-      "cityName": "宇都宮市",
-      "townName": "西川田一丁目",
+      "townName": "中久保二丁目",
       "count": 0,
       "distributedQty": 0,
       "isPositive": false,
       "staffId": "S013",
       "staffName": "村上 悠斗",
-      "occurredAt": "2026-11-18T11:05:00+09:00",
-      "time": "11/18 11:05",
+      "occurredAt": "2026-11-20T11:05:00+09:00",
+      "time": "11/20 11:05",
       "note": "悪天候および強風のため途中撤収。次回晴れ日に再実施予定。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0091",
-      "recordId": "DEMO_ACT_0091",
+      "activityId": "DEMO_ACT_0090",
+      "recordId": "DEMO_ACT_0090",
       "rowId": 272,
       "cityName": "宇都宮市",
       "townName": "西川田三丁目",
@@ -1971,15 +1954,15 @@
       "isPositive": true,
       "staffId": "S050",
       "staffName": "後藤 誠",
-      "occurredAt": "2026-11-18T10:36:00+09:00",
-      "time": "11/18 10:36",
+      "occurredAt": "2026-11-20T10:36:00+09:00",
+      "time": "11/20 10:36",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0092",
-      "recordId": "DEMO_ACT_0092",
+      "activityId": "DEMO_ACT_0091",
+      "recordId": "DEMO_ACT_0091",
       "rowId": 44,
       "cityName": "宇都宮市",
       "townName": "インターパーク二丁目",
@@ -1988,15 +1971,15 @@
       "isPositive": true,
       "staffId": "S043",
       "staffName": "佐々木 光",
-      "occurredAt": "2026-11-17T13:39:00+09:00",
-      "time": "11/17 13:39",
+      "occurredAt": "2026-11-19T13:39:00+09:00",
+      "time": "11/19 13:39",
       "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0093",
-      "recordId": "DEMO_ACT_0093",
+      "activityId": "DEMO_ACT_0092",
+      "recordId": "DEMO_ACT_0092",
       "rowId": 35,
       "cityName": "宇都宮市",
       "townName": "今里町",
@@ -2005,15 +1988,15 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-11-17T11:13:00+09:00",
-      "time": "11/17 11:13",
+      "occurredAt": "2026-11-19T11:13:00+09:00",
+      "time": "11/19 11:13",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0094",
-      "recordId": "DEMO_ACT_0094",
+      "activityId": "DEMO_ACT_0093",
+      "recordId": "DEMO_ACT_0093",
       "rowId": 365,
       "cityName": "宇都宮市",
       "townName": "双葉二丁目",
@@ -2022,26 +2005,43 @@
       "isPositive": true,
       "staffId": "S004",
       "staffName": "佐々木 亮太",
-      "occurredAt": "2026-11-17T10:44:00+09:00",
-      "time": "11/17 10:44",
+      "occurredAt": "2026-11-19T10:44:00+09:00",
+      "time": "11/19 10:44",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "NO"
     },
     {
-      "activityId": "DEMO_ACT_0095",
-      "recordId": "DEMO_ACT_0095",
-      "rowId": 224,
+      "activityId": "DEMO_ACT_0094",
+      "recordId": "DEMO_ACT_0094",
+      "rowId": 291,
       "cityName": "宇都宮市",
-      "townName": "中央五丁目",
+      "townName": "西の宮二丁目",
       "count": 69,
       "distributedQty": 69,
       "isPositive": true,
       "staffId": "S008",
       "staffName": "遠藤 浩二",
-      "occurredAt": "2026-11-16T16:36:00+09:00",
-      "time": "11/16 16:36",
+      "occurredAt": "2026-11-18T16:36:00+09:00",
+      "time": "11/18 16:36",
       "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0095",
+      "recordId": "DEMO_ACT_0095",
+      "rowId": 334,
+      "cityName": "宇都宮市",
+      "townName": "東原町",
+      "count": 94,
+      "distributedQty": 94,
+      "isPositive": true,
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "occurredAt": "2026-11-18T15:46:00+09:00",
+      "time": "11/18 15:46",
+      "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
@@ -2056,8 +2056,8 @@
       "isPositive": true,
       "staffId": "S023",
       "staffName": "青木 健一",
-      "occurredAt": "2026-11-16T11:45:00+09:00",
-      "time": "11/16 11:45",
+      "occurredAt": "2026-11-18T11:45:00+09:00",
+      "time": "11/18 11:45",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2065,16 +2065,16 @@
     {
       "activityId": "DEMO_ACT_0097",
       "recordId": "DEMO_ACT_0097",
-      "rowId": 282,
+      "rowId": 3,
       "cityName": "宇都宮市",
-      "townName": "西川田町",
+      "townName": "旭一丁目",
       "count": 53,
       "distributedQty": 53,
       "isPositive": true,
       "staffId": "S012",
       "staffName": "石川 明日香",
-      "occurredAt": "2026-11-16T10:22:00+09:00",
-      "time": "11/16 10:22",
+      "occurredAt": "2026-11-18T10:22:00+09:00",
+      "time": "11/18 10:22",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2082,16 +2082,16 @@
     {
       "activityId": "DEMO_ACT_0098",
       "recordId": "DEMO_ACT_0098",
-      "rowId": 408,
+      "rowId": 355,
       "cityName": "宇都宮市",
-      "townName": "峰二丁目",
+      "townName": "平松町",
       "count": 28,
       "distributedQty": 28,
       "isPositive": true,
       "staffId": "S045",
       "staffName": "山本 智也",
-      "occurredAt": "2026-11-15T18:40:00+09:00",
-      "time": "11/15 18:40",
+      "occurredAt": "2026-11-17T18:40:00+09:00",
+      "time": "11/17 18:40",
       "note": "ポスト投函口が小さめの物件が多いため二つ折り推奨。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2099,16 +2099,16 @@
     {
       "activityId": "DEMO_ACT_0099",
       "recordId": "DEMO_ACT_0099",
-      "rowId": 486,
+      "rowId": 188,
       "cityName": "宇都宮市",
-      "townName": "吉野一丁目",
+      "townName": "新町二丁目",
       "count": 29,
       "distributedQty": 29,
       "isPositive": true,
       "staffId": "S034",
       "staffName": "高橋 剛",
-      "occurredAt": "2026-11-15T09:21:00+09:00",
-      "time": "11/15 09:21",
+      "occurredAt": "2026-11-17T09:21:00+09:00",
+      "time": "11/17 09:21",
       "note": "夕方の雨天前に主要区画まで完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2124,8 +2124,8 @@
       "isPositive": true,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "occurredAt": "2026-11-14T14:40:00+09:00",
-      "time": "11/14 14:40",
+      "occurredAt": "2026-11-16T14:40:00+09:00",
+      "time": "11/16 14:40",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2133,16 +2133,16 @@
     {
       "activityId": "DEMO_ACT_0101",
       "recordId": "DEMO_ACT_0101",
-      "rowId": 19,
+      "rowId": 126,
       "cityName": "宇都宮市",
-      "townName": "板戸町",
+      "townName": "越戸町",
       "count": 34,
       "distributedQty": 34,
       "isPositive": true,
       "staffId": "S033",
       "staffName": "石井 彩花",
-      "occurredAt": "2026-11-14T14:38:00+09:00",
-      "time": "11/14 14:38",
+      "occurredAt": "2026-11-16T14:38:00+09:00",
+      "time": "11/16 14:38",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2150,16 +2150,16 @@
     {
       "activityId": "DEMO_ACT_0102",
       "recordId": "DEMO_ACT_0102",
-      "rowId": 165,
+      "rowId": 27,
       "cityName": "宇都宮市",
-      "townName": "下田原町",
+      "townName": "一番町",
       "count": 64,
       "distributedQty": 64,
       "isPositive": true,
       "staffId": "S010",
       "staffName": "坂本 萌",
-      "occurredAt": "2026-11-14T10:41:00+09:00",
-      "time": "11/14 10:41",
+      "occurredAt": "2026-11-16T10:41:00+09:00",
+      "time": "11/16 10:41",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2167,40 +2167,57 @@
     {
       "activityId": "DEMO_ACT_0103",
       "recordId": "DEMO_ACT_0103",
-      "rowId": 153,
+      "rowId": 282,
       "cityName": "宇都宮市",
-      "townName": "下岡本町",
-      "count": 22,
-      "distributedQty": 22,
+      "townName": "西川田町",
+      "count": 108,
+      "distributedQty": 108,
       "isPositive": true,
-      "staffId": "S037",
-      "staffName": "森 誠",
-      "occurredAt": "2026-11-13T16:10:00+09:00",
-      "time": "11/13 16:10",
-      "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "occurredAt": "2026-11-16T09:48:00+09:00",
+      "time": "11/16 09:48",
+      "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0104",
       "recordId": "DEMO_ACT_0104",
-      "rowId": 483,
+      "rowId": 321,
       "cityName": "宇都宮市",
-      "townName": "横山二丁目",
-      "count": 52,
-      "distributedQty": 52,
+      "townName": "東岡本町",
+      "count": 22,
+      "distributedQty": 22,
       "isPositive": true,
-      "staffId": "S020",
-      "staffName": "小川 麻衣",
-      "occurredAt": "2026-11-13T09:28:00+09:00",
-      "time": "11/13 09:28",
-      "note": null,
+      "staffId": "S037",
+      "staffName": "森 誠",
+      "occurredAt": "2026-11-15T16:10:00+09:00",
+      "time": "11/15 16:10",
+      "note": "一部『チラシお断り』表示の建物あり、投函不可箇所をスキップ。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0105",
       "recordId": "DEMO_ACT_0105",
+      "rowId": 484,
+      "cityName": "宇都宮市",
+      "townName": "横山三丁目",
+      "count": 52,
+      "distributedQty": 52,
+      "isPositive": true,
+      "staffId": "S020",
+      "staffName": "小川 麻衣",
+      "occurredAt": "2026-11-15T09:28:00+09:00",
+      "time": "11/15 09:28",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0106",
+      "recordId": "DEMO_ACT_0106",
       "rowId": 340,
       "cityName": "宇都宮市",
       "townName": "東横田町",
@@ -2209,15 +2226,15 @@
       "isPositive": true,
       "staffId": "S044",
       "staffName": "阿部 直樹",
-      "occurredAt": "2026-11-12T18:54:00+09:00",
-      "time": "11/12 18:54",
+      "occurredAt": "2026-11-14T18:54:00+09:00",
+      "time": "11/14 18:54",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
-      "activityId": "DEMO_ACT_0106",
-      "recordId": "DEMO_ACT_0106",
+      "activityId": "DEMO_ACT_0107",
+      "recordId": "DEMO_ACT_0107",
       "rowId": 465,
       "cityName": "宇都宮市",
       "townName": "ゆいの杜六丁目",
@@ -2226,25 +2243,8 @@
       "isPositive": true,
       "staffId": "S003",
       "staffName": "木村 学",
-      "occurredAt": "2026-11-12T11:11:00+09:00",
-      "time": "11/12 11:11",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0107",
-      "recordId": "DEMO_ACT_0107",
-      "rowId": 109,
-      "cityName": "宇都宮市",
-      "townName": "北若松原二丁目",
-      "count": 110,
-      "distributedQty": 110,
-      "isPositive": true,
-      "staffId": "S002",
-      "staffName": "中村 雄太",
-      "occurredAt": "2026-11-11T16:49:00+09:00",
-      "time": "11/11 16:49",
+      "occurredAt": "2026-11-14T11:11:00+09:00",
+      "time": "11/14 11:11",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2252,6 +2252,23 @@
     {
       "activityId": "DEMO_ACT_0108",
       "recordId": "DEMO_ACT_0108",
+      "rowId": 497,
+      "cityName": "宇都宮市",
+      "townName": "若松原三丁目",
+      "count": 110,
+      "distributedQty": 110,
+      "isPositive": true,
+      "staffId": "S002",
+      "staffName": "中村 雄太",
+      "occurredAt": "2026-11-13T16:49:00+09:00",
+      "time": "11/13 16:49",
+      "note": null,
+      "gpsStatus": "OK",
+      "photoStatus": "OK"
+    },
+    {
+      "activityId": "DEMO_ACT_0109",
+      "recordId": "DEMO_ACT_0109",
       "rowId": 245,
       "cityName": "宇都宮市",
       "townName": "豊郷台二丁目",
@@ -2260,25 +2277,8 @@
       "isPositive": true,
       "staffId": "S032",
       "staffName": "橋本 智也",
-      "occurredAt": "2026-11-11T11:50:00+09:00",
-      "time": "11/11 11:50",
-      "note": null,
-      "gpsStatus": "OK",
-      "photoStatus": "OK"
-    },
-    {
-      "activityId": "DEMO_ACT_0109",
-      "recordId": "DEMO_ACT_0109",
-      "rowId": 203,
-      "cityName": "宇都宮市",
-      "townName": "大寛一丁目",
-      "count": 82,
-      "distributedQty": 82,
-      "isPositive": true,
-      "staffId": "S009",
-      "staffName": "佐藤 美咲",
-      "occurredAt": "2026-11-10T15:58:00+09:00",
-      "time": "11/10 15:58",
+      "occurredAt": "2026-11-13T11:50:00+09:00",
+      "time": "11/13 11:50",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2286,33 +2286,33 @@
     {
       "activityId": "DEMO_ACT_0110",
       "recordId": "DEMO_ACT_0110",
-      "rowId": 23,
+      "rowId": 232,
       "cityName": "宇都宮市",
-      "townName": "一条四丁目",
-      "count": 89,
-      "distributedQty": 89,
+      "townName": "伝馬町",
+      "count": 82,
+      "distributedQty": 82,
       "isPositive": true,
-      "staffId": "S005",
-      "staffName": "阿部 さくら",
-      "occurredAt": "2026-11-10T15:46:00+09:00",
-      "time": "11/10 15:46",
-      "note": "幹線道路沿いの集合住宅を中心に完了。",
+      "staffId": "S009",
+      "staffName": "佐藤 美咲",
+      "occurredAt": "2026-11-12T15:58:00+09:00",
+      "time": "11/12 15:58",
+      "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
     },
     {
       "activityId": "DEMO_ACT_0111",
       "recordId": "DEMO_ACT_0111",
-      "rowId": 326,
+      "rowId": 408,
       "cityName": "宇都宮市",
-      "townName": "東宿郷三丁目",
+      "townName": "峰二丁目",
       "count": 32,
       "distributedQty": 32,
       "isPositive": true,
       "staffId": "S047",
       "staffName": "遠藤 剛",
-      "occurredAt": "2026-11-10T13:55:00+09:00",
-      "time": "11/10 13:55",
+      "occurredAt": "2026-11-12T13:55:00+09:00",
+      "time": "11/12 13:55",
       "note": null,
       "gpsStatus": "OK",
       "photoStatus": "OK"
@@ -2320,56 +2320,68 @@
     {
       "activityId": "DEMO_ACT_0112",
       "recordId": "DEMO_ACT_0112",
-      "rowId": 334,
+      "rowId": 366,
       "cityName": "宇都宮市",
-      "townName": "東原町",
-      "count": 89,
-      "distributedQty": 89,
+      "townName": "双葉三丁目",
+      "count": 97,
+      "distributedQty": 97,
       "isPositive": true,
       "staffId": "S004",
       "staffName": "佐々木 亮太",
-      "occurredAt": "2026-11-09T13:38:00+09:00",
-      "time": "11/09 13:38",
-      "note": null,
+      "occurredAt": "2026-11-12T11:17:00+09:00",
+      "time": "11/12 11:17",
+      "note": "幹線道路沿いの集合住宅を中心に完了。",
       "gpsStatus": "OK",
       "photoStatus": "OK"
     }
   ],
   "pinStatus": [
     {
-      "rowId": 14,
+      "rowId": 3,
       "cityName": "宇都宮市",
-      "townName": "泉が丘四丁目",
+      "townName": "旭一丁目",
       "status": "completed"
     },
     {
-      "rowId": 18,
+      "rowId": 5,
       "cityName": "宇都宮市",
-      "townName": "泉町",
+      "townName": "芦沼町",
       "status": "completed"
     },
     {
-      "rowId": 19,
+      "rowId": 11,
       "cityName": "宇都宮市",
-      "townName": "板戸町",
+      "townName": "泉が丘一丁目",
       "status": "completed"
     },
     {
-      "rowId": 22,
+      "rowId": 20,
       "cityName": "宇都宮市",
-      "townName": "一条三丁目",
+      "townName": "一条一丁目",
       "status": "completed"
     },
     {
-      "rowId": 23,
+      "rowId": 21,
       "cityName": "宇都宮市",
-      "townName": "一条四丁目",
+      "townName": "一条二丁目",
       "status": "completed"
     },
     {
-      "rowId": 34,
+      "rowId": 26,
       "cityName": "宇都宮市",
-      "townName": "今泉町",
+      "townName": "一ノ沢町",
+      "status": "completed"
+    },
+    {
+      "rowId": 27,
+      "cityName": "宇都宮市",
+      "townName": "一番町",
+      "status": "completed"
+    },
+    {
+      "rowId": 30,
+      "cityName": "宇都宮市",
+      "townName": "今泉三丁目",
       "status": "completed"
     },
     {
@@ -2379,39 +2391,15 @@
       "status": "completed"
     },
     {
-      "rowId": 39,
-      "cityName": "宇都宮市",
-      "townName": "今宮四丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 44,
       "cityName": "宇都宮市",
       "townName": "インターパーク二丁目",
       "status": "completed"
     },
     {
-      "rowId": 49,
-      "cityName": "宇都宮市",
-      "townName": "上野町",
-      "status": "completed"
-    },
-    {
       "rowId": 50,
       "cityName": "宇都宮市",
       "townName": "上田町",
-      "status": "completed"
-    },
-    {
-      "rowId": 52,
-      "cityName": "宇都宮市",
-      "townName": "駅前通り二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 53,
-      "cityName": "宇都宮市",
-      "townName": "駅前通り三丁目",
       "status": "completed"
     },
     {
@@ -2439,33 +2427,21 @@
       "status": "completed"
     },
     {
-      "rowId": 91,
-      "cityName": "宇都宮市",
-      "townName": "上戸祭一丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 92,
       "cityName": "宇都宮市",
       "townName": "上戸祭二丁目",
       "status": "completed"
     },
     {
+      "rowId": 93,
+      "cityName": "宇都宮市",
+      "townName": "上戸祭三丁目",
+      "status": "completed"
+    },
+    {
       "rowId": 95,
       "cityName": "宇都宮市",
       "townName": "上戸祭町",
-      "status": "completed"
-    },
-    {
-      "rowId": 103,
-      "cityName": "宇都宮市",
-      "townName": "河原町",
-      "status": "completed"
-    },
-    {
-      "rowId": 108,
-      "cityName": "宇都宮市",
-      "townName": "北若松原一丁目",
       "status": "completed"
     },
     {
@@ -2493,15 +2469,27 @@
       "status": "completed"
     },
     {
-      "rowId": 127,
+      "rowId": 124,
       "cityName": "宇都宮市",
-      "townName": "古賀志町",
+      "townName": "越戸三丁目",
       "status": "completed"
     },
     {
-      "rowId": 134,
+      "rowId": 126,
       "cityName": "宇都宮市",
-      "townName": "駒生町",
+      "townName": "越戸町",
+      "status": "completed"
+    },
+    {
+      "rowId": 132,
+      "cityName": "宇都宮市",
+      "townName": "駒生一丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 133,
+      "cityName": "宇都宮市",
+      "townName": "駒生二丁目",
       "status": "completed"
     },
     {
@@ -2511,9 +2499,9 @@
       "status": "completed"
     },
     {
-      "rowId": 140,
+      "rowId": 136,
       "cityName": "宇都宮市",
-      "townName": "桜一丁目",
+      "townName": "幸町",
       "status": "completed"
     },
     {
@@ -2529,9 +2517,9 @@
       "status": "completed"
     },
     {
-      "rowId": 153,
+      "rowId": 152,
       "cityName": "宇都宮市",
-      "townName": "下岡本町",
+      "townName": "下荒針町",
       "status": "completed"
     },
     {
@@ -2541,9 +2529,9 @@
       "status": "completed"
     },
     {
-      "rowId": 165,
+      "rowId": 166,
       "cityName": "宇都宮市",
-      "townName": "下田原町",
+      "townName": "下砥上町",
       "status": "completed"
     },
     {
@@ -2553,21 +2541,9 @@
       "status": "completed"
     },
     {
-      "rowId": 174,
-      "cityName": "宇都宮市",
-      "townName": "宿郷三丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 181,
       "cityName": "宇都宮市",
       "townName": "松風台",
-      "status": "completed"
-    },
-    {
-      "rowId": 185,
-      "cityName": "宇都宮市",
-      "townName": "白沢町",
       "status": "completed"
     },
     {
@@ -2601,39 +2577,21 @@
       "status": "completed"
     },
     {
-      "rowId": 203,
+      "rowId": 210,
       "cityName": "宇都宮市",
-      "townName": "大寛一丁目",
+      "townName": "宝木町一丁目",
       "status": "completed"
     },
     {
-      "rowId": 209,
+      "rowId": 221,
       "cityName": "宇都宮市",
-      "townName": "宝井町",
+      "townName": "中央一丁目",
       "status": "completed"
     },
     {
-      "rowId": 220,
+      "rowId": 232,
       "cityName": "宇都宮市",
-      "townName": "田野町",
-      "status": "completed"
-    },
-    {
-      "rowId": 222,
-      "cityName": "宇都宮市",
-      "townName": "中央二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 224,
-      "cityName": "宇都宮市",
-      "townName": "中央五丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 230,
-      "cityName": "宇都宮市",
-      "townName": "天神一丁目",
+      "townName": "伝馬町",
       "status": "completed"
     },
     {
@@ -2643,15 +2601,27 @@
       "status": "completed"
     },
     {
+      "rowId": 255,
+      "cityName": "宇都宮市",
+      "townName": "中岡本町",
+      "status": "completed"
+    },
+    {
+      "rowId": 256,
+      "cityName": "宇都宮市",
+      "townName": "中河原町",
+      "status": "completed"
+    },
+    {
       "rowId": 259,
       "cityName": "宇都宮市",
       "townName": "中里町",
       "status": "completed"
     },
     {
-      "rowId": 266,
+      "rowId": 265,
       "cityName": "宇都宮市",
-      "townName": "西二丁目",
+      "townName": "西一丁目",
       "status": "completed"
     },
     {
@@ -2667,12 +2637,6 @@
       "status": "completed"
     },
     {
-      "rowId": 275,
-      "cityName": "宇都宮市",
-      "townName": "西川田六丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 277,
       "cityName": "宇都宮市",
       "townName": "西川田東町",
@@ -2685,9 +2649,15 @@
       "status": "completed"
     },
     {
-      "rowId": 294,
+      "rowId": 290,
       "cityName": "宇都宮市",
-      "townName": "西原三丁目",
+      "townName": "西の宮一丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 291,
+      "cityName": "宇都宮市",
+      "townName": "西の宮二丁目",
       "status": "completed"
     },
     {
@@ -2697,33 +2667,27 @@
       "status": "completed"
     },
     {
-      "rowId": 304,
-      "cityName": "宇都宮市",
-      "townName": "花房二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 305,
-      "cityName": "宇都宮市",
-      "townName": "花房三丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 306,
-      "cityName": "宇都宮市",
-      "townName": "花房本町",
-      "status": "completed"
-    },
-    {
       "rowId": 309,
       "cityName": "宇都宮市",
       "townName": "塙田三丁目",
       "status": "completed"
     },
     {
-      "rowId": 310,
+      "rowId": 314,
       "cityName": "宇都宮市",
-      "townName": "塙田四丁目",
+      "townName": "馬場通り三丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 316,
+      "cityName": "宇都宮市",
+      "townName": "針ケ谷一丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 318,
+      "cityName": "宇都宮市",
+      "townName": "東今泉一丁目",
       "status": "completed"
     },
     {
@@ -2733,9 +2697,15 @@
       "status": "completed"
     },
     {
-      "rowId": 326,
+      "rowId": 321,
       "cityName": "宇都宮市",
-      "townName": "東宿郷三丁目",
+      "townName": "東岡本町",
+      "status": "completed"
+    },
+    {
+      "rowId": 330,
+      "cityName": "宇都宮市",
+      "townName": "東宝木町",
       "status": "completed"
     },
     {
@@ -2745,9 +2715,21 @@
       "status": "completed"
     },
     {
+      "rowId": 338,
+      "cityName": "宇都宮市",
+      "townName": "東峰町",
+      "status": "completed"
+    },
+    {
       "rowId": 340,
       "cityName": "宇都宮市",
       "townName": "東横田町",
+      "status": "completed"
+    },
+    {
+      "rowId": 341,
+      "cityName": "宇都宮市",
+      "townName": "日の出一丁目",
       "status": "completed"
     },
     {
@@ -2757,21 +2739,15 @@
       "status": "completed"
     },
     {
-      "rowId": 345,
+      "rowId": 347,
       "cityName": "宇都宮市",
-      "townName": "兵庫塚二丁目",
+      "townName": "兵庫塚町",
       "status": "completed"
     },
     {
-      "rowId": 356,
+      "rowId": 355,
       "cityName": "宇都宮市",
-      "townName": "平松本町",
-      "status": "completed"
-    },
-    {
-      "rowId": 357,
-      "cityName": "宇都宮市",
-      "townName": "福岡町",
+      "townName": "平松町",
       "status": "completed"
     },
     {
@@ -2799,15 +2775,15 @@
       "status": "completed"
     },
     {
-      "rowId": 373,
+      "rowId": 374,
       "cityName": "宇都宮市",
-      "townName": "古田町",
+      "townName": "星が丘一丁目",
       "status": "completed"
     },
     {
-      "rowId": 377,
+      "rowId": 375,
       "cityName": "宇都宮市",
-      "townName": "細谷町",
+      "townName": "星が丘二丁目",
       "status": "completed"
     },
     {
@@ -2817,9 +2793,9 @@
       "status": "completed"
     },
     {
-      "rowId": 388,
+      "rowId": 387,
       "cityName": "宇都宮市",
-      "townName": "満美穴町",
+      "townName": "松原三丁目",
       "status": "completed"
     },
     {
@@ -2829,15 +2805,33 @@
       "status": "completed"
     },
     {
+      "rowId": 393,
+      "cityName": "宇都宮市",
+      "townName": "御田長島町",
+      "status": "completed"
+    },
+    {
+      "rowId": 399,
+      "cityName": "宇都宮市",
+      "townName": "みどり野町",
+      "status": "completed"
+    },
+    {
+      "rowId": 401,
+      "cityName": "宇都宮市",
+      "townName": "南大通り一丁目",
+      "status": "completed"
+    },
+    {
       "rowId": 408,
       "cityName": "宇都宮市",
       "townName": "峰二丁目",
       "status": "completed"
     },
     {
-      "rowId": 410,
+      "rowId": 409,
       "cityName": "宇都宮市",
-      "townName": "峰四丁目",
+      "townName": "峰三丁目",
       "status": "completed"
     },
     {
@@ -2847,21 +2841,21 @@
       "status": "completed"
     },
     {
+      "rowId": 421,
+      "cityName": "宇都宮市",
+      "townName": "宮町",
+      "status": "completed"
+    },
+    {
       "rowId": 423,
       "cityName": "宇都宮市",
       "townName": "宮本町",
       "status": "completed"
     },
     {
-      "rowId": 434,
+      "rowId": 443,
       "cityName": "宇都宮市",
-      "townName": "元今泉五丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 435,
-      "cityName": "宇都宮市",
-      "townName": "元今泉六丁目",
+      "townName": "八千代一丁目",
       "status": "completed"
     },
     {
@@ -2877,9 +2871,9 @@
       "status": "completed"
     },
     {
-      "rowId": 461,
+      "rowId": 462,
       "cityName": "宇都宮市",
-      "townName": "ゆいの杜二丁目",
+      "townName": "ゆいの杜三丁目",
       "status": "completed"
     },
     {
@@ -2907,9 +2901,9 @@
       "status": "completed"
     },
     {
-      "rowId": 483,
+      "rowId": 484,
       "cityName": "宇都宮市",
-      "townName": "横山二丁目",
+      "townName": "横山三丁目",
       "status": "completed"
     },
     {
@@ -2931,27 +2925,21 @@
       "status": "completed"
     },
     {
-      "rowId": 489,
-      "cityName": "宇都宮市",
-      "townName": "六道町",
-      "status": "completed"
-    },
-    {
-      "rowId": 491,
-      "cityName": "宇都宮市",
-      "townName": "若草二丁目",
-      "status": "completed"
-    },
-    {
-      "rowId": 492,
-      "cityName": "宇都宮市",
-      "townName": "若草三丁目",
-      "status": "completed"
-    },
-    {
       "rowId": 494,
       "cityName": "宇都宮市",
       "townName": "若草五丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 495,
+      "cityName": "宇都宮市",
+      "townName": "若松原一丁目",
+      "status": "completed"
+    },
+    {
+      "rowId": 496,
+      "cityName": "宇都宮市",
+      "townName": "若松原二丁目",
       "status": "completed"
     },
     {
@@ -2970,27 +2958,27 @@
       "count": 105,
       "staffId": "S003",
       "staffName": "木村 学",
-      "time": "12/23 13:04"
+      "time": "12/25 11:00"
     },
     {
       "recordId": "DEMO_ACT_0002",
-      "rowId": 444,
+      "rowId": 316,
       "cityName": "宇都宮市",
-      "townName": "八千代二丁目",
-      "count": 102,
-      "staffId": "S004",
-      "staffName": "佐々木 亮太",
-      "time": "12/23 09:44"
-    },
-    {
-      "recordId": "DEMO_ACT_0003",
-      "rowId": 345,
-      "cityName": "宇都宮市",
-      "townName": "兵庫塚二丁目",
+      "townName": "針ケ谷一丁目",
       "count": 31,
       "staffId": "S031",
       "staffName": "小林 直樹",
-      "time": "12/22 16:19"
+      "time": "12/24 16:19"
+    },
+    {
+      "recordId": "DEMO_ACT_0003",
+      "rowId": 443,
+      "cityName": "宇都宮市",
+      "townName": "八千代一丁目",
+      "count": 100,
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "time": "12/24 14:51"
     },
     {
       "recordId": "DEMO_ACT_0004",
@@ -3000,57 +2988,57 @@
       "count": 55,
       "staffId": "S029",
       "staffName": "井上 翔太",
-      "time": "12/22 13:52"
+      "time": "12/24 13:52"
     },
     {
       "recordId": "DEMO_ACT_0005",
-      "rowId": 345,
+      "rowId": 277,
       "cityName": "宇都宮市",
-      "townName": "兵庫塚二丁目",
+      "townName": "西川田東町",
       "count": 106,
       "staffId": "S002",
       "staffName": "中村 雄太",
-      "time": "12/22 12:16"
+      "time": "12/24 12:16"
     },
     {
       "recordId": "DEMO_ACT_0006",
-      "rowId": 140,
+      "rowId": 135,
       "cityName": "宇都宮市",
-      "townName": "桜一丁目",
+      "townName": "材木町",
       "count": 75,
       "staffId": "S009",
       "staffName": "佐藤 美咲",
-      "time": "12/22 11:38"
+      "time": "12/24 11:38"
     },
     {
       "recordId": "DEMO_ACT_0007",
-      "rowId": 134,
+      "rowId": 26,
       "cityName": "宇都宮市",
-      "townName": "駒生町",
+      "townName": "一ノ沢町",
       "count": 22,
       "staffId": "S036",
       "staffName": "岡田 杏奈",
-      "time": "12/21 16:39"
+      "time": "12/23 16:39"
     },
     {
       "recordId": "DEMO_ACT_0008",
-      "rowId": 220,
+      "rowId": 210,
       "cityName": "宇都宮市",
-      "townName": "田野町",
+      "townName": "宝木町一丁目",
       "count": 72,
       "staffId": "S007",
       "staffName": "近藤 琴音",
-      "time": "12/21 15:19"
+      "time": "12/23 15:19"
     },
     {
       "recordId": "DEMO_ACT_0009",
-      "rowId": 209,
+      "rowId": 363,
       "cityName": "宇都宮市",
-      "townName": "宝井町",
+      "townName": "二荒町",
       "count": 78,
       "staffId": "S010",
       "staffName": "坂本 萌",
-      "time": "12/21 15:16"
+      "time": "12/23 15:16"
     },
     {
       "recordId": "DEMO_ACT_0010",
@@ -3060,17 +3048,17 @@
       "count": 29,
       "staffId": "S048",
       "staffName": "佐藤 由美",
-      "time": "12/21 09:22"
+      "time": "12/23 09:22"
     },
     {
       "recordId": "DEMO_ACT_0011",
-      "rowId": 188,
+      "rowId": 486,
       "cityName": "宇都宮市",
-      "townName": "新町二丁目",
+      "townName": "吉野一丁目",
       "count": 31,
       "staffId": "S034",
       "staffName": "高橋 剛",
-      "time": "12/20 13:53"
+      "time": "12/22 13:53"
     },
     {
       "recordId": "DEMO_ACT_0012",
@@ -3080,7 +3068,7 @@
       "count": 22,
       "staffId": "S050",
       "staffName": "後藤 誠",
-      "time": "12/20 12:49"
+      "time": "12/22 12:49"
     },
     {
       "recordId": "DEMO_ACT_0013",
@@ -3090,7 +3078,7 @@
       "count": 51,
       "staffId": "S021",
       "staffName": "伊藤 香織",
-      "time": "12/20 11:50"
+      "time": "12/22 11:50"
     },
     {
       "recordId": "DEMO_ACT_0014",
@@ -3100,67 +3088,67 @@
       "count": 113,
       "staffId": "S001",
       "staffName": "藤田 陽菜",
-      "time": "12/20 09:13"
+      "time": "12/22 09:13"
     },
     {
       "recordId": "DEMO_ACT_0015",
-      "rowId": 309,
+      "rowId": 421,
       "cityName": "宇都宮市",
-      "townName": "塙田三丁目",
+      "townName": "宮町",
       "count": 23,
       "staffId": "S042",
       "staffName": "木村 翔太",
-      "time": "12/19 15:37"
+      "time": "12/21 15:37"
     },
     {
       "recordId": "DEMO_ACT_0016",
-      "rowId": 388,
+      "rowId": 320,
       "cityName": "宇都宮市",
-      "townName": "満美穴町",
-      "count": 26,
-      "staffId": "S035",
-      "staffName": "清水 由美",
-      "time": "12/19 12:01"
+      "townName": "東浦町",
+      "count": 93,
+      "staffId": "S005",
+      "staffName": "阿部 さくら",
+      "time": "12/21 14:30"
     },
     {
       "recordId": "DEMO_ACT_0017",
+      "rowId": 320,
+      "cityName": "宇都宮市",
+      "townName": "東浦町",
+      "count": 97,
+      "staffId": "S004",
+      "staffName": "佐々木 亮太",
+      "time": "12/21 14:07"
+    },
+    {
+      "recordId": "DEMO_ACT_0018",
+      "rowId": 462,
+      "cityName": "宇都宮市",
+      "townName": "ゆいの杜三丁目",
+      "count": 26,
+      "staffId": "S035",
+      "staffName": "清水 由美",
+      "time": "12/21 12:01"
+    },
+    {
+      "recordId": "DEMO_ACT_0019",
       "rowId": 117,
       "cityName": "宇都宮市",
       "townName": "清原台三丁目",
       "count": 89,
       "staffId": "S003",
       "staffName": "木村 学",
-      "time": "12/17 17:38"
+      "time": "12/19 17:38"
     },
     {
-      "recordId": "DEMO_ACT_0018",
+      "recordId": "DEMO_ACT_0020",
       "rowId": 201,
       "cityName": "宇都宮市",
       "townName": "関堀町",
       "count": 35,
       "staffId": "S032",
       "staffName": "橋本 智也",
-      "time": "12/17 16:18"
-    },
-    {
-      "recordId": "DEMO_ACT_0019",
-      "rowId": 39,
-      "cityName": "宇都宮市",
-      "townName": "今宮四丁目",
-      "count": 107,
-      "staffId": "S002",
-      "staffName": "中村 雄太",
-      "time": "12/17 10:25"
-    },
-    {
-      "recordId": "DEMO_ACT_0020",
-      "rowId": 22,
-      "cityName": "宇都宮市",
-      "townName": "一条三丁目",
-      "count": 100,
-      "staffId": "S005",
-      "staffName": "阿部 さくら",
-      "time": "12/16 14:51"
+      "time": "12/19 16:18"
     }
   ]
 }
