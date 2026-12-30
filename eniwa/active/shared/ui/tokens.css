@@ -1,0 +1,204 @@
+/**
+ * POSTING MAP — Unified Design System Tokens (active/shared/ui/tokens.css)
+ *
+ * Single Source of Truth for color, typography, fluid scale, spacing, elevation,
+ * restrained single-layer glass, and touch-target tokens shared by H-App and Dashboard.
+ *
+ * OSS Design System Inspirations & License Attribution:
+ * - Open Props (MIT License) — https://github.com/argyleink/open-props
+ * - Radix Colors (MIT License) — https://github.com/radix-ui/colors
+ * - Lucide Icons v0.468.0 (ISC License) — https://github.com/lucide-icons/lucide (see icons.svg)
+ */
+
+:root {
+  color-scheme: dark;
+
+  /* ── 1. RGB Channel Primitives (Enables Tailwind alpha modifiers via var()) ── */
+  --pm-bg-canvas-rgb: 7 10 16;
+  --pm-bg-app-rgb: 11 16 25;
+  --pm-bg-surface-rgb: 18 25 37;
+  --pm-bg-elevated-rgb: 24 34 51;
+  --pm-bg-sub-rgb: 31 43 62;
+  --pm-border-normal-rgb: 36 48 68;
+  --pm-border-highlight-rgb: 51 67 92;
+
+  --pm-text-primary-rgb: 245 247 250;
+  --pm-text-secondary-rgb: 183 196 214;
+  --pm-text-muted-rgb: 138 155 179;
+
+  --pm-brand-rgb: 234 95 8;
+  --pm-brand-light-rgb: 251 146 60;
+  --pm-brand-dark-rgb: 194 65 12;
+  --pm-pin-blue-rgb: 0 183 255;
+  --pm-pin-green-rgb: 34 197 94;
+  --pm-warning-rgb: 245 158 11;
+  --pm-danger-rgb: 239 68 68;
+  --pm-accent-rgb: 37 99 235;
+
+  /* ── 2. Core Surface Palette (Dark-first Obsidian Navy, High Outdoor Readability) ── */
+  --pm-bg-canvas: #070A10;
+  --pm-bg-app: #0B1019;
+  --pm-bg-surface: #121925;
+  --pm-bg-elevated: #182233;
+  --pm-bg-inset: #0E1420;
+  --pm-bg-input: #141C2B;
+
+  /* ── 3. Borders & Hairlines ── */
+  --pm-divider: rgba(255, 255, 255, 0.08);
+  --pm-border-subtle: rgba(255, 255, 255, 0.08);
+  --pm-border-default: rgba(148, 163, 184, 0.20);
+  --pm-border-strong: rgba(148, 163, 184, 0.34);
+  --pm-border-focus: #3B82F6;
+
+  /* ── 4. Text Hierarchy (WCAG AA+ contrast on dark surfaces) ── */
+  --pm-text-primary: #F5F7FA;
+  --pm-text-secondary: #B7C4D6;
+  --pm-text-muted: #8A9BB3;
+  --pm-text-inverse: #070A10;
+
+  /* ── 5. Brand & Semantic Status Colors ── */
+  --pm-brand: #EA5F08;
+  --pm-brand-light: #FB923C;
+  --pm-brand-dark: #C2410C;
+  --pm-brand-soft: rgba(234, 95, 8, 0.14);
+  --pm-brand-border: rgba(234, 95, 8, 0.38);
+
+  --pm-accent: #2563EB;
+  --pm-accent-hover: #3B82F6;
+  --pm-accent-soft: rgba(37, 99, 235, 0.16);
+  --pm-accent-border: rgba(59, 130, 246, 0.42);
+
+  /* Pin Semantics (Non-negotiable operational color contract) */
+  --pm-pin-green: #22C55E;
+  --pm-pin-green-soft: rgba(34, 197, 94, 0.14);
+  --pm-pin-green-border: rgba(34, 197, 94, 0.35);
+
+  --pm-pin-blue: #00B7FF;
+  --pm-pin-blue-soft: rgba(0, 183, 255, 0.14);
+  --pm-pin-blue-border: rgba(0, 183, 255, 0.36);
+
+  --pm-pin-orange: #EA5F08;
+  --pm-pin-orange-soft: rgba(234, 95, 8, 0.14);
+  --pm-pin-orange-border: rgba(234, 95, 8, 0.38);
+
+  /* Rank Medal Semantics */
+  --pm-medal-gold: #F59E0B;
+  --pm-medal-silver: #CBD5E1;
+  --pm-medal-bronze: #D97706;
+
+  --pm-success: #22C55E;
+  --pm-line-green: #06C755;
+  --pm-line-green-soft: rgba(6, 199, 85, 0.12);
+  --pm-line-green-border: rgba(6, 199, 85, 0.34);
+  --pm-warning: #F59E0B;
+  --pm-warning-soft: rgba(245, 158, 11, 0.14);
+  --pm-warning-border: rgba(245, 158, 11, 0.35);
+  --pm-danger: #EF4444;
+  --pm-danger-soft: rgba(239, 68, 68, 0.14);
+  --pm-danger-border: rgba(239, 68, 68, 0.38);
+  --pm-info: #00B7FF;
+
+  /* Housing Composition Ratio Tiers (Fixed National Semantic Contract) */
+  --pm-housing-low: #38BDF8;
+  --pm-housing-low-bg: rgba(56, 189, 248, 0.14);
+  --pm-housing-low-border: rgba(56, 189, 248, 0.36);
+  --pm-housing-mid: #FBBF24;
+  --pm-housing-mid-bg: rgba(251, 191, 36, 0.14);
+  --pm-housing-mid-border: rgba(251, 191, 36, 0.38);
+  --pm-housing-high: #F87171;
+  --pm-housing-high-bg: rgba(248, 113, 113, 0.15);
+  --pm-housing-high-border: rgba(248, 113, 113, 0.40);
+  --pm-housing-none: var(--pm-text-muted);
+  --pm-housing-none-bg: rgba(148, 163, 184, 0.10);
+  --pm-housing-none-border: rgba(148, 163, 184, 0.24);
+
+  /* ── 6. Restrained Single-Layer Liquid Glass (No nested blur stacking) ── */
+  --pm-scrim-bg: rgba(7, 10, 16, 0.78);
+  --pm-glass-bg: rgba(18, 25, 37, 0.80);
+  --pm-glass-bg-strong: rgba(14, 20, 32, 0.94);
+  --pm-glass-border: 1px solid rgba(255, 255, 255, 0.11);
+  --pm-glass-blur: 14px;
+  --pm-glass-shadow: 0 12px 32px rgba(0, 0, 0, 0.44), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+
+  /* ── 7. Typography & Fluid Scale (LP Editorial Hierarchy) ── */
+  --pm-font-sans: 'Inter', 'Outfit', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', sans-serif;
+  --pm-font-mono: ui-monospace, 'SF Mono', 'Outfit', 'JetBrains Mono', Menlo, Consolas, monospace;
+
+  --pm-text-2xs: 0.625rem;
+  --pm-text-xs: clamp(0.6875rem, 0.66rem + 0.15vw, 0.75rem);
+  --pm-text-sm: clamp(0.75rem, 0.72rem + 0.2vw, 0.875rem);
+  --pm-text-base: clamp(0.875rem, 0.84rem + 0.25vw, 0.96875rem);
+  --pm-text-lg: clamp(1rem, 0.95rem + 0.35vw, 1.125rem);
+  --pm-text-xl: clamp(1.125rem, 1.05rem + 0.45vw, 1.375rem);
+  --pm-text-kpi: clamp(1.25rem, 1.15rem + 0.6vw, 1.75rem);
+  --pm-text-hero: clamp(2rem, 1.55rem + 2.6vw, 2.75rem);
+
+  --pm-leading-tight: 1.2;
+  --pm-leading-snug: 1.45;
+  --pm-leading-relaxed: 1.8;
+  --pm-tracking-eyebrow: 0.16em;
+
+  /* ── 8. Spacing Scale (4px / 8px Grid) ── */
+  --pm-space-1: 4px;
+  --pm-space-2: 8px;
+  --pm-space-3: 12px;
+  --pm-space-4: 16px;
+  --pm-space-5: 20px;
+  --pm-space-6: 24px;
+  --pm-space-8: 32px;
+  --pm-space-10: 40px;
+
+  /* ── 9. Radius Scale ── */
+  --pm-radius-sm: 8px;
+  --pm-radius-md: 12px;
+  --pm-radius-lg: 16px;
+  --pm-radius-xl: 20px;
+  --pm-radius-2xl: 24px;
+  --pm-radius-pill: 9999px;
+
+  /* ── 10. Touch Targets & Layout Dimensions ── */
+  --pm-tap-min: 44px;
+  --pm-tap-comfortable: 48px;
+  --pm-header-h: 56px;
+  --pm-nav-h: 70px;
+  --pm-shell-max-mobile: 420px;
+  --pm-vvh: 100dvh;
+
+  /* ── 11. Motion Tokens ── */
+  --pm-ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --pm-ease-decelerate: cubic-bezier(0.16, 1, 0.3, 1);
+  --pm-duration-instant: 100ms;
+  --pm-duration-fast: 160ms;
+  --pm-duration-normal: 220ms;
+
+  /* ── 12. Z-Index Layers ── */
+  --pm-z-base: 10;
+  --pm-z-overlay: 1000;
+  --pm-z-dock: 4000;
+  --pm-z-sheet: 4500;
+  --pm-z-modal: 5000;
+
+  /* ── 13. Legacy Compatibility Aliases (Unified to Obsidian Palette) ── */
+  --color-primary: var(--pm-brand);
+  --color-info: var(--pm-info);
+  --color-success: var(--pm-success);
+  --color-warning: var(--pm-warning);
+  --color-danger: var(--pm-danger);
+  --color-text-main: var(--pm-text-primary);
+  --color-text-muted: var(--pm-text-muted);
+  --color-bg-base: var(--pm-bg-app);
+  --color-bg-surface: var(--pm-bg-surface);
+  --color-bg-card: var(--pm-glass-bg);
+
+  --space-4: var(--pm-space-1);
+  --space-8: var(--pm-space-2);
+  --space-16: var(--pm-space-4);
+  --space-24: var(--pm-space-6);
+  --space-32: var(--pm-space-8);
+
+  --radius-card: var(--pm-radius-2xl);
+  --radius-btn: var(--pm-radius-lg);
+  --glass-blur: var(--pm-glass-blur);
+  --glass-border: var(--pm-glass-border);
+  --glass-shadow: var(--pm-glass-shadow);
+}
